@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="PamAnimationAsset" format=3]
+
+[ext_resource type="Script" path="res://scripts/pam_animation_asset.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pam_path = "res://assets/pam_library/pam_crazydave/CRAZYDAVE.pam.json"
+compiled_path = "res://assets/pam_library/pam_crazydave/CRAZYDAVE.compiled.json"
+texture_directory = "res://assets/pam_library/pam_crazydave/images"
+default_clip = "anim_idle"
+origin = Vector2(299.90012, 1274.9268)
+explode_origin = Vector2(299.90012, 650.1569)
+hidden_sprite_prefixes = PackedStringArray("custom_", "_custom")
+hidden_sprite_names = PackedStringArray("butter", "ground_swatch", "ground_swatch_plane")

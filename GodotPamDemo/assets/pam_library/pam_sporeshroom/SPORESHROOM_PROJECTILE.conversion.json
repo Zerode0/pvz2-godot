@@ -1,0 +1,18 @@
+{
+  "tool": "LambdaEd1th/pam-viewer",
+  "version": "v0.1.1",
+  "source": "SPORESHROOM_PROJECTILE.PAM",
+  "source_sha256": "a4d4ec1c7266867c83646841b80d5669086df4e2fa504dbdc13a21e247d24a08",
+  "images": 16,
+  "sprites": 5,
+  "main_frames": 315,
+  "frame_rate": 30,
+  "loaded_images": 16,
+  "missing_images": [],
+  "content_bounds": {
+    "x": 68.09117889404297,
+    "y": -3.1980018615722656,
+    "width": 285.32147216796875,
+    "height": 278.354736328125
+  }
+}

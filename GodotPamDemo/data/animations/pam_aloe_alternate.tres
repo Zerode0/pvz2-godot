@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PamAnimationAsset" format=3]
+
+[ext_resource type="Script" path="res://scripts/pam_animation_asset.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pam_path = "res://assets/pam_library/pam_aloe_alternate/ALOE_HEAL_EFFECT.pam.json"
+compiled_path = "res://assets/pam_library/pam_aloe_alternate/ALOE_HEAL_EFFECT.compiled.json"
+texture_directory = "res://assets/pam_library/pam_aloe_alternate/images"
+origin = Vector2(196.275, 248.35)
+explode_origin = Vector2(196.275, 178.875)
+hidden_sprite_prefixes = PackedStringArray("custom_", "_custom")
+hidden_sprite_names = PackedStringArray("butter", "ground_swatch", "ground_swatch_plane")

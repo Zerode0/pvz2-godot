@@ -167,6 +167,22 @@ theme_override_styles/focus = SubResource("focus")
 text = "植物图鉴"
 alignment = 1
 
+[node name="DevelopmentSandboxButton" type="Button" parent="ReferenceCanvas"]
+unique_name_in_owner = true
+offset_left = 630.0
+offset_top = 42.0
+offset_right = 806.0
+offset_bottom = 78.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.86, 0.94, 0.8, 1)
+theme_override_styles/normal = SubResource("small_button")
+theme_override_styles/hover = SubResource("small_button")
+theme_override_styles/pressed = SubResource("small_button")
+theme_override_styles/focus = SubResource("focus")
+text = "测试关卡"
+alignment = 1
+
 [node name="WorldsView" type="Control" parent="ReferenceCanvas"]
 unique_name_in_owner = true
 offset_left = 0.0
@@ -401,6 +417,7 @@ horizontal_alignment = 1
 [connection signal="resized" from="." to="." method="_fit_reference_canvas"]
 
 [connection signal="pressed" from="ReferenceCanvas/PlantPreviewButton" to="." method="open_plant_preview"]
+[connection signal="pressed" from="ReferenceCanvas/DevelopmentSandboxButton" to="." method="open_development_sandbox"]
 [connection signal="pressed" from="ReferenceCanvas/BackButton" to="." method="_on_back"]
 [connection signal="pressed" from="ReferenceCanvas/WorldsView/EnterWorldButton" to="." method="_on_enter_world"]
 [connection signal="pressed" from="ReferenceCanvas/WorldsView/PreviousWorld" to="." method="_on_previous_world"]

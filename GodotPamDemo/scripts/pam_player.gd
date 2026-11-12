@@ -25,6 +25,8 @@ var pivots: Array[Dictionary] = []
 var _nodes: Dictionary = {}
 var _time: float = 0.0
 var _additive: CanvasItemMaterial
+var _hit_material: ShaderMaterial
+var _hit_additive_material: ShaderMaterial
 var _overlay: PivotOverlay
 var animation_asset: PamAnimationAsset
 var _advancing: bool = false
@@ -53,6 +55,8 @@ func load_animation(asset: PamAnimationAsset) -> Error:
 	for child in get_children():
 		child.free()
 	_nodes.clear()
+	_hit_material = null
+	_hit_additive_material = null
 	pivots.clear()
 	animation_asset = asset
 	pam = asset.pam
@@ -122,6 +126,22 @@ func seek_frame(frame: int) -> void:
 func refresh_pose() -> void:
 	_apply_frame()
 
+## Materials belong to this player; shared animation resources stay immutable.
+func set_hit_flash(strength: float) -> void:
+	if _hit_material == null:
+		if strength <= 0.0:
+			return
+		_hit_material = ShaderMaterial.new()
+		_hit_material.shader = preload("res://shaders/pam_hit_flash.gdshader")
+		_hit_additive_material = ShaderMaterial.new()
+		_hit_additive_material.shader = preload("res://shaders/pam_hit_flash_additive.gdshader")
+		for node: Node2D in _nodes.values():
+			if node is Sprite2D:
+				node.material = _hit_additive_material if node.material == _additive else _hit_material
+	var amount := clampf(strength, 0.0, 1.0)
+	_hit_material.set_shader_parameter("hit_flash", amount)
+	_hit_additive_material.set_shader_parameter("hit_flash", amount)
+
 func _dispatch_commands() -> void:
 	for command: Array in pam.main_sprite.frame[current_frame].get("command", []):
 		animation_command.emit(str(command[0]), str(command[1]))
@@ -186,7 +206,10 @@ func _place(timeline: Array, frame: int, parent: Node2D, path: String,
 			var picture := node as Sprite2D
 			picture.texture = textures[resource]
 			picture.centered = false
-			picture.material = _additive if use_additive else null
+			if _hit_material != null:
+				picture.material = _hit_additive_material if use_additive else _hit_material
+			else:
+				picture.material = _additive if use_additive else null
 			var image: Dictionary = pam.image[resource]
 			var source_size: Vector2 = picture.texture.get_size()
 			var rectangle = layer.get("source_rectangle")

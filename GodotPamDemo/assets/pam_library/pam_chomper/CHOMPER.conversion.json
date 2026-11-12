@@ -1,0 +1,18 @@
+{
+  "tool": "LambdaEd1th/pam-viewer",
+  "version": "v0.1.1",
+  "source": "CHOMPER.PAM",
+  "source_sha256": "389621af186fa7112f0030eb8ddc30a809832d273634225a0173dee90dacc81c",
+  "images": 72,
+  "sprites": 29,
+  "main_frames": 756,
+  "frame_rate": 30,
+  "loaded_images": 72,
+  "missing_images": [],
+  "content_bounds": {
+    "x": 74.30780792236328,
+    "y": -46.11479949951172,
+    "width": 424.34222412109375,
+    "height": 295.7537841796875
+  }
+}

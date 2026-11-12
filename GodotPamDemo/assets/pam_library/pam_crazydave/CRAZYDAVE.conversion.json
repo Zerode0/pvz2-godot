@@ -1,0 +1,18 @@
+{
+  "tool": "LambdaEd1th/pam-viewer",
+  "version": "v0.1.1",
+  "source": "CRAZYDAVE.PAM",
+  "source_sha256": "e541d0b7f6dff4aa6c88baff9bb4ced812bc0d79023cfbb43a37b1ddccc7aef1",
+  "images": 79,
+  "sprites": 71,
+  "main_frames": 803,
+  "frame_rate": 30,
+  "loaded_images": 79,
+  "missing_images": [],
+  "content_bounds": {
+    "x": -743.6764526367188,
+    "y": -504.75634765625,
+    "width": 1550.1572265625,
+    "height": 1816.087890625
+  }
+}

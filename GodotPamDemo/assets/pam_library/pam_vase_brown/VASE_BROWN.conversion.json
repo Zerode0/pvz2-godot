@@ -1,0 +1,18 @@
+{
+  "tool": "LambdaEd1th/pam-viewer",
+  "version": "v0.1.1",
+  "source": "VASE_BROWN.PAM",
+  "source_sha256": "3a1998de7deab8adaacdbca5ec22c9356e0c2c963b1653e3416fd95a3c28ffb3",
+  "images": 12,
+  "sprites": 2,
+  "main_frames": 197,
+  "frame_rate": 30,
+  "loaded_images": 12,
+  "missing_images": [],
+  "content_bounds": {
+    "x": 1.0598335266113281,
+    "y": -1327.553955078125,
+    "width": 366.2084655761719,
+    "height": 1650.5130615234375
+  }
+}

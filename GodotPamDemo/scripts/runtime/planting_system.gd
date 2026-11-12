@@ -71,5 +71,8 @@ func _add_plant(kind: String, cell: Vector2i) -> void:
 	plant.configure(kind, cell, world.plant_data[kind])
 	plant.shot_requested.connect(world._shoot)
 	plant.sun_requested.connect(world._produce_sun)
-	plant.died.connect(func(unit): world.plants.erase(Vector2i(unit.column, unit.row)))
+	plant.died.connect(func(unit):
+		world.plants.erase(Vector2i(unit.column, unit.row))
+		if not unit.is_queued_for_deletion():
+			world.dying_plants.append(unit))
 	world.plants[cell] = plant

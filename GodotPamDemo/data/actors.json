@@ -66,6 +66,8 @@
       "height": 132,
       "walk_clip": "walk",
       "bite_clip": "eat",
+      "death_clip": "die",
+      "death_fade_duration": 0.3,
       "title": "雪豌豆僵尸"
     }
   },

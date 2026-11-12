@@ -8,7 +8,7 @@
   "starting_plants": [],
   "waves": [],
   "schema_version": 1,
-  "actor_catalog": "res://data/actors.json",
+  "actor_catalog": "res://data/actor_library.json",
   "deck": [
     "sunflower",
     "peashooter",

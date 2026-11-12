@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PamAnimationAsset" format=3]
+
+[ext_resource type="Script" path="res://scripts/pam_animation_asset.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pam_path = "res://assets/pam_library/pam_sporeshroom/SPORESHROOM_PROJECTILE.pam.json"
+compiled_path = "res://assets/pam_library/pam_sporeshroom/SPORESHROOM_PROJECTILE.compiled.json"
+texture_directory = "res://assets/pam_library/pam_sporeshroom/images"
+origin = Vector2(179.1822, 244.05)
+explode_origin = Vector2(179.1822, 180.95)
+hidden_sprite_prefixes = PackedStringArray("custom_", "_custom")
+hidden_sprite_names = PackedStringArray("butter", "ground_swatch", "ground_swatch_plane")

@@ -21,7 +21,7 @@ func advance(seconds: float, target_ahead: bool) -> void:
 		return
 	advance_visual(seconds)
 	timer -= seconds
-	if timer > 0.0 or action_pending:
+	if timer > 0.0 or action_pending or not _hit_clip.is_empty():
 		return
 	var action := str(definition.get("action_clip", ""))
 	if action.is_empty() or (str(definition.behavior) == "shoot" and not target_ahead):
@@ -31,19 +31,24 @@ func advance(seconds: float, target_ahead: bool) -> void:
 	animation.play_clip(action, false)
 
 func _on_command(command: String, _argument: String) -> void:
-	if not alive or not action_pending or command != str(definition.get("action_command", "use_action")):
+	if not alive or not action_pending or animation.current_clip != str(definition.get("action_clip", "")) or command != str(definition.get("action_command", "use_action")):
 		return
 	if str(definition.behavior) == "sun":
 		sun_requested.emit(self)
 	elif str(definition.behavior) == "shoot":
 		shot_requested.emit(self)
 
-func _on_finished(_clip: String) -> void:
+func _can_play_hit_reaction() -> bool:
+	return not action_pending
+
+func _on_finished(clip: String) -> void:
+	if not alive or not action_pending or clip != str(definition.get("action_clip", "")):
+		return
 	action_pending = false
 	animation.play_clip(str(definition.get("idle_clip", animation.animation_asset.default_clip)))
 
 func update_damage_pose() -> void:
-	if str(definition.behavior) != "block" or not alive:
+	if str(definition.behavior) != "block" or not alive or not _hit_clip.is_empty():
 		return
 	var clip: String = str(definition.get("idle_clip", "idle"))
 	if health / max_health < 0.35:

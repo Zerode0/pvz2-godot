@@ -23,6 +23,7 @@ func _ready() -> void:
 			AdventureProgress.active_profile_path = request.profile_path
 	if initialize_run(deck_override) != OK:
 		set_physics_process(false)
+		set_process_input(false)
 		set_process_unhandled_input(false)
 		return
 	if request != null or map_level_id.is_empty():
@@ -55,7 +56,7 @@ func _physics_process(delta: float) -> void:
 
 func _update_hover() -> void:
 	var cell := grid.cell_at(get_global_mouse_position())
-	var show := grid.contains(cell) and phase == Phase.PLAYING and not paused
+	var show := grid.contains(cell) and phase == Phase.PLAYING and not paused and (shovel or selected in deck)
 	grid.hover = cell if show else Vector2i(-1, -1)
 	grid.hover_valid = check_placement(selected, cell).ok
 	if shovel:
@@ -68,12 +69,20 @@ func _update_hover() -> void:
 		_hover_picture.scale = Vector2(78, 82) / _hover_picture.texture.get_size()
 		_hover_picture.modulate = Color(1, 1, 1, 0.48) if grid.hover_valid else Color(1, 0.4, 0.3, 0.48)
 
+func _input(event: InputEvent) -> void:
+	# Cancel before GUI controls consume right clicks over seed cards or buttons.
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_RIGHT:
+		if _map_return_pending or scene_transition.busy:
+			return
+		cancel_selection()
+		_update_hover()
+		hud.refresh(self)
+		get_viewport().set_input_as_handled()
+
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed:
-		if event.button_index == MOUSE_BUTTON_RIGHT:
-			set_shovel(false)
-		elif event.button_index == MOUSE_BUTTON_LEFT:
-			var at := get_global_mouse_position()
+		if event.button_index == MOUSE_BUTTON_LEFT:
+			var at: Vector2 = get_canvas_transform().affine_inverse() * event.position
 			if not collect_sun_at(at):
 				try_plant(grid.cell_at(at))
 	elif event is InputEventKey and event.pressed and not event.echo:

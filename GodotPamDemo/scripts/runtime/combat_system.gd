@@ -7,6 +7,7 @@ func _init(session: Node) -> void:
 	world = session
 
 func advance(seconds: float) -> void:
+	advance_deaths(seconds)
 	for plant: LawnPlant in world.plants.values():
 		var target_ahead := false
 		for zombie: LawnZombie in world.zombies:
@@ -41,9 +42,21 @@ func _spawn_zombie(row: int, kind: String) -> LawnZombie:
 	zombie.configure(kind, row, world.zombie_data[kind])
 	zombie.died.connect(func(unit):
 		world.zombies.erase(unit)
-		world.defeated += 1)
+		world.defeated += 1
+		if not unit.is_queued_for_deletion():
+			world.dying_zombies.append(unit))
 	world.zombies.append(zombie)
 	return zombie
+
+func advance_deaths(seconds: float) -> void:
+	for plant: LawnPlant in world.dying_plants.duplicate():
+		plant.advance_death(seconds)
+		if plant.is_queued_for_deletion():
+			world.dying_plants.erase(plant)
+	for zombie: LawnZombie in world.dying_zombies.duplicate():
+		zombie.advance_death(seconds)
+		if zombie.is_queued_for_deletion():
+			world.dying_zombies.erase(zombie)
 
 func _shoot(plant: LawnPlant) -> void:
 	if world.phase != world.Phase.PLAYING:
@@ -54,7 +67,8 @@ func _shoot(plant: LawnPlant) -> void:
 	picture.scale = Vector2.ONE * float(data.scale)
 	picture.position = plant.position + Vector2(31, -56)
 	world.projectile_root.add_child(picture)
-	world.projectiles.append({"view": picture, "row": plant.row, "damage": float(plant.definition.projectile_damage), "definition": data})
+	world.projectiles.append({"view": picture, "row": plant.row, "damage": float(plant.definition.projectile_damage),
+		"definition": data, "damage_context": DamageContext.from_data(data, StringName(plant.kind))})
 	world.shots_fired += 1
 
 func _advance_projectiles(seconds: float) -> void:
@@ -69,7 +83,7 @@ func _advance_projectiles(seconds: float) -> void:
 				if hit == null or zombie.position.x < hit.position.x:
 					hit = zombie
 		if hit != null:
-			hit.take_damage(float(pea.damage))
+			hit.take_damage(float(pea.damage), pea.get("damage_context"))
 		if hit != null or pea.view.position.x > float(pea.definition.despawn_x):
 			pea.view.queue_free()
 			world.projectiles.remove_at(index)

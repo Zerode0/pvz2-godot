@@ -26,7 +26,7 @@ func advance(seconds: float, enemies: Array[LawnZombie]) -> void:
 	position.x += 600.0 * seconds
 	for enemy in enemies:
 		if enemy.alive and enemy.row == row and enemy.position.x >= previous - 55 and enemy.position.x <= position.x + 55:
-			enemy.take_damage(enemy.health)
+			enemy.take_damage(enemy.health, DamageContext.create(DamageContext.CRUSH, &"lawn_mower"))
 	if position.x > 1410:
 		spent = true
 		visible = false

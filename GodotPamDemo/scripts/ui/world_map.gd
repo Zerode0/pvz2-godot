@@ -10,6 +10,7 @@ const CARD_CENTER := 512.0
 @export_group("Navigation")
 @export var initial_view: View = View.WORLDS
 @export_file("*.tscn") var home_scene_path := "res://scenes/login.tscn"
+@export_file("*.tscn") var development_sandbox_scene_path := "res://scenes/development_sandbox.tscn"
 @export_file("*.json") var catalog_path := "res://data/adventure/worlds.json"
 @export var progress_path := ""
 
@@ -19,6 +20,7 @@ const CARD_CENTER := 512.0
 @onready var page_title: Label = %PageTitle
 @onready var breadcrumb: Label = %Breadcrumb
 @onready var back_button: Button = %BackButton
+@onready var development_sandbox_button: Button = %DevelopmentSandboxButton
 @onready var enter_button: Button = %EnterWorldButton
 @onready var start_button: Button = %StartLevelButton
 @onready var status_label: Label = %StatusLabel
@@ -73,6 +75,11 @@ func _close_plant_preview() -> void:
 	set_process_input(true)
 	if is_instance_valid(_preview_return_focus):
 		_preview_return_focus.grab_focus()
+
+func open_development_sandbox() -> void:
+	if Engine.is_editor_hint() or SceneTransition.busy:
+		return
+	SceneTransition.change_scene(development_sandbox_scene_path)
 
 func _ready() -> void:
 	_fit_reference_canvas()

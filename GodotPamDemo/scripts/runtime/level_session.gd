@@ -17,6 +17,8 @@ var zombie_data: Dictionary
 var director := WaveDirector.new()
 var plants: Dictionary = {}
 var zombies: Array[LawnZombie] = []
+var dying_zombies: Array[LawnZombie] = []
+var dying_plants: Array[LawnPlant] = []
 var mowers: Array[LawnMower] = []
 var projectiles: Array[Dictionary] = []
 var suns: Array[Dictionary] = []
@@ -89,6 +91,8 @@ func reset_level() -> void:
 			child.queue_free()
 	plants.clear()
 	zombies.clear()
+	dying_zombies.clear()
+	dying_plants.clear()
 	mowers.clear()
 	projectiles.clear()
 	suns.clear()
@@ -103,6 +107,7 @@ func reset_level() -> void:
 	sky_clock = float(level_data.sky_sun.first_delay)
 	paused = false
 	shovel = false
+	selected = deck[mini(1, deck.size() - 1)]
 	speed = 1
 	set_phase(Phase.READY)
 	notice_time = 0.0
@@ -138,18 +143,25 @@ func set_speed(value: int) -> void:
 func set_shovel(value: bool) -> void:
 	shovel = value
 
+func cancel_selection() -> void:
+	selected = ""
+	shovel = false
+
 func select_plant(kind: String) -> void:
 	if kind in deck:
 		selected = kind
 		shovel = false
 
 func advance_seconds(seconds: float) -> void:
-	if phase != Phase.PLAYING or paused or seconds <= 0.0:
+	if phase == Phase.READY or paused or seconds <= 0.0:
 		return
 	_accumulator += seconds
-	while _accumulator + 0.0000001 >= STEP and phase == Phase.PLAYING:
+	while _accumulator + 0.0000001 >= STEP:
 		_accumulator -= STEP
-		_simulate(STEP)
+		if phase == Phase.PLAYING:
+			_simulate(STEP)
+		else:
+			combat.advance_deaths(STEP)
 
 func advance_ready_visuals(seconds: float) -> void:
 	for plant: LawnPlant in plants.values():
@@ -163,7 +175,7 @@ func _simulate(seconds: float) -> void:
 	pickups.advance_sky(seconds)
 	combat.advance(seconds)
 	pickups._advance_suns(seconds)
-	if automatic_victory and phase == Phase.PLAYING and director.complete() and zombies.is_empty():
+	if automatic_victory and phase == Phase.PLAYING and director.complete() and zombies.is_empty() and dying_zombies.is_empty() and dying_plants.is_empty():
 		set_phase(Phase.VICTORY)
 
 func try_plant(cell: Vector2i) -> bool:

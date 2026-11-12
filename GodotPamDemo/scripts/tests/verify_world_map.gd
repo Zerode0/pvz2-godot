@@ -80,8 +80,25 @@ func _run() -> void:
 	if not check(current_scene.scene_file_path == "res://scenes/world_map.tscn" and current_scene.view == current_scene.View.WORLDS,
 			"Play must enter the world entrance"):
 		return
-	await capture("worlds")
 	var map = current_scene
+	map.development_sandbox_button.pressed.emit()
+	await transition.transition_finished
+	if not check(current_scene.scene_file_path == "res://scenes/development_sandbox.tscn"
+			and current_scene.phase == current_scene.Phase.PLAYING,
+			"World entry must open the development sandbox"):
+		return
+	current_scene.hud.map_requested.emit()
+	await transition.transition_finished
+	if not check(current_scene.scene_file_path == "res://scenes/frontyard_map.tscn"
+			and current_scene.view == current_scene.View.LEVELS,
+			"Development sandbox must return to the level map"):
+		return
+
+	map = current_scene
+	map._on_back()
+	if not check(map.view == map.View.WORLDS, "Returning from the sandbox must allow navigation back to worlds"):
+		return
+	await capture("worlds")
 	if not check(map.catalog.worlds.size() == 13, "All 13 normal reference worlds must be available"):
 		return
 	key(KEY_HOME)

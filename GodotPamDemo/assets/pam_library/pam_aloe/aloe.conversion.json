@@ -1,0 +1,18 @@
+{
+  "tool": "LambdaEd1th/pam-viewer",
+  "version": "v0.1.1",
+  "source": "aloe.pam",
+  "source_sha256": "b57d7684bc6184af9dec961959f4312aa9d69e77d7fed3fbaa8470de0b388e16",
+  "images": 34,
+  "sprites": 29,
+  "main_frames": 456,
+  "frame_rate": 30,
+  "loaded_images": 34,
+  "missing_images": [],
+  "content_bounds": {
+    "x": 3.2445411682128906,
+    "y": -79.84856414794922,
+    "width": 477.98089599609375,
+    "height": 428.1794738769531
+  }
+}

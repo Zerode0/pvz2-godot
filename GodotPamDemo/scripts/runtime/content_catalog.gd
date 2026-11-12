@@ -16,14 +16,53 @@ func load_actor_catalog(actor_path: String) -> Error:
 func _load_actors(actor_path: String) -> void:
 	plants = {}
 	zombies = {}
+	_load_actor_part(actor_path, [])
+
+func _load_actor_part(actor_path: String, ancestors: Array[String]) -> void:
+	if actor_path in ancestors:
+		errors.append("Circular actor catalog include: " + actor_path)
+		return
 	var actors := _read_object(actor_path)
 	if int(actors.get("schema_version", 0)) != 1:
 		errors.append("Actor catalog must use schema_version 1")
 	if not actors.get("plants") is Dictionary or not actors.get("zombies") is Dictionary:
 		errors.append("Actor catalog requires plants and zombies objects")
 		return
-	plants = actors.plants
-	zombies = actors.zombies
+	var chain: Array[String] = ancestors.duplicate()
+	chain.append(actor_path)
+	for included in actors.get("includes", []):
+		_load_actor_part(str(included), chain)
+	for group_name in ["plants", "zombies"]:
+		var destination: Dictionary = plants if group_name == "plants" else zombies
+		for kind: String in actors[group_name]:
+			if destination.has(kind):
+				errors.append("Duplicate actor: " + kind)
+			else:
+				destination[kind] = actors[group_name][kind]
+	for override_field in ["reaction_catalog", "visual_catalog", "death_catalog"]:
+		if actors.has(override_field):
+			_apply_actor_overrides(str(actors[override_field]))
+
+func _apply_actor_overrides(path: String) -> void:
+	var overrides := _read_object(path)
+	if int(overrides.get("schema_version", 0)) != 1:
+		errors.append("Actor overrides must use schema_version 1: " + path)
+		return
+	for group_name in ["plants", "zombies"]:
+		var destination: Dictionary = plants if group_name == "plants" else zombies
+		var changes: Dictionary = overrides.get(group_name, {})
+		for kind: String in changes:
+			if not destination.has(kind):
+				errors.append("Unknown actor override: " + kind)
+			else:
+				var previous_scale := float(destination[kind].get("display_scale", 1.0))
+				var previous_height := float(destination[kind].get("height", 100.0))
+				destination[kind].merge(changes[kind], true)
+				if changes[kind].has("display_scale_multiplier"):
+					var multiplier := float(changes[kind].display_scale_multiplier)
+					destination[kind].display_scale = previous_scale * multiplier
+					if not changes[kind].has("height"):
+						destination[kind].height = previous_height * multiplier
 
 func load_content(level_path: String) -> Error:
 	errors.clear()
@@ -75,16 +114,19 @@ func _validate_actors() -> void:
 			for key in ["animation", "display_scale", "health"]:
 				if not definition.has(key):
 					errors.append("Missing actor field: %s.%s" % [kind, key])
-			if not ResourceLoader.exists(str(definition.get("animation", ""))):
+			var animation_path := str(definition.get("animation", ""))
+			var animation_exists := FileAccess.file_exists(animation_path) if animation_path.get_extension() == "json" else ResourceLoader.exists(animation_path)
+			if not animation_exists:
 				errors.append("Missing animation for " + kind)
 			if float(definition.get("health", 0)) <= 0:
 				errors.append("Actor health must be positive: " + kind)
+			_validate_death_responses(kind, definition.get("death_responses", {}))
 	for kind: String in plants:
 		var definition: Dictionary = plants[kind]
 		for key in ["title", "cost", "recharge", "behavior", "icon"]:
 			if not definition.has(key):
 				errors.append("Missing plant field: %s.%s" % [kind, key])
-		if str(definition.get("behavior", "")) not in ["sun", "shoot", "block"]:
+		if str(definition.get("behavior", "")) not in ["sun", "shoot", "block", "display"]:
 			errors.append("Unsupported plant behavior: " + kind)
 		if float(definition.get("recharge", 0)) <= 0:
 			errors.append("Plant recharge must be positive: " + kind)
@@ -97,13 +139,61 @@ func _validate_actors() -> void:
 				if not definition.has(key):
 					errors.append("Missing projectile field: %s.%s" % [kind, key])
 			var projectile: Dictionary = definition.get("projectile", {})
+			_validate_damage_context(kind + ".projectile", projectile)
 			for key in ["texture", "speed", "scale", "hit_radius", "despawn_x"]:
 				if not projectile.has(key):
 					errors.append("Missing projectile parameter: %s.%s" % [kind, key])
 	for kind: String in zombies:
+		_validate_damage_context(kind + ".bite_context", zombies[kind].get("bite_context", {}))
 		for key in ["speed", "bite_damage", "bite_interval", "walk_clip", "bite_clip"]:
 			if not zombies[kind].has(key):
 				errors.append("Missing zombie field: %s.%s" % [kind, key])
+
+func _validate_damage_context(owner: String, context: Variant) -> void:
+	if not context is Dictionary:
+		errors.append("Damage context must be an object: " + owner)
+		return
+	for field in ["damage_type", "death_style"]:
+		if context.has(field) and not context[field] is String:
+			errors.append("Damage context field must be a string: %s.%s" % [owner, field])
+
+func _validate_death_responses(kind: String, responses: Variant) -> void:
+	if not responses is Dictionary:
+		errors.append("death_responses must be an object: " + kind)
+		return
+	for style: String in responses:
+		var owner := kind + ".death_responses." + style
+		var response: Variant = responses[style]
+		if not response is Dictionary:
+			errors.append("Death response must be an object: " + owner)
+			continue
+		var mode := str(response.get("mode", "actor"))
+		if mode not in ["actor", "replace", "disappear"]:
+			errors.append("Unknown death response mode: " + owner)
+			continue
+		if mode == "disappear":
+			continue
+		var clips: Variant = response.get("clips", [])
+		if not clips is Array or clips.is_empty():
+			errors.append("Death response requires a clip sequence: " + owner)
+		else:
+			for clip: Variant in clips:
+				if not clip is String or str(clip).is_empty():
+					errors.append("Death clip must be a nonempty string: " + owner)
+		var duration: Variant = response.get("fade_duration", 0.3)
+		if not (duration is float or duration is int) or not is_finite(float(duration)) or float(duration) < 0.0:
+			errors.append("Death fade duration must be finite and nonnegative: " + owner)
+		if mode == "replace":
+			var path := str(response.get("animation", ""))
+			if not path.begins_with("res://") or path.get_extension() not in ["json", "tres"]:
+				errors.append("Replacement death requires an engine animation path: " + owner)
+		var commands: Variant = response.get("advance_commands", {})
+		if not commands is Dictionary:
+			errors.append("Death advance_commands must be an object: " + owner)
+		else:
+			for clip: String in commands:
+				if not clips is Array or clip not in clips or not commands[clip] is String or str(commands[clip]).is_empty():
+					errors.append("Death command must name a sequence clip and event: " + owner)
 
 func _read_object(path: String) -> Dictionary:
 	var file := FileAccess.open(path, FileAccess.READ)

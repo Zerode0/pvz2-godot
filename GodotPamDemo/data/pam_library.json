@@ -1,0 +1,399 @@
+{
+  "auxiliary": {
+    "pam_crazydave": {
+      "animation": "res://data/animations/pam_crazydave.tres",
+      "animation_format": "pam",
+      "animation_test": true,
+      "clips": [
+        "anim_enter",
+        "anim_idle",
+        "anim_smalltalk",
+        "anim_mediumtalk",
+        "anim_blahblah",
+        "anim_crazyblahblah",
+        "anim_leave",
+        "anim_taco_enter",
+        "anim_taco_talk",
+        "anim_taco_eat",
+        "anim_taco_idle"
+      ],
+      "display_scale": 0.0680250443766895,
+      "health": 150.0,
+      "height": 85.0,
+      "icon": "res://assets/pam_library/icons/pam_crazydave.png",
+      "idle_clip": "anim_idle",
+      "preview_bounds": [
+        21.8891696929932,
+        25.3870124816895,
+        556.021911621094,
+        1249.53979492188
+      ],
+      "source_name": "CRAZYDAVE.PAM",
+      "title": "疯狂戴夫（PAM）"
+    },
+    "pam_vase_brown": {
+      "animation": "res://data/animations/pam_vase_brown.tres",
+      "animation_format": "pam",
+      "animation_test": true,
+      "clips": [
+        "drop",
+        "idle",
+        "open",
+        "reveal",
+        "close",
+        "break",
+        "break2"
+      ],
+      "display_scale": 0.566666724310987,
+      "health": 150.0,
+      "height": 85.0,
+      "icon": "res://assets/pam_library/icons/pam_vase_brown.png",
+      "idle_clip": "idle",
+      "preview_bounds": [
+        137.399993896484,
+        121.050003051758,
+        115.0,
+        149.999984741211
+      ],
+      "source_name": "VASE_BROWN.PAM",
+      "title": "棕色花瓶（PAM）"
+    }
+  },
+  "plants": {
+    "pam_aloe": {
+      "animation": "res://data/animations/pam_aloe.tres",
+      "animation_format": "pam",
+      "animation_test": true,
+      "behavior": "display",
+      "clips": [
+        "idle",
+        "idle2",
+        "attack",
+        "idle_nocharge",
+        "idle_nocharge2",
+        "charged",
+        "plantfood_start",
+        "plantfood_loop",
+        "plantfood_end",
+        "water"
+      ],
+      "cost": 0.0,
+      "display_scale": 0.611730784689336,
+      "health": 150.0,
+      "height": 85.0,
+      "icon": "res://assets/pam_library/icons/pam_aloe.png",
+      "idle_clip": "idle",
+      "preview_bounds": [
+        118.699996948242,
+        109.400001525879,
+        155.150009155273,
+        138.950012207031
+      ],
+      "recharge": 0.1,
+      "source_name": "aloe.pam",
+      "title": "芦荟（PAM）"
+    },
+    "pam_chomper": {
+      "animation": "res://data/animations/pam_chomper.tres",
+      "animation_format": "pam",
+      "animation_test": true,
+      "behavior": "display",
+      "clips": [
+        "idle",
+        "idle2",
+        "idle3",
+        "idle4",
+        "bite",
+        "bite_end",
+        "special",
+        "special_idle",
+        "special_end",
+        "plantfood_on",
+        "plantfood",
+        "plantfood_off",
+        "plantfood_burp",
+        "plantfood_burp_end",
+        "water"
+      ],
+      "cost": 0.0,
+      "display_scale": 0.47793078318975,
+      "health": 150.0,
+      "height": 85.0,
+      "icon": "res://assets/pam_library/icons/pam_chomper.png",
+      "idle_clip": "idle",
+      "preview_bounds": [
+        124.299995422363,
+        65.6999969482422,
+        153.5,
+        177.850021362305
+      ],
+      "recharge": 0.1,
+      "source_name": "CHOMPER.PAM",
+      "title": "大嘴花（PAM）"
+    },
+    "pam_nightshade": {
+      "animation": "res://data/animations/pam_nightshade.tres",
+      "animation_format": "pam",
+      "animation_test": true,
+      "behavior": "display",
+      "clips": [
+        "idle",
+        "idle2",
+        "attack",
+        "plantfood",
+        "water"
+      ],
+      "cost": 0.0,
+      "display_scale": 0.615495990176036,
+      "health": 150.0,
+      "height": 85.0,
+      "icon": "res://assets/pam_library/icons/pam_nightshade.png",
+      "idle_clip": "idle",
+      "preview_bounds": [
+        106.800003051758,
+        102.599998474121,
+        154.800003051758,
+        138.100006103516
+      ],
+      "recharge": 0.1,
+      "source_name": "nightshade.pam",
+      "title": "暗影茄子（PAM）"
+    },
+    "pam_sporeshroom": {
+      "animation": "res://data/animations/pam_sporeshroom.tres",
+      "animation_format": "pam",
+      "animation_test": true,
+      "behavior": "display",
+      "clips": [
+        "idle",
+        "idle2",
+        "attack",
+        "plantfood",
+        "water",
+        "grow"
+      ],
+      "cost": 0.0,
+      "display_scale": 0.673534048469143,
+      "health": 150.0,
+      "height": 85.0,
+      "icon": "res://assets/pam_library/icons/pam_sporeshroom.png",
+      "idle_clip": "idle",
+      "preview_bounds": [
+        120.464408874512,
+        117.849998474121,
+        117.435585021973,
+        126.200004577637
+      ],
+      "recharge": 0.1,
+      "source_name": "SPORESHROOM_PROJECTILE.PAM",
+      "title": "孢子菇（PAM）"
+    }
+  },
+  "schema_version": 1.0,
+  "sources": [
+    {
+      "animation": "res://data/animations/pam_iceage_weasel.tres",
+      "existing": false,
+      "group": "zombies",
+      "id": "pam_iceage_weasel",
+      "sha256": "00a1357718d916f6d657722ffc9e21a44312836a32795792303fb6bbb85b9efe",
+      "source": "reference/pam-resources/jiangnangame-Gekota-e567741/fail_example/ZOMBIE_ICEAGE_WEASELHOARDER.PAM"
+    },
+    {
+      "animation": "res://data/animations/zombie_snowpea.tres",
+      "existing": true,
+      "group": "zombies",
+      "id": "snowpea_test",
+      "sha256": "2bdfb1a5052121c65e0f01837d02dd026e465bc99ed9a5e7e3f8d0494ce5f521",
+      "source": "reference/pam-resources/jiangnangame-Gekota-e567741/fail_example/ZOMBIE_SNOWPEA.PAM"
+    },
+    {
+      "animation": "res://data/animations/pam_sporeshroom.tres",
+      "existing": false,
+      "group": "plants",
+      "id": "pam_sporeshroom",
+      "sha256": "a4d4ec1c7266867c83646841b80d5669086df4e2fa504dbdc13a21e247d24a08",
+      "source": "reference/pam-resources/jiangnangame-Gekota-e567741/fail_example/SPORESHROOM_PROJECTILE.PAM"
+    },
+    {
+      "animation": "res://data/animations/pam_aloe.tres",
+      "existing": true,
+      "group": "plants",
+      "id": "pam_aloe",
+      "sha256": "b8a189e8cba533617a8a3e2c9b935affefc82f1325c8af8d5002b9f54b38f17a",
+      "source": "reference/pam-resources/jiangnangame-ReadPam-4963af4/example/ALOE_HEAL_EFFECT.PAM"
+    },
+    {
+      "animation": "res://data/animations/pam_chomper.tres",
+      "existing": false,
+      "group": "plants",
+      "id": "pam_chomper",
+      "sha256": "389621af186fa7112f0030eb8ddc30a809832d273634225a0173dee90dacc81c",
+      "source": "reference/pam-resources/jiangnangame-ReadPam-4963af4/example/CHOMPER.PAM"
+    },
+    {
+      "animation": "res://data/animations/pam_crazydave.tres",
+      "existing": false,
+      "group": "auxiliary",
+      "id": "pam_crazydave",
+      "sha256": "e541d0b7f6dff4aa6c88baff9bb4ced812bc0d79023cfbb43a37b1ddccc7aef1",
+      "source": "reference/pam-resources/jiangnangame-ReadPam-4963af4/example/CRAZYDAVE.PAM"
+    },
+    {
+      "animation": "res://data/animations/peashooter.tres",
+      "existing": true,
+      "group": "plants",
+      "id": "peashooter",
+      "sha256": "10f1cf57a1a1b1fb36a318d4e89f0f548a72ff7f0c289d8fc9990da27fc12614",
+      "source": "reference/pam-resources/jiangnangame-ReadPam-4963af4/example/PEASHOOTER.PAM"
+    },
+    {
+      "animation": "res://data/animations/sunflower.tres",
+      "existing": true,
+      "group": "plants",
+      "id": "sunflower",
+      "sha256": "95fb6012cdebfe64b7655e6e2f514f19d3a2a2fe1e4a0b6ac538b13e429b3202",
+      "source": "reference/pam-resources/lambdaed1th-pam-codec-2badec2/sample/sunflower/SUNFLOWER.PAM"
+    },
+    {
+      "animation": "res://data/animations/pam_vase_brown.tres",
+      "existing": false,
+      "group": "auxiliary",
+      "id": "pam_vase_brown",
+      "sha256": "3a1998de7deab8adaacdbca5ec22c9356e0c2c963b1653e3416fd95a3c28ffb3",
+      "source": "reference/pam-resources/jiangnangame-ReadPam-4963af4/example/VASE_BROWN.PAM"
+    },
+    {
+      "animation": "res://data/animations/pam_aloe.tres",
+      "existing": false,
+      "group": "plants",
+      "id": "pam_aloe",
+      "sha256": "b57d7684bc6184af9dec961959f4312aa9d69e77d7fed3fbaa8470de0b388e16",
+      "source": "reference/pam-resources/lambdaed1th-pam-codec-2badec2/sample/aloe/aloe.pam"
+    },
+    {
+      "animation": "res://data/animations/pam_nightshade.tres",
+      "existing": false,
+      "group": "plants",
+      "id": "pam_nightshade",
+      "sha256": "9d4b69f1688af70ec430fc7a781f9c99f38363b29ece1d87ebfa436e114ad06a",
+      "source": "reference/pam-resources/lambdaed1th-pam-codec-2badec2/sample/nightshade/nightshade.pam"
+    },
+    {
+      "animation": "res://data/animations/wallnut.tres",
+      "existing": true,
+      "group": "plants",
+      "id": "wallnut",
+      "sha256": "0ef2a61e023225f198d9849b4dfb9aea9608a49ea8cd5cfd500b31db3b6d035b",
+      "source": "reference/pam-resources/lambdaed1th-pam-codec-2badec2/sample/wallnut/wallnut.pam"
+    }
+  ],
+  "unavailable": [
+    {
+      "missing_images": [
+        "sunshroom_27x28|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_27X28",
+        "sunshroom_7x12|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_7X12",
+        "sunshroom_5x6|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_5X6",
+        "sunshroom_10x7|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_10X7",
+        "sunshroom_27x29|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_27X29",
+        "sunshroom_15x25|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_15X25",
+        "sunshroom_22x24|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_22X24",
+        "sunshroom_45x31|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_45X31",
+        "sunshroom_17x15|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_17X15",
+        "sunshroom_8x9|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_8X9",
+        "sunshroom_16x16|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_16X16",
+        "sunshroom_12x10|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_12X10",
+        "sunshroom_8x8|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_8X8",
+        "sunshroom_10x10|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_10X10",
+        "sunshroom_11x16|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_11X16",
+        "sunshroom_19x16|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_19X16",
+        "sunshroom_45x32|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_45X32",
+        "sunshroom_10x8|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_10X8",
+        "sunshroom_13x9|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_13X9",
+        "sunshroom_60x45|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_60X45",
+        "sunshroom_12x8|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_12X8",
+        "sunshroom_9x9|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_9X9",
+        "sunshroom_15x12|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_15X12",
+        "sunshroom_8x6|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_8X6",
+        "sunshroom_21x22|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_21X22",
+        "sunshroom_12x19|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_12X19",
+        "sunshroom_17x19|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_17X19",
+        "sunshroom_7x6|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_7X6",
+        "sunshroom_8x6_2|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_8X6_2",
+        "sunshroom_13x12|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_13X12",
+        "sunshroom_35x36|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_35X36",
+        "sunshroom_17x11|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_17X11",
+        "sunshroom_47x49|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_47X49",
+        "sunshroom_37x39|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_37X39",
+        "sunshroom_20x34|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_20X34",
+        "sunshroom_31x33|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_31X33",
+        "sunshroom_69x47|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_69X47",
+        "sunshroom_24x22|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_24X22",
+        "sunshroom_11x12|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_11X12",
+        "sunshroom_24x23|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_24X23",
+        "sunshroom_13x14|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_13X14",
+        "sunshroom_15x23|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_15X23",
+        "sunshroom_27x23|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_27X23",
+        "sunshroom_69x48|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_69X48",
+        "sunshroom_10x16|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_10X16",
+        "sunshroom_6x8|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_6X8",
+        "sunshroom_20x15|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_20X15",
+        "sunshroom_12x11|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_12X11",
+        "sunshroom_103x76|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_103X76",
+        "sunshroom_51x53|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_51X53",
+        "sunshroom_26x46|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_26X46",
+        "sunshroom_41x45|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_41X45",
+        "sunshroom_18x20|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_18X20",
+        "sunshroom_20x31|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_20X31",
+        "sunshroom_34x33|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_34X33",
+        "sunshroom_26x19|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_26X19",
+        "sunshroom_94x64|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_94X64",
+        "sunshroom_32x29|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_32X29",
+        "sunshroom_36x31|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_36X31",
+        "sunshroom_95x65|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_95X65",
+        "sunshroom_12x21|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_12X21",
+        "sunshroom_7x10|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_7X10",
+        "sunshroom_62x65|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_62X65",
+        "sunshroom_14x16_2|IMAGE_PLANT_SUNSHROOM_SUNSHROOM_14X16_2"
+      ],
+      "reason": "Image mapping incomplete",
+      "source": "reference/pam-resources/jiangnangame-ReadPam-4963af4/example/SUNSHROOM.PAM"
+    }
+  ],
+  "zombies": {
+    "pam_iceage_weasel": {
+      "animation": "res://data/animations/pam_iceage_weasel.tres",
+      "animation_format": "pam",
+      "animation_test": true,
+      "bite_clip": "eat_loop",
+      "bite_damage": 30.0,
+      "bite_interval": 0.8,
+      "clips": [
+        "idle",
+        "walk",
+        "eat_start",
+        "eat_loop",
+        "eat stop",
+        "weasel_die",
+        "weasel_shock",
+        "weasel_burn"
+      ],
+      "death_clip": "weasel_die",
+      "display_scale": 0.427804152928594,
+      "health": 150.0,
+      "height": 32.0,
+      "icon": "res://assets/pam_library/icons/pam_iceage_weasel.png",
+      "idle_clip": "walk",
+      "preview_bounds": [
+        143.397476196289,
+        147.651809692383,
+        202.967330932617,
+        74.8005828857422
+      ],
+      "source_name": "ZOMBIE_ICEAGE_WEASELHOARDER.PAM",
+      "speed": 20.0,
+      "title": "冰鼬（PAM）",
+      "walk_clip": "walk"
+    }
+  }
+}

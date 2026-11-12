@@ -39,6 +39,7 @@ FrontyardLevel 在初始化实体和 HUD 前接收请求。通关身份取关卡
 | `remove_plant(cell) -> bool` | 移除指定格植物；可用于准备布阵及清理 |
 | `spawn_zombie(kind, row) -> LawnZombie` | 通过实际战斗路径生成并返回实体；未知 ID、行越界、未开始或暂停返回 null |
 | `select_plant(kind)` / `set_shovel(value)` | 改变玩家当前操作 |
+| `cancel_selection()` | 清除植物选择并退出铲子；`selected` 为空时，`try_plant()` 不种植，显式 `plant(kind, cell)` 仍可用 |
 | `set_paused(value)` / `toggle_pause()` | 战斗阶段暂停或继续 |
 | `set_speed(value)` | 设置 1 或 2 倍；实际场景按倍率推进，`advance_seconds` 接收游戏时间 |
 | `start_level()` / `reset_level()` | 开始、清理并重开；普通关卡重开回准备，开发测试关卡立即开始 |
@@ -58,6 +59,21 @@ HUD 的 `refresh(session)` 已通过这一快照更新；鼠标种植预览已�
 ## 完成事件
 
 `level_finished(result: Dictionary)` 在每局首次进入胜利/失败时发出，`result` 使用上述状态快照；`reset_level()` 开启新一局的事件周期。原有 `phase_changed`、`run_reset` 保留。前院表现层继续记录通关；开发测试关卡继续跳过通关保存。
+
+僵尸生命归零即退出 `zombies`、增加 `defeated`，所以 `zombie_count` 只包含存活敌人。植物退出 `plants` 并立即释放格子。死亡实体进入 `dying_zombies` / `dying_plants` 播放死亡及淡出，由同一单局时钟推进；暂停/倍速同步，重开会清空。自动胜利等最后的死亡表现结束后触发。失败后 `advance_seconds()` 仅推进已有尸体的释放，战斗与 `elapsed` 保持停止。
+
+## 角色受击与死亡调用
+
+不同伤害来源使用可选 `DamageContext` 和 `death_responses`；独立死亡效果、片段序列与事件、映射证据和调用例见 [damage-death-responses.md](damage-death-responses.md)。省略上下文时保持普通死亡。
+
+| 用途 | 调用入口 | 生命周期 |
+| --- | --- | --- |
+| 真实战斗伤害 | `LawnUnit.take_damage(amount, context = null)` | 实体自动闪白，有 `hit_clip` 时播放源受击。植物动作事件未完成时只闪白，保证发射/产阳光。致死发一次 `died`，退出索敌/占格后按致死上下文选择死亡表现。豌豆、割草机和后续伤害来源复用此入口。 |
+| 只控制闪白表现 | `PamPlayer.set_hit_flash(strength)`，强度 0–1 | PAM 与 `SampledActorPlayer` 使用同一接口；调用方按自身展示时钟改变强度并归零，接口本身不扣血、不计时、不释放实体。战斗实体的受击衰减由 `LawnUnit` 驱动。 |
+| 接入角色的死亡 | 在角色定义配置 `death_clip`、`death_clips_by_idle`、`death_fade_duration` | 填写该主体实际动作名；共用 `LawnUnit` 与 `CombatSystem.advance_deaths()`，无需复制雪豌豆逻辑。无片段时停住当前姿态并淡出。全目录配置、证据与生成入口见 `actor-reactions.md`。 |
+| 图鉴或独立动画展示 | `ActorAnimationFactory.create(definition)` 返回播放器，调用 `play_clip(name, false)`，监听 `clip_finished(clip)` | 展示入口负责自己的时钟、结束表现和播放器释放；动作播放不会触发战斗死亡统计。 |
+
+这些入口复用共享动画数据，每个播放器的材质和播放状态独立。实际战斗中的暂停、倍速、重开和死亡后释放由单局统一管理；目前雪豌豆已接入原生倒地和淡出，单帧头/手组合尚未接入飞散效果。
 
 ## 验证入口
 

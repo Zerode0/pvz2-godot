@@ -11,6 +11,18 @@ var alive: bool = true
 var animation: PamPlayer
 var visual: Node2D
 var _flash: float = 0.0
+var _hit_clip: String = ""
+var _reaction_return_clip: String = ""
+var _death_clip: String = ""
+var _death_fading := false
+var _death_fade_elapsed := 0.0
+var _death_context: DamageContext
+var _death_response: Dictionary = {}
+var _death_animation: PamPlayer
+var _death_clips: Array[String] = []
+var _death_step := 0
+var _death_fade_duration := 0.3
+var _death_advance_requested := false
 
 func setup(unit_kind: String, lane: int, data: Dictionary) -> void:
 	kind = unit_kind
@@ -20,38 +32,181 @@ func setup(unit_kind: String, lane: int, data: Dictionary) -> void:
 	max_health = health
 	alive = true
 	var shadow := Sprite2D.new()
+	shadow.name = "GroundShadow"
 	shadow.texture = preload("res://assets/Shadow.png")
-	shadow.scale = Vector2(0.43, 0.34)
+	var shadow_scale: Array = data.get("shadow_scale", [0.43, 0.34])
+	var shadow_offset: Array = data.get("shadow_offset", [0.0, 0.0])
+	shadow.scale = Vector2(float(shadow_scale[0]), float(shadow_scale[1]))
+	shadow.position = Vector2(float(shadow_offset[0]), float(shadow_offset[1]))
+	shadow.visible = bool(data.get("shadow_visible", true))
 	add_child(shadow)
 	visual = Node2D.new()
 	add_child(visual)
-	var asset := load(str(data.animation)) as PamAnimationAsset
-	animation = PamPlayer.new()
-	animation.name = "PAM"
-	visual.add_child(animation)
-	var size_scale: float = float(data.display_scale)
-	animation.scale = Vector2.ONE * size_scale
-	animation.position = -asset.origin * size_scale
-	if animation.load_animation(asset) != OK:
+	animation = ActorAnimationFactory.create(data)
+	if animation == null:
 		push_error("Could not load animation for " + kind)
+		return
+	animation.name = "Animation"
+	visual.add_child(animation)
 	animation.set_process(false)
+	animation.clip_finished.connect(_on_reaction_finished)
+	animation.animation_command.connect(_on_death_command)
 
-func take_damage(amount: float) -> void:
-	if not alive:
+func take_damage(amount: float, context: DamageContext = null) -> void:
+	if not alive or amount <= 0.0:
 		return
 	health = maxf(0.0, health - amount)
 	_flash = 0.13
+	_update_hit_flash()
 	queue_redraw()
 	if health <= 0.0:
 		alive = false
+		_death_context = context.snapshot() if context != null else DamageContext.create()
+		_begin_death()
 		died.emit(self)
+	else:
+		_begin_hit_reaction()
+
+## Action owners can defer a reaction while a source gameplay event is pending.
+func _can_play_hit_reaction() -> bool:
+	return true
+
+func _begin_hit_reaction() -> void:
+	var clip := str(definition.get("hit_clip", ""))
+	if not _hit_clip.is_empty() or not animation.clips.has(clip) or not _can_play_hit_reaction():
+		return
+	_reaction_return_clip = animation.current_clip
+	_hit_clip = clip
+	animation.play_clip(clip, false)
+
+func _begin_death() -> void:
+	var by_idle: Dictionary = definition.get("death_clips_by_idle", {})
+	var previous := _reaction_return_clip if not _hit_clip.is_empty() else animation.current_clip
+	_hit_clip = ""
+	var responses: Dictionary = definition.get("death_responses", {})
+	# Explicit normal overrides elemental damage; otherwise try style, then type.
+	var keys: Array[StringName] = [_death_context.death_style, _death_context.damage_type]
+	for key in keys:
+		if key == DamageContext.NORMAL:
+			break
+		if responses.has(String(key)) and _try_death_response(responses[String(key)]):
+			return
+	var normal_clip := str(by_idle.get(previous, definition.get("death_clip", "")))
+	if _try_death_response({"mode": "actor", "clips": [normal_clip]}):
+		return
+	_death_response = {"mode": "fade", "clips": []}
+	_death_fade_duration = float(definition.get("death_fade_duration", 0.3))
+	animation.playing = false
+	_death_fading = true
+
+## Snapshots let completion listeners inspect the fatal hit without retaining its source node.
+func get_death_context() -> DamageContext:
+	return _death_context.snapshot() if _death_context != null else null
+
+func get_death_response() -> Dictionary:
+	return _death_response.duplicate(true)
+
+func _try_death_response(response: Dictionary) -> bool:
+	var mode := str(response.get("mode", "actor"))
+	if mode == "disappear":
+		_death_response = response.duplicate(true)
+		animation.playing = false
 		visible = false
 		queue_free()
+		return true
+	if mode not in ["actor", "replace"]:
+		return false
+	var player := animation
+	if mode == "replace":
+		var path := str(response.get("animation", ""))
+		var exists := FileAccess.file_exists(path) if path.ends_with(".json") else ResourceLoader.exists(path)
+		if not exists:
+			return false
+		player = ActorAnimationFactory.create(response)
+		if player == null:
+			return false
+	var clips: Array[String] = []
+	clips.assign(response.get("clips", []))
+	var valid := not clips.is_empty()
+	for clip in clips:
+		valid = valid and player.clips.has(clip)
+	if not valid:
+		if player != animation:
+			player.free()
+		return false
+	# Only replace the body after the entire sequence and resource are available.
+	_death_response = response.duplicate(true)
+	_death_animation = player
+	_death_clips = clips
+	_death_step = 0
+	_death_fade_duration = float(response.get("fade_duration", definition.get("death_fade_duration", 0.3)))
+	if player != animation:
+		animation.playing = false
+		animation.visible = false
+		get_node("GroundShadow").visible = bool(response.get("shadow_visible", false))
+		player.name = "DeathEffect"
+		visual.add_child(player)
+		player.set_process(false)
+		player.clip_finished.connect(_on_reaction_finished)
+		player.animation_command.connect(_on_death_command)
+	_death_clip = _death_clips[0]
+	player.play_clip(_death_clip, false)
+	return true
+
+func _advance_death_clip() -> void:
+	_death_advance_requested = false
+	if _death_fading:
+		return
+	_death_step += 1
+	if _death_step < _death_clips.size():
+		_death_clip = _death_clips[_death_step]
+		_death_animation.play_clip(_death_clip, false)
+	else:
+		_death_animation.playing = false
+		_death_fading = true
+
+func _on_death_command(command: String, _argument: String) -> void:
+	if alive or _death_fading or _death_advance_requested or _death_animation == null:
+		return
+	var commands: Dictionary = _death_response.get("advance_commands", {})
+	if commands.has(_death_clip) and command == str(commands[_death_clip]):
+		# Finish dispatching this source frame before selecting the next clip.
+		_death_animation.playing = false
+		_death_advance_requested = true
+
+## Driven by the session clock after removal from occupancy and target lists.
+func advance_death(seconds: float) -> void:
+	if _death_advance_requested:
+		_advance_death_clip()
+	advance_visual(seconds)
+	if _death_animation != null and _death_animation != animation:
+		_death_animation.advance_seconds(seconds)
+	if _death_advance_requested:
+		_advance_death_clip()
+	if not _death_fading:
+		return
+	_death_fade_elapsed += seconds
+	var duration := _death_fade_duration
+	modulate.a = maxf(0.0, 1.0 - _death_fade_elapsed / duration) if duration > 0.0 else 0.0
+	if modulate.a <= 0.0:
+		queue_free()
+
+func _on_reaction_finished(clip: String) -> void:
+	if not alive:
+		if clip == _death_clip:
+			_advance_death_clip()
+		return
+	if clip == _hit_clip:
+		_hit_clip = ""
+		animation.play_clip(_reaction_return_clip)
 
 func advance_visual(seconds: float) -> void:
 	_flash = maxf(0.0, _flash - seconds)
-	visual.modulate = Color(1, 0.59, 0.50) if _flash > 0.0 else Color.WHITE
+	_update_hit_flash()
 	animation.advance_seconds(seconds)
+
+func _update_hit_flash() -> void:
+	animation.set_hit_flash(0.7 * clampf(_flash / 0.13, 0.0, 1.0))
 
 func _draw() -> void:
 	if alive and health < max_health:

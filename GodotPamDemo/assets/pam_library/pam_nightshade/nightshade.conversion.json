@@ -1,0 +1,18 @@
+{
+  "tool": "LambdaEd1th/pam-viewer",
+  "version": "v0.1.1",
+  "source": "nightshade.pam",
+  "source_sha256": "9d4b69f1688af70ec430fc7a781f9c99f38363b29ece1d87ebfa436e114ad06a",
+  "images": 52,
+  "sprites": 46,
+  "main_frames": 269,
+  "frame_rate": 30,
+  "loaded_images": 52,
+  "missing_images": [],
+  "content_bounds": {
+    "x": -45.40875244140625,
+    "y": -97.6898193359375,
+    "width": 363.24249267578125,
+    "height": 341.99578857421875
+  }
+}

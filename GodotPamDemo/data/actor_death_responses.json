@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "plants": {},
+  "zombies": {
+    "pam_iceage_weasel": {
+      "death_responses": {
+        "fire": {"mode": "actor", "clips": ["weasel_burn"]},
+        "ash": {"mode": "actor", "clips": ["weasel_burn"]},
+        "electric": {"mode": "actor", "clips": ["weasel_shock"]}
+      }
+    },
+    "piano": {
+      "death_responses": {
+        "fire": {"mode": "actor", "clips": ["Death_Ash"]},
+        "explosion": {"mode": "actor", "clips": ["Death_Ash"]},
+        "ash": {"mode": "actor", "clips": ["Death_Ash"]}
+      }
+    },
+    "feastivus_piano": {
+      "death_responses": {
+        "fire": {"mode": "actor", "clips": ["Death_Ash"]},
+        "explosion": {"mode": "actor", "clips": ["Death_Ash"]},
+        "ash": {"mode": "actor", "clips": ["Death_Ash"]}
+      }
+    },
+    "iceage_dodo": {
+      "death_responses": {"electric": {"mode": "actor", "clips": ["Shock"]}}
+    },
+    "stpatrick_dodo": {
+      "death_responses": {"electric": {"mode": "actor", "clips": ["Shock"]}}
+    }
+  },
+  "evidence": "reference/damage-death-actor-research.md",
+  "note": "Explicit project damage mappings for source-verified clips. Generic zombie ash textures remain unverified; no generic replacement is assigned."
+}
