@@ -18,10 +18,10 @@ func build(_definitions: Dictionary, title: String, _deck: Array[String]) -> voi
 	sun_value = _text("", Rect2(26, 130, 108, 42), 25, UI_STYLE.INK)
 	sun_value.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_text("阳光", Rect2(62, 174, 70, 23), 14, UI_STYLE.MUTED)
-	_paper_panel(Rect2(151, 77, 659, 126))
-	_text("选一张卡牌，再点击草坪放置", Rect2(174, 87, 610, 35), 23, UI_STYLE.INK)
-	_text("植物与僵尸均可连续放置；右键取消，S 使用铲子。", Rect2(174, 126, 610, 28), 16, UI_STYLE.MUTED)
-	_text("右侧可预览选中角色的完整动作。", Rect2(174, 160, 610, 25), 15, UI_STYLE.MUTED)
+	_paper_panel(Rect2(151, 77, 360, 126))
+	_text("选一张卡牌，再点击草坪放置", Rect2(169, 86, 326, 32), 20, UI_STYLE.INK)
+	_text("植物与僵尸可连续放置；右键取消，S 铲子。", Rect2(169, 124, 326, 26), 14, UI_STYLE.MUTED)
+	_text("右侧预览动作；中间栏启用金手指。", Rect2(169, 158, 326, 24), 14, UI_STYLE.MUTED)
 	shovel_button = _button("", Rect2(830, 77, 110, 126), func(): shovel_selected.emit())
 	UI_STYLE.card(shovel_button)
 	_image("res://assets/level/Shovel.png", Rect2(10, 23, 90, 56), shovel_button)
@@ -47,6 +47,18 @@ func _button(value: String, rect: Rect2, action: Callable, parent: Node = self) 
 	UI_STYLE.button(button)
 	return button
 
+func build_powerups(definitions: Dictionary, powerup_order: Array[String], _rect: Rect2 = Rect2(525, 77, 290, 126)) -> void:
+	super.build_powerups(definitions, powerup_order, Rect2(525, 77, 290, 126))
+	if is_instance_valid(powerup_panel):
+		powerup_panel.add_theme_stylebox_override("panel", UI_STYLE.paper())
+		for child in powerup_panel.get_children():
+			if child is Label and child != powerup_status_text:
+				child.add_theme_color_override("font_color", UI_STYLE.INK)
+			elif child == powerup_status_text:
+				child.add_theme_color_override("font_color", UI_STYLE.MUTED)
+	for kind: String in powerup_buttons:
+		UI_STYLE.card(powerup_buttons[kind])
+
 func refresh(world: LevelSession) -> void:
 	# Avoid allocating hundreds of card snapshots every frame for a small visible page.
 	sun_value.text = str(world.sun)
@@ -57,6 +69,8 @@ func refresh(world: LevelSession) -> void:
 	clock_text.text = "%02d:%02d  ·  手动放置，不自动刷怪" % [int(world.elapsed) / 60, int(world.elapsed) % 60]
 	notice_text.text = world.notice if world.notice_time > 0.0 else "左侧卡牌可按名称搜索、翻页；空场不会结束，测试不记录地图通关。"
 	shovel_button.modulate = Color("d7f79f") if world.shovel else Color.WHITE
+	if world.powerups != null:
+		refresh_powerups(world.powerups.get_snapshot())
 	var ended := world.phase in [LevelSession.Phase.VICTORY, LevelSession.Phase.DEFEAT]
 	modal.visible = ended or world.paused
 	if modal.visible:

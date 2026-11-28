@@ -3,6 +3,7 @@ extends Control
 
 signal plant_selected(kind: String)
 signal shovel_selected
+signal powerup_selected(kind: String)
 signal start_requested
 signal pause_requested
 signal speed_requested
@@ -31,6 +32,14 @@ var modal_action: Button
 var map_button: Button
 var modal_map_button: Button
 var clock_text: Label
+var powerup_buttons: Dictionary = {}
+var powerup_icons: Dictionary = {}
+var powerup_covers: Dictionary = {}
+var powerup_defs: Dictionary = {}
+var powerup_panel: Panel
+var powerup_timer_bg: ColorRect
+var powerup_timer_fill: ColorRect
+var powerup_status_text: Label
 
 func build(definitions: Dictionary, title: String, deck: Array[String]) -> void:
 	order.assign(deck)
@@ -90,6 +99,101 @@ func build(definitions: Dictionary, title: String, deck: Array[String]) -> void:
 	clock_text = _text("准备就绪", Rect2(1195, 861, 220, 27), 14, MUTED)
 	_build_modal()
 
+func build_powerups(definitions: Dictionary, powerup_order: Array[String], rect: Rect2 = Rect2(1080, 742, 334, 96)) -> void:
+	if is_instance_valid(powerup_panel):
+		powerup_panel.queue_free()
+	powerup_buttons.clear()
+	powerup_icons.clear()
+	powerup_covers.clear()
+	powerup_defs = definitions
+	if powerup_order.is_empty():
+		return
+	powerup_panel = _panel(rect, Color("1b3423"))
+	_text("金手指  [Q/W/E/R]", Rect2(12, 5, 180, 20), 12, MUTED, powerup_panel)
+	powerup_status_text = _text("", Rect2(165, 5, rect.size.x - 177, 20), 12, Color("ffe883"), powerup_panel)
+	powerup_status_text.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	var count := powerup_order.size()
+	var gap := 8.0
+	var pad := 12.0
+	var avail_w := rect.size.x - pad * 2.0 - gap * float(maxi(0, count - 1))
+	var btn_size := minf(rect.size.y - 38.0, avail_w / float(maxi(1, count)))
+	var start_x := (rect.size.x - (btn_size * float(count) + gap * float(maxi(0, count - 1)))) * 0.5
+	var btn_y := 26.0
+	for index in count:
+		var kind := powerup_order[index]
+		var data: Dictionary = definitions[kind]
+		var btn_rect := Rect2(start_x + float(index) * (btn_size + gap), btn_y, btn_size, btn_size)
+		var btn := _button("", btn_rect, func(): powerup_selected.emit(kind), powerup_panel)
+		btn.tooltip_text = "%s [%s]" % [data.get("title", kind), data.get("hotkey", "")]
+		var icon := TextureRect.new()
+		icon.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		icon.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		icon.texture = load(str(data.get("icon", "")))
+		btn.add_child(icon)
+		icon.position = Vector2(4, 4)
+		icon.size = Vector2(btn_size - 8.0, btn_size - 8.0)
+		var key_lbl := _text(str(data.get("hotkey", "")), Rect2(3, 1, 20, 16), 11, Color("ffe883"), btn)
+		key_lbl.add_theme_constant_override("outline_size", 3)
+		key_lbl.add_theme_color_override("font_outline_color", Color(0.06, 0.10, 0.06, 0.95))
+		var cover := ColorRect.new()
+		cover.color = Color(0.02, 0.06, 0.02, 0.66)
+		cover.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		cover.size = Vector2(btn_size, 0.0)
+		btn.add_child(cover)
+		powerup_buttons[kind] = btn
+		powerup_icons[kind] = icon
+		powerup_covers[kind] = cover
+	powerup_timer_bg = ColorRect.new()
+	powerup_timer_bg.position = Vector2(12, rect.size.y - 9)
+	powerup_timer_bg.size = Vector2(rect.size.x - 24, 5)
+	powerup_timer_bg.color = Color(0.05, 0.08, 0.05, 0.85)
+	powerup_timer_bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	powerup_timer_bg.visible = false
+	powerup_panel.add_child(powerup_timer_bg)
+	powerup_timer_fill = ColorRect.new()
+	powerup_timer_fill.position = Vector2.ZERO
+	powerup_timer_fill.size = powerup_timer_bg.size
+	powerup_timer_fill.color = Color("ffe883")
+	powerup_timer_fill.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	powerup_timer_bg.add_child(powerup_timer_fill)
+	move_child(modal, -1)
+
+func refresh_powerups(snapshot: Dictionary) -> void:
+	if snapshot.is_empty() or powerup_buttons.is_empty():
+		return
+	var selected_kind := str(snapshot.get("selected", ""))
+	var active_kind := str(snapshot.get("active", ""))
+	var remaining := float(snapshot.get("active_remaining", 0.0))
+	var total := maxf(0.1, float(snapshot.get("active_total", 1.0)))
+	var cds: Dictionary = snapshot.get("cooldowns", {})
+	for kind: String in powerup_buttons:
+		var btn: Button = powerup_buttons[kind]
+		var icon: TextureRect = powerup_icons[kind]
+		var cover: ColorRect = powerup_covers[kind]
+		var data: Dictionary = powerup_defs.get(kind, {})
+		var is_active := kind == active_kind or kind == selected_kind
+		var icon_path := str(data.get("icon_down" if is_active else "icon", ""))
+		if not icon_path.is_empty():
+			icon.texture = load(icon_path)
+		btn.modulate = Color("fff3a1") if is_active else Color.WHITE
+		var cd := float(cds.get(kind, 0.0))
+		var max_cd := maxf(0.1, float(data.get("cooldown", 6.0)))
+		cover.size = Vector2(btn.size.x, btn.size.y * clampf(cd / max_cd, 0.0, 1.0))
+	if not active_kind.is_empty() and remaining > 0.0:
+		powerup_timer_bg.visible = true
+		var ratio := clampf(remaining / total, 0.0, 1.0)
+		powerup_timer_fill.size = Vector2(powerup_timer_bg.size.x * ratio, powerup_timer_bg.size.y)
+		if powerup_defs.has(active_kind):
+			powerup_timer_fill.color = Color(str(powerup_defs[active_kind].get("timer_color", "#ffe883")))
+		powerup_status_text.text = "%s %.1fs" % [str(powerup_defs.get(active_kind, {}).get("title", active_kind)), remaining]
+	elif not selected_kind.is_empty():
+		powerup_timer_bg.visible = false
+		powerup_status_text.text = "点击/拖动草坪施放"
+	else:
+		powerup_timer_bg.visible = false
+		powerup_status_text.text = ""
+
 func refresh(world: LevelSession) -> void:
 	var state := world.get_run_state()
 	sun_value.text = str(state.sun)
@@ -111,6 +215,7 @@ func refresh(world: LevelSession) -> void:
 			cards[kind].modulate *= Color(0.64, 0.64, 0.64)
 		covers[kind].size = Vector2(117, 126 * float(card.cooldown) / float(card.recharge))
 	shovel_button.modulate = Color("d7f79f") if state.shovel else Color.WHITE
+	refresh_powerups(state.get("powerups", {}))
 	var ended: bool = state.phase in [LevelSession.Phase.VICTORY, LevelSession.Phase.DEFEAT]
 	modal.visible = ended or state.paused
 	if modal.visible:

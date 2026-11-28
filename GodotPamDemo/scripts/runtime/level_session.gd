@@ -47,6 +47,7 @@ var rng := RandomNumberGenerator.new()
 var planting: PlantingSystem
 var combat: CombatSystem
 var pickups: PickupSystem
+var powerups: PowerupSystem
 var _accumulator: float = 0.0
 var _result_emitted := false
 
@@ -70,6 +71,8 @@ func initialize_run(deck_override: Array[String] = []) -> Error:
 	planting = PlantingSystem.new(self)
 	combat = CombatSystem.new(self)
 	pickups = PickupSystem.new(self)
+	powerups = PowerupSystem.new(self, str(level_data.get("powerup_catalog", "res://data/powerups.json")))
+	powerups.ensure_root()
 	director.spawn_requested.connect(_spawn_zombie)
 	director.wave_changed.connect(func(wave): notify("第 %d 波僵尸来袭！" % wave))
 	reset_level()
@@ -78,6 +81,12 @@ func initialize_run(deck_override: Array[String] = []) -> Error:
 func set_phase(value: Phase) -> void:
 	if phase != value:
 		phase = value
+		if phase != Phase.PLAYING and powerups != null:
+			powerups.end_stroke()
+			powerups.selected = ""
+			powerups.active_kind = ""
+			powerups.active_remaining = 0.0
+			powerups.active_total = 0.0
 		phase_changed.emit(phase)
 		if phase in [Phase.VICTORY, Phase.DEFEAT] and not _result_emitted:
 			_result_emitted = true
@@ -122,6 +131,8 @@ func reset_level() -> void:
 		mowers.append(mower)
 	_accumulator = 0.0
 	rng.seed = int(level_data.random_seed)
+	if powerups != null:
+		powerups.reset()
 	run_reset.emit()
 
 func start_level() -> void:
@@ -135,22 +146,59 @@ func toggle_pause() -> void:
 func set_paused(value: bool) -> void:
 	if phase == Phase.PLAYING:
 		paused = value
+		if paused and powerups != null:
+			powerups.end_stroke()
 
 func set_speed(value: int) -> void:
 	if value in [1, 2]:
 		speed = value
 
 func set_shovel(value: bool) -> void:
+	if value and powerups != null and powerups.is_locked():
+		return
 	shovel = value
+	if shovel and powerups != null:
+		powerups.cancel_selection()
 
 func cancel_selection() -> void:
 	selected = ""
 	shovel = false
+	if powerups != null:
+		powerups.cancel_selection()
 
 func select_plant(kind: String) -> void:
+	if powerups != null and powerups.is_locked():
+		return
 	if kind in deck:
 		selected = kind
 		shovel = false
+		if powerups != null:
+			powerups.cancel_selection()
+
+func select_powerup(kind: String) -> bool:
+	if powerups == null:
+		return false
+	if not powerups.select(kind):
+		return false
+	if not powerups.selected.is_empty():
+		selected = ""
+		shovel = false
+	return true
+
+func cancel_powerup() -> void:
+	if powerups != null:
+		powerups.cancel_selection()
+
+func begin_powerup_stroke(at: Vector2) -> bool:
+	return powerups != null and powerups.begin_stroke(at)
+
+func update_powerup_stroke(at: Vector2) -> void:
+	if powerups != null:
+		powerups.update_stroke(at)
+
+func end_powerup_stroke() -> void:
+	if powerups != null:
+		powerups.end_stroke()
 
 func advance_seconds(seconds: float) -> void:
 	if phase == Phase.READY or paused or seconds <= 0.0:
@@ -174,6 +222,8 @@ func _simulate(seconds: float) -> void:
 	director.advance(seconds)
 	pickups.advance_sky(seconds)
 	combat.advance(seconds)
+	if powerups != null:
+		powerups.advance(seconds)
 	pickups._advance_suns(seconds)
 	if automatic_victory and phase == Phase.PLAYING and director.complete() and zombies.is_empty() and dying_zombies.is_empty() and dying_plants.is_empty():
 		set_phase(Phase.VICTORY)
@@ -207,6 +257,7 @@ func get_run_state() -> Dictionary:
 		"zombie_count": zombies.size(), "projectile_count": projectiles.size(),
 		"shots_fired": shots_fired, "sunflower_events": sunflower_events,
 		"deck": deck.duplicate(), "cards": cards,
+		"powerups": powerups.get_snapshot() if powerups != null else {},
 	}
 
 func remove_plant(cell: Vector2i) -> bool:

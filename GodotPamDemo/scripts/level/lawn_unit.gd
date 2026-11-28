@@ -1,6 +1,11 @@
 class_name LawnUnit
 extends Node2D
 
+const POWERUP_DEATH_EFFECTS := {
+	&"power_zap": {"speed": 2.4, "max_hold": 0.28, "fade_duration": 0.25, "tint": "shock"},
+	&"power_snow": {"speed": 1.8, "max_hold": 0.25, "fade_duration": 0.28, "tint": "frost"},
+}
+
 signal died(unit: LawnUnit)
 var definition: Dictionary
 var kind: String
@@ -23,6 +28,10 @@ var _death_clips: Array[String] = []
 var _death_step := 0
 var _death_fade_duration := 0.3
 var _death_advance_requested := false
+var _death_elapsed := 0.0
+var _death_speed_scale := 1.0
+var _death_max_hold := -1.0
+var _death_tint_mode := ""
 
 func setup(unit_kind: String, lane: int, data: Dictionary) -> void:
 	kind = unit_kind
@@ -80,24 +89,54 @@ func _begin_hit_reaction() -> void:
 	animation.play_clip(clip, false)
 
 func _begin_death() -> void:
+	visual.position = Vector2.ZERO
+	visual.rotation = 0.0
+	visual.modulate = Color.WHITE
+	_death_elapsed = 0.0
+	_configure_powerup_death()
 	var by_idle: Dictionary = definition.get("death_clips_by_idle", {})
 	var previous := _reaction_return_clip if not _hit_clip.is_empty() else animation.current_clip
 	_hit_clip = ""
 	var responses: Dictionary = definition.get("death_responses", {})
 	# Explicit normal overrides elemental damage; otherwise try style, then type.
 	var keys: Array[StringName] = [_death_context.death_style, _death_context.damage_type]
+	var started := false
 	for key in keys:
 		if key == DamageContext.NORMAL:
 			break
 		if responses.has(String(key)) and _try_death_response(responses[String(key)]):
-			return
-	var normal_clip := str(by_idle.get(previous, definition.get("death_clip", "")))
-	if _try_death_response({"mode": "actor", "clips": [normal_clip]}):
+			started = true
+			break
+	if not started:
+		var normal_clip := str(by_idle.get(previous, definition.get("death_clip", "")))
+		started = _try_death_response({"mode": "actor", "clips": [normal_clip]})
+	if not started:
+		_death_response = {"mode": "fade", "clips": []}
+		_death_fade_duration = float(definition.get("death_fade_duration", 0.3))
+		animation.playing = false
+		_death_fading = true
+	if _death_context != null and POWERUP_DEATH_EFFECTS.has(_death_context.source_id) and not is_queued_for_deletion():
+		_death_fade_duration = float(POWERUP_DEATH_EFFECTS[_death_context.source_id].fade_duration)
+		_update_death_tint()
+
+func _configure_powerup_death() -> void:
+	if _death_context == null or not POWERUP_DEATH_EFFECTS.has(_death_context.source_id):
+		_death_speed_scale = 1.0
+		_death_max_hold = -1.0
+		_death_tint_mode = ""
 		return
-	_death_response = {"mode": "fade", "clips": []}
-	_death_fade_duration = float(definition.get("death_fade_duration", 0.3))
-	animation.playing = false
-	_death_fading = true
+	var cfg: Dictionary = POWERUP_DEATH_EFFECTS[_death_context.source_id]
+	_death_speed_scale = float(cfg.get("speed", 1.0))
+	_death_max_hold = float(cfg.get("max_hold", -1.0))
+	_death_tint_mode = str(cfg.get("tint", ""))
+
+func _update_death_tint() -> void:
+	match _death_tint_mode:
+		"shock":
+			var pulse := 0.5 + 0.5 * sin(_death_elapsed * 75.0)
+			visual.modulate = Color(0.75 + 0.25 * pulse, 0.55 + 0.45 * pulse, 1.0, 1.0)
+		"frost":
+			visual.modulate = Color(0.58, 0.86, 1.0, 1.0)
 
 ## Snapshots let completion listeners inspect the fatal hit without retaining its source node.
 func get_death_context() -> DamageContext:
@@ -176,13 +215,19 @@ func _on_death_command(command: String, _argument: String) -> void:
 
 ## Driven by the session clock after removal from occupancy and target lists.
 func advance_death(seconds: float) -> void:
+	_death_elapsed += seconds
+	_update_death_tint()
 	if _death_advance_requested:
 		_advance_death_clip()
-	advance_visual(seconds)
+	advance_visual(seconds, _death_speed_scale)
 	if _death_animation != null and _death_animation != animation:
-		_death_animation.advance_seconds(seconds)
+		_death_animation.advance_seconds(seconds * _death_speed_scale)
 	if _death_advance_requested:
 		_advance_death_clip()
+	if _death_max_hold >= 0.0 and not _death_fading and _death_elapsed >= _death_max_hold:
+		if _death_animation != null:
+			_death_animation.playing = false
+		_death_fading = true
 	if not _death_fading:
 		return
 	_death_fade_elapsed += seconds
@@ -200,10 +245,10 @@ func _on_reaction_finished(clip: String) -> void:
 		_hit_clip = ""
 		animation.play_clip(_reaction_return_clip)
 
-func advance_visual(seconds: float) -> void:
+func advance_visual(seconds: float, playback_scale: float = 1.0) -> void:
 	_flash = maxf(0.0, _flash - seconds)
 	_update_hit_flash()
-	animation.advance_seconds(seconds)
+	animation.advance_seconds(seconds * playback_scale)
 
 func _update_hit_flash() -> void:
 	animation.set_hit_flash(0.7 * clampf(_flash / 0.13, 0.0, 1.0))

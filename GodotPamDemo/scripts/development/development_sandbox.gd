@@ -217,9 +217,12 @@ func _icon(data: Dictionary) -> Texture2D:
 	return load(path) as Texture2D if not path.is_empty() and ResourceLoader.exists(path) else null
 
 func select_actor(group: String, kind: String) -> bool:
+	if powerups != null and powerups.is_locked():
+		return false
 	var definitions: Dictionary = plant_data if group == "plants" else zombie_data
 	if group not in ["plants", "zombies"] or not definitions.has(kind):
 		return false
+	cancel_powerup()
 	selected_group = group
 	selected_actor = kind
 	shovel = false
@@ -242,6 +245,13 @@ func select_plant(kind: String) -> void:
 	else:
 		super.select_plant(kind)
 
+func select_powerup(kind: String) -> bool:
+	var ok := super.select_powerup(kind)
+	if ok and powerups != null and not powerups.selected.is_empty():
+		selected_actor = ""
+		_refresh_cards()
+	return ok
+
 func cancel_selection() -> void:
 	super.cancel_selection()
 	selected_actor = ""
@@ -257,11 +267,22 @@ func _physics_process(delta: float) -> void:
 	if no_cooldown:
 		for kind in cooldowns:
 			cooldowns[kind] = 0.0
+	if powerups != null:
+		powerups.bypass_cooldown = no_cooldown
+		powerups.bypass_cost = unlimited_sun
 	super._physics_process(delta)
 	if is_instance_valid(preview_player) and not preview_paused and not paused:
 		preview_player.advance_seconds(delta * speed)
 
 func _update_hover() -> void:
+	if powerups != null and not powerups.selected.is_empty():
+		grid.hover = Vector2i(-1, -1)
+		grid.queue_redraw()
+		_hover_picture.visible = false
+		if not powerups.pointer_down:
+			powerups.pointer_pos = get_global_mouse_position()
+			powerups._refresh_overlay()
+		return
 	var cell := grid.cell_at(get_global_mouse_position())
 	var show := grid.contains(cell) and phase == Phase.PLAYING and not paused
 	grid.hover = cell if show and (shovel or not selected_actor.is_empty()) else Vector2i(-1, -1)
@@ -280,18 +301,33 @@ func _update_hover() -> void:
 		_hover_picture.modulate = Color(1, 1, 1, 0.48) if grid.hover_valid else Color(1, 0.4, 0.3, 0.48)
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event is InputEventMouseButton and event.pressed:
-		if event.button_index == MOUSE_BUTTON_RIGHT:
+	if event is InputEventMouseButton:
+		var at: Vector2 = get_canvas_transform().affine_inverse() * event.position
+		if event.button_index == MOUSE_BUTTON_RIGHT and event.pressed:
 			cancel_selection()
 		elif event.button_index == MOUSE_BUTTON_LEFT:
+			if event.pressed:
+				if powerups != null and not powerups.selected.is_empty():
+					begin_powerup_stroke(at)
+				elif not collect_sun_at(at):
+					place_selected(grid.cell_at(at))
+			else:
+				end_powerup_stroke()
+	elif event is InputEventMouseMotion:
+		if powerups != null and not powerups.selected.is_empty():
 			var at: Vector2 = get_canvas_transform().affine_inverse() * event.position
-			if not collect_sun_at(at):
-				place_selected(grid.cell_at(at))
+			update_powerup_stroke(at)
 	elif event is InputEventKey and event.pressed and not event.echo:
+		if is_instance_valid(search) and search.has_focus():
+			return
 		match event.keycode:
 			KEY_S:
 				set_shovel(not shovel)
 				_refresh_cards()
+			KEY_Q: select_powerup("zap")
+			KEY_W: select_powerup("toss")
+			KEY_E: select_powerup("flame")
+			KEY_R: select_powerup("snow")
 			KEY_SPACE, KEY_ESCAPE: toggle_pause()
 			KEY_1, KEY_2, KEY_3, KEY_4, KEY_5, KEY_6, KEY_7, KEY_8:
 				var index: int = page_index * PAGE_SIZE + int(event.keycode) - KEY_1

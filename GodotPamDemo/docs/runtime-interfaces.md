@@ -45,6 +45,8 @@ FrontyardLevel 在初始化实体和 HUD 前接收请求。通关身份取关卡
 | `start_level()` / `reset_level()` | 开始、清理并重开；普通关卡重开回准备，开发测试关卡立即开始 |
 | `advance_seconds(seconds)` | 固定步推进，用于实际场景和自动验证 |
 | `get_run_state() -> Dictionary` | 返回独立状态快照，不暴露实体节点或内部集合引用 |
+| `select_powerup(kind)` / `cancel_powerup()` | 选中或取消金手指（`zap`/`toss`/`flame`/`snow`），配置位于 `data/powerups.json` |
+| `begin_powerup_stroke(at)` / `update_powerup_stroke(at)` / `end_powerup_stroke()` | 按统一单局时钟驱动金手指点击/拖拽施放与效果清理 |
 
 种植成功时 `reason`、`message` 为空；失败 `reason` 为 `not_playing`、`paused`、`out_of_bounds`、`unavailable_plant`、`occupied`、`insufficient_sun` 或 `cooldown`。`plant()` 会显示非空 `message`，检查本身不显示提示。角色仍从关卡的 actor catalog 接入，已有行为为 sun/shoot/block。
 
@@ -53,6 +55,7 @@ FrontyardLevel 在初始化实体和 HUD 前接收请求。通关身份取关卡
 - 身份与控制：`level_id`、`phase`（LevelSession.Phase）、`paused`、`speed`、`sun`、`selected`、`shovel`、`notice`。
 - 进度与统计：`elapsed`、`defeated`、`wave`、`wave_count`、`enemy_count`（波次计划敌人数）、`plant_count`、`zombie_count`、`projectile_count`、`shots_fired`、`sunflower_events`。
 - 卡组：`deck` 和 `cards[kind] = {cost, recharge, cooldown}`。
+- 金手指：`powerups = {order, selected, active, active_remaining, active_total, cooldowns, uses, hits}`。
 
 HUD 的 `refresh(session)` 已通过这一快照更新；鼠标种植预览已调用 `check_placement()`；开发测试关卡 `spawn_test_zombie()` 已调用公共刷怪入口。测试关卡的 unlimited_sun/no_cooldown 属于交互辅助，由现有 `try_plant()` 路径使用；显式 `plant()` 保留真实费用/冷却规则。
 

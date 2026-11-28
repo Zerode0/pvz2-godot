@@ -11,7 +11,7 @@ func advance(seconds: float) -> void:
 	for plant: LawnPlant in world.plants.values():
 		var target_ahead := false
 		for zombie: LawnZombie in world.zombies:
-			if zombie.alive and zombie.row == plant.row and zombie.position.x > plant.position.x:
+			if zombie.alive and not zombie.is_flinging() and zombie.row == plant.row and zombie.position.x > plant.position.x:
 				target_ahead = true
 				break
 		plant.advance(seconds, target_ahead)
@@ -19,11 +19,14 @@ func advance(seconds: float) -> void:
 		if not zombie.alive:
 			continue
 		var target: LawnPlant = null
-		for plant: LawnPlant in world.plants.values():
-			if plant.alive and plant.row == zombie.row and absf(plant.position.x - zombie.position.x) < 39:
-				if target == null or plant.position.x > target.position.x:
-					target = plant
+		if not zombie.is_airborne():
+			for plant: LawnPlant in world.plants.values():
+				if plant.alive and plant.row == zombie.row and absf(plant.position.x - zombie.position.x) < 39:
+					if target == null or plant.position.x > target.position.x:
+						target = plant
 		zombie.advance(seconds, target)
+		if not zombie.alive or zombie.is_airborne():
+			continue
 		if zombie.position.x < world.grid.position.x - 24:
 			var mower: LawnMower = world.mowers[zombie.row]
 			if not mower.spent:
@@ -79,7 +82,7 @@ func _advance_projectiles(seconds: float) -> void:
 		var radius := float(pea.definition.hit_radius)
 		var hit: LawnZombie = null
 		for zombie in world.zombies:
-			if zombie.alive and zombie.row == int(pea.row) and zombie.position.x + radius >= previous and zombie.position.x - radius <= pea.view.position.x:
+			if zombie.alive and not zombie.is_flinging() and zombie.row == int(pea.row) and zombie.position.x + radius >= previous and zombie.position.x - radius <= pea.view.position.x:
 				if hit == null or zombie.position.x < hit.position.x:
 					hit = zombie
 		if hit != null:

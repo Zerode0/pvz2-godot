@@ -5,9 +5,13 @@ description: "修改 Godot 关卡 HUD、卡槽、图标尺寸和排版时使用�
 
 # Godot 界面
 
+测试关卡原版 UI 子集在 `GodotPamDemo/assets/ui/sandbox/`，由 `Tools/prepare_sandbox_ui_assets.py` 从原图库准备，逐图来源见 `sources.json`。共享样式 `scripts/development/sandbox_ui_style.gd` 提供 `paper()`、`card(button)`、`button(button, brown)`、`palette_theme(font)`。植物横卡底与僵尸金属框用于图片区，纸色框承载中文文字。实际遇阻：225×130 原按钮直接九宫格压至30高会夹扁边角；先等比缩至69×40，再用7像素边距恢复正常。侧栏四行卡片使用100高、间距6、底部内距18；回归检查面板不超610高且状态行落在纸边内。`Verify -Suite sandbox` 在实际窗口输出 `Artifacts/development-sandbox/sandbox.png`、`sandbox-zombie.png`、`sandbox-library.png`，最后一张通过实际卡牌接口摆放七种植物与普通/路障/铁桶三种僵尸。
+
 地图验证实测修正：注入通过 get_global_transform_with_canvas() 算出的视口坐标时，root.push_input(event, true) 避免再次 stretch；默认参数曾使 headless 的滚轮和点击坐标错位。地图和植物预览验证均使用此接口。
 
-团队测试关卡 scenes/development_sandbox.tscn 继承第一关场景；左侧原生控件由 scripts/development/development_sandbox.gd 生成，读取实际 actor catalog。共享操作入口与命令见 docs/开发测试关卡.md。
+团队测试关卡 `scenes/development_sandbox.tscn` 复用正式关卡的节点契约与 `FrontyardLevel`，使用独立背景和 `scripts/development/sandbox_hud.gd`。`development_sandbox.gd` 从 `data/actor_library.json` 生成植物/僵尸图像卡牌，每页 8 张；`set_filter(query, group)`、`show_page(index)`、`select_actor(group, kind)` 和 `place_selected(cell)` 提供操作入口。右侧通过 `ActorAnimationFactory.create(definition)` 保留一个独立预览播放器，动作菜单读取完整 `clips`。共享接口与命令见 `docs/开发测试关卡.md`。
+
+正式关卡与开发测试关卡接收左键点击时使用 `get_canvas_transform().affine_inverse() * event.position`，将事件中的视口坐标转为棋盘、阳光拾取共用的画布全局坐标；读取系统鼠标位置会使 headless 注入点击落到错误格子。测试在改变 Container 子控件后等待布局帧，再按实际矩形中心注入。
 
 植物卡片预览/图鉴见 `../pvz2-plant-preview/SKILL.md`；入口 `scenes/plant_preview.tscn`，地图通过 `WorldMapScreen.open_plant_preview()` 嵌入并保留原状态。完整架构与数据契约见 `GodotPamDemo/docs/plant-preview.md`。
 
@@ -22,9 +26,13 @@ Gardendless 主场景在 resources bundle 的 `config.json` 中索引0、pack `i
 过场接口：`GodotPamDemo/scenes/scene_transition.tscn` 为自动加载的 `SceneTransition`，在 AnimationPlayer 编辑 `fade_out` / `fade_in`；调用 `SceneTransition.change_scene(path)`，可监听 `transition_finished` 与 `transition_failed(path, error)`。默认 1 秒黑色遮罩；后台读取期间播放加载花 `Spawn / Idle / Leave` 并屏蔽输入，失败保留原场景。花的位置由 `Overlay/FlowerAnchor` 编辑，根节点 `flower_scale` 默认 0.2，按 1024×640 界面基准等比适配。
 
 - 关卡卡组入口：`LevelHUD.build(definitions, title, deck)`，`deck: Array[String]` 来自关卡 JSON；原三卡布局沿用，新增牌组数量时同步处理排版。
+- 金手指工具栏：`LevelHUD.build_powerups(definitions, order, rect)` 与 `refresh_powerups(snapshot)` 在正式关卡右下角（`Rect2(1080, 742, 334, 96)`）及沙盒顶栏中间（`Rect2(525, 77, 290, 126)`）渲染图标、冷却遮罩、激活高亮与 `Q/W/E/R` 快捷键。实测遇到 `ProgressBar` 默认字体最小高度导致 5px 倒计时条撑高溢出；改用一对 `ColorRect` 轨道/填充条解决。
 - 关卡状态读取：`LevelSession.get_run_state()` 返回独立快照，现有 `LevelHUD.refresh(session)` 已使用它。鼠标种植预览与实际种植共用 `check_placement(kind, cell)`；玩家操作入口为 `select_plant`、`set_shovel`、`set_paused`、`set_speed`。参数与返回字段见 `GodotPamDemo/docs/runtime-interfaces.md`。
+- 取消当前工具调用 `LevelSession.cancel_selection()`，将 `selected` 清空并退出铲子；空选择不显示种植预览或卡片高亮。右键由 `FrontyardLevel._input()` 在 GUI 前处理：原先 `_unhandled_input()` 的右键会被卡片/按钮吞掉，而且仅 `set_shovel(false)` 会保留种植选择。开发关卡同时清空 `selected_actor`，再次点击同一卡牌即可恢复；`reset_level()` 通过 `select_actor("plants", selected)` 同步恢复默认选择、卡牌分组、高亮和详情预览。
 
 地图入口：`GodotPamDemo/scenes/world_map.tscn`，`WorldMapScreen.catalog_path` 默认 `data/adventure/worlds.json`；各世界引用独立地图 JSON，节点 `scene`、`level_id`、`requires` 连接实际关卡与通关状态。`MapPanView` 复用裁剪拖动视口，接口为 `pan_to`、`tapped`、`position_changed`、`gesture_finished`；`WorldMapCanvas` 实例化原生岛屿场景并裁剪装饰、更新视差及暂停屏幕外动画；`MapLevelButton` 表示选择、锁定及完成。`ReferenceCanvas` 以 1024×640 编辑标题、视口和详情。
+
+世界/选关页右上角的 `PlantPreviewButton` 打开植物图鉴，`DevelopmentSandboxButton` 通过 `WorldMapScreen.open_development_sandbox()` 切换到 `development_sandbox_scene_path`；测试关卡的“返回地图”仍由正式 `LevelHUD.map_requested` 接口处理。
 
 `frontyard_map.tscn` 继承同一场景、`initial_view = LEVELS`，供关卡直接返回。`LevelHUD.map_requested` 连接 `FrontyardLevel.return_to_map()`，目标由 `map_scene_path` 指定。`AdventureProgress` 使用 ConfigFile 保存地图位置/选择和通关 ID；胜利由 `FrontyardLevel.map_level_id` 记入。`progress_path` / `map_progress_path` 为空时共用 `AdventureProgress.active_profile_path`，测试替换该路径隔离存档。
 

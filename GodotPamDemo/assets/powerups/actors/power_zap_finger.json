@@ -1,0 +1,1 @@
+{"format":"sampled_actor_v1","default_clip":"Idle","origin":[0,0],"components":[{"rig":"res://assets/powerups/rigs/power_zap_finger.rig.json","transform":[1,0,0,1,0,0],"visible":true,"default_clip":"Idle","time_scale":1,"source_armature":"PowerZapFinger"}],"primary_component":0,"source":{"skeleton":"rigs_fingersPowerUp/skeleton.json","armature":"PowerZapFinger"}}

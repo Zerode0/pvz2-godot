@@ -29,8 +29,10 @@ func _ready() -> void:
 	if request != null or map_level_id.is_empty():
 		map_level_id = str(level_data.id)
 	hud.build(plant_data, str(level_data.title), deck)
+	hud.build_powerups(powerups.definitions, powerups.order)
 	hud.plant_selected.connect(select_plant)
 	hud.shovel_selected.connect(func(): set_shovel(not shovel))
+	hud.powerup_selected.connect(select_powerup)
 	hud.start_requested.connect(start_level)
 	hud.pause_requested.connect(toggle_pause)
 	hud.speed_requested.connect(func(): set_speed(2 if speed == 1 else 1))
@@ -55,6 +57,14 @@ func _physics_process(delta: float) -> void:
 	_update_hover()
 
 func _update_hover() -> void:
+	if powerups != null and not powerups.selected.is_empty():
+		grid.hover = Vector2i(-1, -1)
+		grid.queue_redraw()
+		_hover_picture.visible = false
+		if not powerups.pointer_down:
+			powerups.pointer_pos = get_global_mouse_position()
+			powerups._refresh_overlay()
+		return
 	var cell := grid.cell_at(get_global_mouse_position())
 	var show := grid.contains(cell) and phase == Phase.PLAYING and not paused and (shovel or selected in deck)
 	grid.hover = cell if show else Vector2i(-1, -1)
@@ -80,17 +90,30 @@ func _input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event is InputEventMouseButton and event.pressed:
+	if event is InputEventMouseButton:
+		var at: Vector2 = get_canvas_transform().affine_inverse() * event.position
 		if event.button_index == MOUSE_BUTTON_LEFT:
+			if event.pressed:
+				if powerups != null and not powerups.selected.is_empty():
+					begin_powerup_stroke(at)
+				elif not collect_sun_at(at):
+					try_plant(grid.cell_at(at))
+			else:
+				end_powerup_stroke()
+	elif event is InputEventMouseMotion:
+		if powerups != null and not powerups.selected.is_empty():
 			var at: Vector2 = get_canvas_transform().affine_inverse() * event.position
-			if not collect_sun_at(at):
-				try_plant(grid.cell_at(at))
+			update_powerup_stroke(at)
 	elif event is InputEventKey and event.pressed and not event.echo:
 		match event.keycode:
 			KEY_1: select_slot(0)
 			KEY_2: select_slot(1)
 			KEY_3: select_slot(2)
 			KEY_S: set_shovel(not shovel)
+			KEY_Q: select_powerup("zap")
+			KEY_W: select_powerup("toss")
+			KEY_E: select_powerup("flame")
+			KEY_R: select_powerup("snow")
 			KEY_SPACE:
 				if phase == Phase.READY: start_level()
 				else: toggle_pause()
