@@ -1,0 +1,5819 @@
+{
+  "schema_version": 1,
+  "plants": {
+    "ailmint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "board",
+      "instant_damage": 60.0,
+      "poison_duration": 10.0,
+      "poison_dps": 42.0,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_shadowshroom_par.json",
+        "scale": 0.72,
+        "offset": [
+          0.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "akee": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 5.0,
+      "interval": 2.5,
+      "projectile_damage": 55.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_akee.json",
+        "motion": "lob",
+        "speed": 370.0,
+        "scale": 0.56,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_akee.json",
+        "impact_scale": 0.501,
+        "bounce_count": 3
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "aloe": {
+      "behavior": "shoot",
+      "attack_style": "heal_ally",
+      "targeting": "ally_wounded",
+      "cost": 75,
+      "recharge": 7.5,
+      "interval": 4.0,
+      "heal_amount": 180.0,
+      "heal_mode": "front",
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_aloe_heal.json",
+      "animation_test": false,
+      "action_clip": "HealStart",
+      "action_commands": [
+        "heal_throw"
+      ]
+    },
+    "anthurium": {
+      "behavior": "shoot",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 1.7,
+      "projectile_damage": 42.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_anthurium.json",
+        "motion": "straight",
+        "speed": 460.0,
+        "scale": 0.26,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "electric",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_anthurium.json",
+        "impact_scale": 0.25,
+        "pierce_count": 3,
+        "shock_tint": 0.22
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "appeasemint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "lane",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 540.0,
+        "scale": 0.544,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "count": 5,
+        "damage": 75.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "applemortar": {
+      "behavior": "shoot",
+      "cost": 250,
+      "recharge": 5.0,
+      "interval": 2.4,
+      "projectile_damage": 35.0,
+      "targeting": "three_lanes",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_apple.json",
+        "motion": "lob",
+        "speed": 370.0,
+        "scale": 0.252,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_apple.json",
+        "impact_scale": 0.28,
+        "lanes": [
+          -1,
+          0,
+          1
+        ],
+        "stun_duration": 0.8
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "armamint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 2.2,
+      "instant_damage": 800.0,
+      "damage_type": "explosion",
+      "stun_duration": 3.5,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/par_banana.json",
+        "scale": 0.65,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "asparagus": {
+      "behavior": "shoot",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 1.65,
+      "projectile_damage": 22.0,
+      "targeting": "three_lanes",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_sky.json",
+        "motion": "straight",
+        "speed": 520.0,
+        "scale": 0.321,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_asparagus_hit.json",
+        "impact_scale": 0.284
+      },
+      "animation_test": false,
+      "action_clip": "ShootM",
+      "action_commands": [
+        "shootM"
+      ]
+    },
+    "atombomb": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 150,
+      "recharge": 20.0,
+      "initial_delay": 0.2,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.8,
+      "instant_damage": 1800.0,
+      "damage_type": "explosion",
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_atombomb_explode.json",
+        "scale": 0.5,
+        "offset": [
+          0.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "bamboobusket": {
+      "behavior": "block",
+      "cost": 125,
+      "recharge": 10.0,
+      "health": 3200.0,
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "bambooshoot": {
+      "behavior": "shoot",
+      "attack_style": "cone_aoe",
+      "targeting": "cone_3x2",
+      "cost": 175,
+      "recharge": 5.0,
+      "interval": 2.1,
+      "attack_damage": 45.0,
+      "range_cells": 4.2,
+      "row_span": 0,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_bambooshoot_prj.json",
+        "scale": 0.46,
+        "offset": [
+          120.0,
+          -10.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "AttackStart",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "bamboozle": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 7.5,
+      "interval": 2.8,
+      "projectile_damage": 90.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bamboozle.json",
+        "motion": "lob",
+        "speed": 370.0,
+        "scale": 0.24,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_bamboozle.json",
+        "impact_scale": 0.28,
+        "splash_radius": 95.0,
+        "stun_duration": 1.2
+      },
+      "animation_test": false,
+      "action_clip": "Launch",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "banana": {
+      "behavior": "shoot",
+      "cost": 500,
+      "recharge": 10.0,
+      "interval": 5.0,
+      "projectile_damage": 1200.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_banana.json",
+        "motion": "lob",
+        "speed": 440.0,
+        "scale": 0.24,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_banana.json",
+        "impact_scale": 0.28,
+        "splash_radius": 135.0,
+        "splash_damage": 500.0,
+        "arc_height": 190.0
+      },
+      "animation_test": false,
+      "action_clip": "Launch",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "blastberry": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 5.0,
+      "interval": 2.8,
+      "projectile_damage": 75.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_blastberry.json",
+        "motion": "lob",
+        "speed": 360.0,
+        "scale": 0.434,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_blastberry.json",
+        "impact_scale": 0.28,
+        "splash_radius": 80.0,
+        "split_count": 3,
+        "split_projectile": {
+          "vfx_actor": "res://assets/plant_vfx/actors/prj_blastberry_small.json",
+          "scale": 0.65,
+          "damage": 30.0,
+          "hit_radius": 38.0,
+          "splash_radius": 62.0,
+          "damage_type": "explosion",
+          "impact_vfx": "res://assets/plant_vfx/actors/par_blastberry.json",
+          "impact_scale": 0.32
+        }
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "bloomerang": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 5.0,
+      "interval": 2.2,
+      "projectile_damage": 25.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_boomerang.json",
+        "motion": "boomerang",
+        "speed": 450.0,
+        "scale": 0.379,
+        "hit_radius": 30.0,
+        "despawn_x": 1360.0,
+        "max_range": 780.0,
+        "pierce_count": 3,
+        "spin_speed": 11.0,
+        "impact_vfx": "res://assets/plant_vfx/actors/par_boomerang.json",
+        "impact_scale": 0.44
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "bloominghearts": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 2.3,
+      "projectile_damage": 55.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bloomingheart.json",
+        "motion": "lob",
+        "speed": 370.0,
+        "scale": 0.368,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_bloomingheart.json",
+        "impact_scale": 0.28
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "blover": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 5.0,
+      "initial_delay": 0.05,
+      "area_mode": "board",
+      "blow_flying": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_blover_wind.json",
+        "scale": 0.55,
+        "offset": [
+          120.0,
+          -40.0
+        ],
+        "duration": 0.8
+      },
+      "animation_test": false,
+      "action_clip": "BlowStart",
+      "action_commands": [
+        "blowStart"
+      ]
+    },
+    "bombardmint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "radius",
+      "effect_row_span": 2,
+      "effect_range_cells": 2.6,
+      "instant_damage": 1800.0,
+      "damage_type": "explosion",
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_cherry_explode.json",
+        "scale": 0.54,
+        "offset": [
+          0.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "bonkchoy": {
+      "behavior": "shoot",
+      "attack_style": "melee",
+      "targeting": "melee",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 0.45,
+      "attack_damage": 22.0,
+      "front_range_px": 135.0,
+      "back_range_px": 115.0,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attackGoal"
+      ]
+    },
+    "bowlingbulb": {
+      "behavior": "shoot",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 2.4,
+      "projectile_damage": 120.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling1.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.35,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 5,
+        "spin_speed": 7.5,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42
+      },
+      "animation_test": false,
+      "action_clip": "Shoot1",
+      "action_commands": [
+        "Shoot1"
+      ]
+    },
+    "buttercup": {
+      "behavior": "shoot",
+      "cost": 50,
+      "recharge": 5.0,
+      "interval": 2.4,
+      "range_cells": 2.4,
+      "projectile_damage": 20.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_butter.json",
+        "motion": "lob",
+        "speed": 330.0,
+        "scale": 0.299,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_buttercup_attack.json",
+        "impact_scale": 0.28,
+        "stun_duration": 3.8,
+        "tile_liquid": {
+          "vfx_actor": "res://assets/plant_vfx/actors/tile_butter.json",
+          "duration": 5.0,
+          "scale": 0.34,
+          "stun_duration": 2.2
+        }
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "cabbagepult": {
+      "behavior": "shoot",
+      "cost": 100,
+      "recharge": 5.0,
+      "interval": 2.6,
+      "projectile_damage": 40.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_cabbage.json",
+        "motion": "lob",
+        "speed": 360.0,
+        "scale": 0.396,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_cabbage.json",
+        "impact_scale": 0.301
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "cactus": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 30.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_cactus_thorn.json",
+        "motion": "straight",
+        "speed": 520.0,
+        "scale": 0.65,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_cactus_thorn.json",
+        "impact_scale": 0.436,
+        "pierce_count": 8
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "cantaloupe": {
+      "behavior": "shoot",
+      "cost": 325,
+      "recharge": 5.0,
+      "interval": 2.7,
+      "projectile_damage": 85.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_cantaloupe.json",
+        "motion": "lob",
+        "speed": 355.0,
+        "scale": 0.268,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_cantaloupe.json",
+        "impact_scale": 0.28,
+        "splash_radius": 115.0,
+        "splash_damage": 45.0
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "caulipower": {
+      "behavior": "shoot",
+      "attack_style": "charm_bolt",
+      "targeting": "any_lane",
+      "cost": 250,
+      "recharge": 15.0,
+      "interval": 5.5,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_caulipower.json",
+        "motion": "homing",
+        "speed": 360.0,
+        "scale": 0.251,
+        "hit_radius": 30.0,
+        "despawn_x": 1400.0,
+        "charm_on_hit": true
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "celerystalker": {
+      "behavior": "shoot",
+      "attack_style": "melee",
+      "targeting": "melee",
+      "cost": 50,
+      "recharge": 10.0,
+      "interval": 0.6,
+      "attack_damage": 70.0,
+      "front_range_px": 125.0,
+      "back_range_px": 110.0,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+      "animation_test": false,
+      "action_clip": "AttackStart",
+      "action_commands": [
+        "hit"
+      ]
+    },
+    "chardguard": {
+      "behavior": "shoot",
+      "attack_style": "knockback",
+      "targeting": "melee",
+      "cost": 75,
+      "recharge": 10.0,
+      "interval": 1.4,
+      "health": 1500.0,
+      "attack_damage": 25.0,
+      "front_range_px": 108.0,
+      "knockback_px": 220.0,
+      "max_uses": 3,
+      "animation_test": false,
+      "action_clip": "Bounce",
+      "action_commands": [
+        "bounce"
+      ]
+    },
+    "cherry_bomb": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 150,
+      "recharge": 20.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.65,
+      "instant_damage": 1800.0,
+      "damage_type": "explosion",
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_cherry_explode.json",
+        "scale": 0.44,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "chilibean": {
+      "behavior": "block",
+      "cost": 50,
+      "recharge": 15.0,
+      "health": 150.0,
+      "fart_stun_on_bite": true,
+      "stun_duration": 4.5,
+      "animation_test": false
+    },
+    "chillypepper": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 125,
+      "recharge": 20.0,
+      "initial_delay": 0.05,
+      "area_mode": "lane",
+      "instant_damage": 1200.0,
+      "damage_type": "ice",
+      "freeze_duration": 5.0,
+      "chill_duration": 10.0,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_chilly_strong.json",
+        "scale": 0.42,
+        "fill_lane": true,
+        "offset_y": -28.0
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "chomper": {
+      "behavior": "shoot",
+      "attack_style": "chomp",
+      "targeting": "melee",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.0,
+      "front_range_px": 155.0,
+      "chew_duration": 8.0,
+      "chew_clip": "Chewing",
+      "chew_end_clip": "ChewEnd",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "chomp"
+      ]
+    },
+    "citron": {
+      "behavior": "shoot",
+      "cost": 350,
+      "recharge": 5.0,
+      "interval": 3.4,
+      "projectile_damage": 260.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_citron.json",
+        "motion": "straight",
+        "speed": 470.0,
+        "scale": 0.317,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "electric",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_citron.json",
+        "impact_scale": 0.25,
+        "splash_radius": 64.0,
+        "shock_tint": 0.28
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "coconutcannon": {
+      "behavior": "shoot",
+      "cost": 400,
+      "recharge": 5.0,
+      "interval": 4.2,
+      "projectile_damage": 600.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_coconut.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.318,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_coconut.json",
+        "impact_scale": 0.25,
+        "splash_radius": 130.0,
+        "splash_damage": 240.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "coldsnapdragon": {
+      "behavior": "shoot",
+      "attack_style": "cone_aoe",
+      "targeting": "cone_3x2",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 2.1,
+      "attack_damage": 35.0,
+      "range_cells": 3.1,
+      "row_span": 1,
+      "damage_type": "ice",
+      "chill_duration": 7.0,
+      "chill_factor": 0.5,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_coldsnap_ice.json",
+        "scale": 0.36,
+        "flip_x": true,
+        "offset": [
+          42.0,
+          -44.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attackPar",
+        "attack"
+      ]
+    },
+    "concealmint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 2.2,
+      "instant_damage": 2400.0,
+      "damage_type": "swallow",
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_grimrose_beam.json",
+        "scale": 0.62,
+        "offset": [
+          0.0,
+          -30.0
+        ],
+        "duration": 0.75
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "containmint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "board",
+      "stun_duration": 5.5,
+      "chill_duration": 8.0,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_stunion_gas.json",
+        "scale": 0.55,
+        "offset": [
+          0.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "cranjelly": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 7.5,
+      "interval": 2.6,
+      "projectile_damage": 55.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_cranjelly.json",
+        "motion": "straight",
+        "speed": 300.0,
+        "scale": 0.22,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_blastberry.json",
+        "impact_scale": 0.25,
+        "pierce_count": 4,
+        "chill_duration": 4.0,
+        "chill_factor": 0.55,
+        "tile_liquid": {
+          "vfx_actor": "res://assets/plant_vfx/actors/tile_cranjelly.json",
+          "duration": 4.5,
+          "scale": 0.34,
+          "chill_duration": 3.0,
+          "chill_factor": 0.55
+        }
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "dandelion": {
+      "behavior": "shoot",
+      "cost": 275,
+      "recharge": 7.5,
+      "interval": 2.4,
+      "projectile_damage": 65.0,
+      "targeting": "three_lanes",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_dandelion.json",
+        "motion": "straight",
+        "speed": 280.0,
+        "scale": 0.397,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_dandelion.json",
+        "impact_scale": 0.25,
+        "lanes": [
+          -1,
+          0,
+          1
+        ],
+        "splash_radius": 72.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "darkmatterdragonfruit": {
+      "behavior": "shoot",
+      "cost": 350,
+      "recharge": 7.5,
+      "interval": 2.4,
+      "projectile_damage": 180.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_darkmatter.json",
+        "motion": "straight",
+        "speed": 420.0,
+        "scale": 0.298,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_darkmatter.json",
+        "impact_scale": 0.25,
+        "splash_radius": 108.0,
+        "splash_damage": 90.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "doomshroom": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 200,
+      "recharge": 25.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "effect_row_span": 2,
+      "effect_range_cells": 2.8,
+      "instant_damage": 2700.0,
+      "damage_type": "explosion",
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_doom_explode.json",
+        "scale": 0.58,
+        "offset": [
+          0.0,
+          -40.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "dragonbabybruit": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.7,
+      "projectile_damage": 55.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_dragonbruit.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.32,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_dragonbruit.json",
+        "impact_scale": 0.295,
+        "splash_radius": 55.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "dragonbruit": {
+      "behavior": "shoot",
+      "cost": 300,
+      "recharge": 7.5,
+      "interval": 2.2,
+      "projectile_damage": 130.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_dragonbruit.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.421,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_dragonbruit.json",
+        "impact_scale": 0.295,
+        "splash_radius": 85.0,
+        "splash_damage": 60.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "dusklobber": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 2.6,
+      "projectile_damage": 55.0,
+      "targeting": "three_lanes",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_dusk.json",
+        "motion": "lob",
+        "speed": 360.0,
+        "scale": 0.516,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_dusk.json",
+        "impact_scale": 0.28,
+        "lanes": [
+          -1,
+          0,
+          1
+        ],
+        "splash_radius": 88.0,
+        "splash_damage": 35.0
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "lob"
+      ]
+    },
+    "electricblueberry": {
+      "behavior": "shoot",
+      "attack_style": "chain_lightning",
+      "targeting": "any_lane",
+      "cost": 150,
+      "recharge": 12.0,
+      "interval": 4.5,
+      "attack_damage": 1800.0,
+      "chain_count": 1,
+      "chain_radius_px": 180.0,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_blueberry_cloud.json",
+        "scale": 0.46,
+        "duration": 0.75
+      },
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_lightning_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "cloud",
+        "spark"
+      ]
+    },
+    "electriccurrant": {
+      "behavior": "shoot",
+      "attack_style": "chain_lightning",
+      "targeting": "area_3x3",
+      "cost": 150,
+      "recharge": 7.5,
+      "interval": 1.3,
+      "attack_damage": 28.0,
+      "chain_count": 3,
+      "chain_radius_px": 180.0,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_currant_ground.json",
+        "scale": 0.42,
+        "duration": 0.45
+      },
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_lightning_hit.json",
+      "animation_test": false,
+      "action_clip": "AttackStart",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "electricpeashooter": {
+      "behavior": "shoot",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 1.85,
+      "projectile_damage": 32.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_electric.json",
+        "motion": "straight",
+        "speed": 270.0,
+        "scale": 0.383,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "electric",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_electric.json",
+        "impact_scale": 0.256,
+        "pierce_count": 99,
+        "shock_tint": 0.25,
+        "electric_aura_radius": 125.0,
+        "electric_aura_damage": 18.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "electricpeashooter_mgp": {
+      "behavior": "shoot",
+      "cost": 600,
+      "recharge": 5.0,
+      "interval": 1.55,
+      "projectile_damage": 38.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_electric.json",
+        "motion": "straight",
+        "speed": 300.0,
+        "scale": 0.424,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "electric",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_electric.json",
+        "impact_scale": 0.256,
+        "pierce_count": 99,
+        "shock_tint": 0.3,
+        "electric_aura_radius": 145.0,
+        "electric_aura_damage": 24.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot",
+        "Shoot5"
+      ]
+    },
+    "empea": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 25,
+      "recharge": 15.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 2.2,
+      "instant_damage": 60.0,
+      "damage_type": "electric",
+      "stun_duration": 8.0,
+      "shock_tint": 0.4,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_lightning_hit.json",
+        "scale": 0.72,
+        "offset": [
+          0.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "enchantmint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 2.0,
+      "instant_damage": 120.0,
+      "stun_duration": 4.0,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_witchhazel_hit.json",
+        "scale": 0.62,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "endurian": {
+      "behavior": "block",
+      "cost": 100,
+      "recharge": 15.0,
+      "health": 3000.0,
+      "thorns_damage": 35.0,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+      "animation_test": false,
+      "damage_clip": "Idle10",
+      "heavy_damage_clip": "Idle20"
+    },
+    "enforcemint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "radius",
+      "effect_row_span": 2,
+      "effect_range_cells": 2.4,
+      "shrink_scale": 0.62,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_shrink_par.json",
+        "scale": 0.65,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "enlightenmint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.8,
+      "stun_duration": 3.0,
+      "sun_burst": 3,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_solartomato_splat.json",
+        "scale": 0.56,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "escaperoot": {
+      "behavior": "instant",
+      "trigger": "proximity",
+      "cost": 50,
+      "recharge": 12.0,
+      "trigger_range_px": 62.0,
+      "trigger_row_span": 0,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.5,
+      "instant_damage": 1800.0,
+      "damage_type": "explosion",
+      "free_on_trigger": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_potato_spudow.json",
+        "scale": 0.56,
+        "offset": [
+          0.0,
+          -18.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Ready_Start",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "explodeonut": {
+      "behavior": "block",
+      "cost": 50,
+      "recharge": 10.0,
+      "health": 3500.0,
+      "on_death_effect": {
+        "area_mode": "radius",
+        "effect_row_span": 1,
+        "effect_range_cells": 1.75,
+        "instant_damage": 1800.0,
+        "damage_type": "explosion",
+        "instant_vfx": {
+          "vfx_actor": "res://assets/plant_vfx/actors/vfx_cherry_explode.json",
+          "scale": 0.44,
+          "offset": [
+            0.0,
+            -34.0
+          ]
+        }
+      },
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle3"
+    },
+    "filamint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "board",
+      "instant_damage": 400.0,
+      "damage_type": "electric",
+      "shock_tint": 0.35,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_lightning_hit.json",
+        "scale": 0.72,
+        "offset": [
+          0.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "firegourd": {
+      "behavior": "shoot",
+      "attack_style": "cone_aoe",
+      "targeting": "cone_3x2",
+      "cost": 200,
+      "recharge": 7.5,
+      "interval": 2.8,
+      "attack_damage": 90.0,
+      "range_cells": 4.2,
+      "row_span": 0,
+      "damage_type": "fire",
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_firegourd_fire.json",
+        "scale": 0.46,
+        "offset": [
+          40.0,
+          -44.0
+        ],
+        "duration": 0.55
+      },
+      "animation_test": false,
+      "action_clip": "Attack_Start0",
+      "action_commands": [
+        "attackLoop"
+      ]
+    },
+    "firepeashooter": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 40.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_fire_yellow.json",
+        "motion": "straight",
+        "speed": 435.0,
+        "scale": 0.352,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "fire",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_fire_yellow.json",
+        "impact_scale": 0.25,
+        "splash_radius": 58.0,
+        "splash_damage_ratio": 0.45
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "firepeashooter_mgp": {
+      "behavior": "shoot",
+      "cost": 550,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 45.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_fire_blue.json",
+        "motion": "straight",
+        "speed": 465.0,
+        "scale": 0.365,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "fire",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_fire_blue.json",
+        "impact_scale": 0.25,
+        "splash_radius": 68.0,
+        "splash_damage_ratio": 0.5
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot",
+        "Shoot5"
+      ]
+    },
+    "fumeshroom": {
+      "behavior": "shoot",
+      "attack_style": "cone_aoe",
+      "targeting": "cone_3x2",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 2.5,
+      "attack_damage": 40.0,
+      "range_cells": 4.2,
+      "row_span": 0,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_fume_attack.json",
+        "scale": 0.46,
+        "offset": [
+          34.0,
+          -46.0
+        ]
+      },
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_fume_hurt.json",
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "garlic": {
+      "behavior": "block",
+      "cost": 50,
+      "recharge": 7.5,
+      "health": 600.0,
+      "divert_lane_on_bite": true,
+      "animation_test": false,
+      "damage_clip": "Idle10",
+      "heavy_damage_clip": "Idle20"
+    },
+    "gatling": {
+      "behavior": "shoot",
+      "cost": 400,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 20.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 450.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "gatling_mgp": {
+      "behavior": "shoot",
+      "cost": 550,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 24.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 465.0,
+        "scale": 0.51,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "ghostpepper": {
+      "behavior": "shoot",
+      "attack_style": "radial_aoe",
+      "targeting": "area_3x3",
+      "cost": 75,
+      "recharge": 10.0,
+      "interval": 1.2,
+      "attack_damage": 65.0,
+      "range_cells": 2.2,
+      "row_span": 1,
+      "damage_type": "fire",
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_ghostpepper_fog.json",
+        "scale": 0.48,
+        "offset": [
+          0.0,
+          -40.0
+        ],
+        "duration": 0.65
+      },
+      "animation_test": false,
+      "action_clip": "AttackStart0",
+      "action_commands": [
+        "ghost"
+      ]
+    },
+    "glaciershroom": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 150,
+      "recharge": 20.0,
+      "initial_delay": 0.05,
+      "area_mode": "board",
+      "instant_damage": 120.0,
+      "damage_type": "ice",
+      "freeze_duration": 6.5,
+      "chill_duration": 12.0,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_glacier_splat.json",
+        "scale": 0.56,
+        "offset": [
+          0.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Freeze",
+      "action_commands": [
+        "Freeze"
+      ]
+    },
+    "gloomshroom": {
+      "behavior": "shoot",
+      "attack_style": "radial_aoe",
+      "targeting": "area_3x3",
+      "cost": 250,
+      "recharge": 7.5,
+      "interval": 2.0,
+      "attack_damage": 65.0,
+      "range_cells": 1.65,
+      "row_span": 1,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_gloom_attack.json",
+        "scale": 0.56,
+        "offset": [
+          0.0,
+          -42.0
+        ]
+      },
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_fume_hurt.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "ShootStart"
+      ]
+    },
+    "gloomvine": {
+      "behavior": "shoot",
+      "attack_style": "radial_aoe",
+      "targeting": "area_3x3",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 2.1,
+      "attack_damage": 45.0,
+      "range_cells": 1.65,
+      "row_span": 1,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_gloom_vine.json",
+        "scale": 0.56,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "goldbloom": {
+      "behavior": "sun",
+      "cost": 0,
+      "recharge": 30.0,
+      "interval": 0.4,
+      "initial_delay": 0.05,
+      "sun_count": 3,
+      "sun_value_mult": 1.5,
+      "burst_once": true,
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "produce0",
+        "produce1",
+        "produce2"
+      ]
+    },
+    "grapeshot": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 150,
+      "recharge": 20.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.65,
+      "instant_damage": 1800.0,
+      "damage_type": "explosion",
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_grapeshot_explode.json",
+        "scale": 0.44,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "scatter_projectile": {
+        "count": 8,
+        "damage": 200.0,
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_grapeshot.json",
+        "motion": "straight",
+        "speed": 460.0,
+        "scale": 0.323,
+        "hit_radius": 28.0,
+        "despawn_x": 1400.0,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_dusk.json",
+        "impact_scale": 0.36
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "grimrose": {
+      "behavior": "shoot",
+      "attack_style": "drag_swallow",
+      "targeting": "any_lane",
+      "cost": 75,
+      "recharge": 10.0,
+      "interval": 3.0,
+      "max_uses": 3,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_grimrose_beam.json",
+        "scale": 0.5,
+        "duration": 0.8
+      },
+      "animation_test": false,
+      "action_clip": "AttackStart",
+      "action_commands": [
+        "attackLP"
+      ]
+    },
+    "guacodile": {
+      "behavior": "shoot",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 1.5,
+      "projectile_damage": 24.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_guacodile.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.65,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_guacodile.json",
+        "impact_scale": 0.25
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "gumnut": {
+      "behavior": "instant",
+      "trigger": "proximity",
+      "cost": 125,
+      "recharge": 12.0,
+      "trigger_range_px": 96.0,
+      "trigger_row_span": 0,
+      "area_mode": "radius",
+      "effect_row_span": 0,
+      "effect_range_cells": 1.4,
+      "stun_duration": 7.0,
+      "free_on_trigger": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/par_pea_goo.json",
+        "scale": 0.56,
+        "offset": [
+          0.0,
+          -32.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "hollybarrierleaf": {
+      "behavior": "block",
+      "cost": 50,
+      "recharge": 5.0,
+      "health": 1200.0,
+      "thorns_damage": 25.0,
+      "animation_test": false
+    },
+    "hollybarrierleafplantfood": {
+      "behavior": "block",
+      "cost": 75,
+      "recharge": 5.0,
+      "health": 2200.0,
+      "thorns_damage": 40.0,
+      "animation_test": false
+    },
+    "hollyknight": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 10.0,
+      "interval": 3.0,
+      "projectile_damage": 70.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_holly.json",
+        "motion": "lob",
+        "speed": 360.0,
+        "scale": 0.24,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_cabbage.json",
+        "impact_scale": 0.301,
+        "knockback_px": 48.0,
+        "splash_radius": 82.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "holonut": {
+      "behavior": "block",
+      "cost": 75,
+      "recharge": 15.0,
+      "health": 2000.0,
+      "regen_hps": 120.0,
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "homingthistle": {
+      "behavior": "shoot",
+      "cost": 250,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 40.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_thistle.json",
+        "motion": "homing",
+        "speed": 440.0,
+        "scale": 0.65,
+        "hit_radius": 28.0,
+        "despawn_x": 1400.0,
+        "impact_vfx": "res://assets/plant_vfx/actors/par_thistle.json",
+        "impact_scale": 0.44
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "hotdate": {
+      "behavior": "block",
+      "cost": 175,
+      "recharge": 15.0,
+      "health": 3500.0,
+      "on_death_effect": {
+        "area_mode": "lane",
+        "instant_damage": 1800.0,
+        "damage_type": "fire",
+        "instant_vfx": {
+          "vfx_actor": "res://assets/plant_vfx/actors/vfx_snapdragon_ground.json",
+          "scale": 0.34,
+          "fill_lane": true,
+          "duration": 0.7,
+          "fade_out": 0.2,
+          "offset_y": -10.0
+        }
+      },
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "hurrikale": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 100,
+      "recharge": 15.0,
+      "initial_delay": 0.05,
+      "area_mode": "lane",
+      "instant_damage": 10.0,
+      "damage_type": "ice",
+      "chill_duration": 8.0,
+      "chill_factor": 0.5,
+      "knockback_px": 320.0,
+      "knockback_leap": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_hurrikale_wind.json",
+        "scale_x": 0.36,
+        "scale_y": 0.42,
+        "offset": [
+          260.0,
+          -30.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "push"
+      ]
+    },
+    "hypnoshroom": {
+      "behavior": "block",
+      "cost": 125,
+      "recharge": 15.0,
+      "health": 150.0,
+      "charm_on_bite": true,
+      "animation_test": false
+    },
+    "icebloom": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 200,
+      "recharge": 15.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 2.0,
+      "instant_damage": 260.0,
+      "damage_type": "ice",
+      "freeze_duration": 7.0,
+      "chill_duration": 12.0,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_icebloom_burst.json",
+        "scale": 0.56,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "iceburg": {
+      "behavior": "instant",
+      "trigger": "proximity",
+      "cost": 0,
+      "recharge": 15.0,
+      "trigger_range_px": 56.0,
+      "trigger_row_span": 0,
+      "area_mode": "radius",
+      "effect_row_span": 0,
+      "effect_range_cells": 0.9,
+      "instant_damage": 20.0,
+      "damage_type": "ice",
+      "freeze_duration": 8.0,
+      "chill_duration": 12.0,
+      "free_on_trigger": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_ice_glitter.json",
+        "scale": 0.65,
+        "offset": [
+          0.0,
+          -26.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "iceweed": {
+      "behavior": "shoot",
+      "attack_style": "spike",
+      "targeting": "ground_tile",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 0.85,
+      "attack_damage": 20.0,
+      "damage_type": "ice",
+      "chill_duration": 5.0,
+      "chill_factor": 0.5,
+      "untargetable_by_bite": true,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_iceweed_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "inferno": {
+      "behavior": "shoot",
+      "cost": 200,
+      "recharge": 7.5,
+      "interval": 2.9,
+      "projectile_damage": 45.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_inferno.json",
+        "motion": "straight",
+        "speed": 220.0,
+        "scale": 0.235,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "fire",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_inferno.json",
+        "impact_scale": 0.25,
+        "pierce_count": 99,
+        "knockback_px": 42.0,
+        "muzzle_offset": [
+          34.0,
+          -10.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "jackolantern": {
+      "behavior": "shoot",
+      "attack_style": "cone_aoe",
+      "targeting": "cone_3x2",
+      "cost": 225,
+      "recharge": 5.0,
+      "interval": 2.2,
+      "attack_damage": 65.0,
+      "range_cells": 3.2,
+      "row_span": 0,
+      "damage_type": "fire",
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_jackolantern_fire.json",
+        "scale": 0.44,
+        "offset": [
+          42.0,
+          -42.0
+        ],
+        "duration": 0.5
+      },
+      "animation_test": false,
+      "action_clip": "AttackStart",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "jalapeno": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 125,
+      "recharge": 20.0,
+      "initial_delay": 0.05,
+      "area_mode": "lane",
+      "instant_damage": 1800.0,
+      "damage_type": "fire",
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_snapdragon_ground.json",
+        "scale": 0.32,
+        "fill_lane": true,
+        "fill_lane_step": 2,
+        "duration": 0.72,
+        "fade_out": 0.22,
+        "offset_y": -10.0
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "kernelpult": {
+      "behavior": "shoot",
+      "cost": 100,
+      "recharge": 5.0,
+      "interval": 2.5,
+      "projectile_damage": 25.0,
+      "alt_projectile_damage": 45.0,
+      "alt_action_clip": "Lob_Butter",
+      "alt_action_chance": 0.3,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_kernel.json",
+        "motion": "lob",
+        "speed": 370.0,
+        "scale": 0.549,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_kernel.json",
+        "impact_scale": 0.6
+      },
+      "alt_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_butter.json",
+        "motion": "lob",
+        "speed": 360.0,
+        "scale": 0.332,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_butter.json",
+        "impact_scale": 0.42,
+        "stun_duration": 4.2,
+        "tile_liquid": {
+          "vfx_actor": "res://assets/plant_vfx/actors/tile_butter.json",
+          "duration": 3.5,
+          "scale": 0.32,
+          "stun_duration": 1.6
+        }
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "laser_bean": {
+      "behavior": "shoot",
+      "attack_style": "beam",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 2.6,
+      "attack_damage": 45.0,
+      "damage_type": "electric",
+      "beam_color": [
+        0.32,
+        0.96,
+        1.0,
+        1.0
+      ],
+      "beam_width": 13.0,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_laser_muzzle.json",
+        "scale_x": 0.24,
+        "scale_y": 0.62,
+        "offset": [
+          26.0,
+          -56.0
+        ]
+      },
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_lightning_hit.json",
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "lavaguava": {
+      "behavior": "instant",
+      "trigger": "proximity",
+      "cost": 75,
+      "recharge": 15.0,
+      "trigger_range_px": 88.0,
+      "trigger_row_span": 0,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.3,
+      "instant_damage": 650.0,
+      "damage_type": "fire",
+      "free_on_trigger": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_cherry_explode.json",
+        "scale": 0.34,
+        "offset": [
+          0.0,
+          -28.0
+        ]
+      },
+      "tile_liquid": {
+        "vfx_actor": "res://assets/plant_vfx/actors/tile_lava.json",
+        "duration": 9.0,
+        "scale": 0.38,
+        "dps": 65.0,
+        "damage_type": "fire"
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "library_peashooter": {
+      "behavior": "shoot",
+      "cost": 100,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 20.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "library_sunflower": {
+      "behavior": "sun",
+      "cost": 50,
+      "recharge": 5.0,
+      "interval": 10.0,
+      "sun_count": 1,
+      "animation_test": false,
+      "action_clip": "Produce",
+      "action_commands": [
+        "Produce"
+      ]
+    },
+    "library_wallnut": {
+      "behavior": "block",
+      "cost": 50,
+      "recharge": 15.0,
+      "health": 4000.0,
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "lightningreed": {
+      "behavior": "shoot",
+      "attack_style": "chain_lightning",
+      "targeting": "three_lanes",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 1.4,
+      "attack_damage": 22.0,
+      "chain_count": 5,
+      "chain_radius_px": 250.0,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_lightning_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "loquat": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 100,
+      "recharge": 12.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 2.0,
+      "instant_damage": 120.0,
+      "stun_duration": 3.0,
+      "knockback_px": 140.0,
+      "knockback_leap": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_hurrikale_wind.json",
+        "scale": 0.32,
+        "offset": [
+          60.0,
+          -30.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "lotorpedo": {
+      "behavior": "shoot",
+      "cost": 225,
+      "recharge": 5.0,
+      "interval": 2.1,
+      "projectile_damage": 85.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_lotorpedo.json",
+        "motion": "straight",
+        "speed": 410.0,
+        "scale": 0.65,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_lotorpedo.json",
+        "impact_scale": 0.259,
+        "splash_radius": 78.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "lob"
+      ]
+    },
+    "lychee": {
+      "behavior": "block",
+      "cost": 125,
+      "recharge": 12.0,
+      "health": 3200.0,
+      "thorns_damage": 32.0,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+      "animation_test": false
+    },
+    "magnifyinggrass": {
+      "behavior": "shoot",
+      "cost": 50,
+      "recharge": 5.0,
+      "interval": 1.9,
+      "projectile_damage": 180.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_mag_grass.json",
+        "motion": "straight",
+        "speed": 640.0,
+        "scale": 0.638,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "electric",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_mag_grass.json",
+        "impact_scale": 0.25,
+        "shock_tint": 0.22
+      },
+      "animation_test": false,
+      "action_clip": "Shoot0",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "marigold": {
+      "behavior": "sun",
+      "cost": 50,
+      "recharge": 7.5,
+      "interval": 10.0,
+      "sun_count": 1,
+      "animation_test": false,
+      "action_clip": "Produce",
+      "action_commands": [
+        "Produce"
+      ]
+    },
+    "marigold_blue": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.5,
+      "projectile_damage": 24.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_snow.json",
+        "motion": "straight",
+        "speed": 425.0,
+        "scale": 0.536,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "ice",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_snow.json",
+        "impact_scale": 0.431,
+        "chill_duration": 6.0,
+        "chill_factor": 0.5
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "marigold_green": {
+      "behavior": "shoot",
+      "cost": 100,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 22.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 435.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "marigold_orange": {
+      "behavior": "shoot",
+      "cost": 225,
+      "recharge": 7.5,
+      "interval": 2.4,
+      "projectile_damage": 90.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pepper.json",
+        "motion": "lob",
+        "speed": 360.0,
+        "scale": 0.24,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pepper.json",
+        "impact_scale": 0.28,
+        "splash_radius": 105.0,
+        "splash_damage": 50.0
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "marigold_pink": {
+      "behavior": "shoot",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 1.5,
+      "projectile_damage": 32.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pinkstar.json",
+        "motion": "homing",
+        "speed": 430.0,
+        "scale": 0.279,
+        "hit_radius": 28.0,
+        "despawn_x": 1400.0,
+        "impact_vfx": "res://assets/plant_vfx/actors/par_star.json",
+        "impact_scale": 0.42
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "marigold_purple": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.55,
+      "projectile_damage": 25.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_goo.json",
+        "motion": "straight",
+        "speed": 420.0,
+        "scale": 0.479,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_goo.json",
+        "impact_scale": 0.25,
+        "poison_duration": 6.5,
+        "poison_dps": 30.0
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "marigold_red": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 5.0,
+      "interval": 1.5,
+      "projectile_damage": 40.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_fire_yellow.json",
+        "motion": "straight",
+        "speed": 435.0,
+        "scale": 0.352,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "fire",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_fire_yellow.json",
+        "impact_scale": 0.25,
+        "splash_radius": 58.0
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "marigold_yellow": {
+      "behavior": "sun",
+      "cost": 75,
+      "recharge": 7.5,
+      "interval": 9.0,
+      "sun_count": 2,
+      "animation_test": false,
+      "action_clip": "Produce",
+      "action_commands": [
+        "Produce"
+      ]
+    },
+    "megagatling": {
+      "behavior": "shoot",
+      "cost": 400,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 22.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 470.0,
+        "scale": 0.493,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot",
+        "Shoot5"
+      ]
+    },
+    "melonpult": {
+      "behavior": "shoot",
+      "cost": 325,
+      "recharge": 5.0,
+      "interval": 2.8,
+      "projectile_damage": 85.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_melon.json",
+        "motion": "lob",
+        "speed": 350.0,
+        "scale": 0.274,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_melon.json",
+        "impact_scale": 0.28,
+        "splash_radius": 115.0,
+        "splash_damage": 45.0
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "meteorflower": {
+      "behavior": "shoot",
+      "cost": 250,
+      "recharge": 7.5,
+      "interval": 3.2,
+      "projectile_damage": 320.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_meteor.json",
+        "motion": "meteor",
+        "speed": 520.0,
+        "scale": 0.22,
+        "hit_radius": 52.0,
+        "despawn_x": 1400.0,
+        "flight_time": 0.42,
+        "damage_type": "fire",
+        "splash_radius": 115.0,
+        "splash_damage": 160.0,
+        "impact_vfx": "res://assets/plant_vfx/actors/par_meteor.json",
+        "impact_scale": 0.52,
+        "tile_liquid": {
+          "vfx_actor": "res://assets/plant_vfx/actors/tile_lava.json",
+          "duration": 6.0,
+          "scale": 0.36,
+          "dps": 45.0,
+          "damage_type": "fire"
+        }
+      },
+      "animation_test": false,
+      "action_clip": "SummonStart",
+      "action_commands": [
+        "summon"
+      ]
+    },
+    "mirrornut": {
+      "behavior": "block",
+      "cost": 125,
+      "recharge": 12.0,
+      "health": 3600.0,
+      "thorns_damage": 38.0,
+      "thorns_context": {
+        "damage_type": "electric"
+      },
+      "hit_vfx": "res://assets/plant_vfx/actors/par_mag_grass.json",
+      "animation_test": false,
+      "damage_clip": "Idle10",
+      "heavy_damage_clip": "Idle20"
+    },
+    "missiletoe": {
+      "behavior": "shoot",
+      "cost": 500,
+      "recharge": 10.0,
+      "interval": 5.0,
+      "projectile_damage": 900.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_missiletoe.json",
+        "motion": "lob",
+        "speed": 440.0,
+        "scale": 0.34,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "ice",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_missiletoe.json",
+        "impact_scale": 0.28,
+        "splash_radius": 135.0,
+        "splash_damage": 350.0,
+        "freeze_duration": 4.5,
+        "chill_duration": 10.0,
+        "arc_height": 185.0
+      },
+      "animation_test": false,
+      "action_clip": "Launch",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "moonflower": {
+      "behavior": "sun",
+      "cost": 50,
+      "recharge": 5.0,
+      "interval": 10.0,
+      "sun_count": 1,
+      "sun_value_mult": 1.5,
+      "animation_test": false,
+      "action_clip": "Produce",
+      "action_commands": [
+        "Produce"
+      ]
+    },
+    "murkadamia": {
+      "behavior": "block",
+      "cost": 100,
+      "recharge": 15.0,
+      "health": 3500.0,
+      "thorns_damage": 35.0,
+      "hit_vfx": "res://assets/plant_vfx/actors/par_dusk.json",
+      "animation_test": false
+    },
+    "nightshade": {
+      "behavior": "shoot",
+      "cost": 75,
+      "recharge": 5.0,
+      "interval": 1.65,
+      "projectile_damage": 55.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_nightshade.json",
+        "motion": "straight",
+        "speed": 420.0,
+        "scale": 0.377,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_dusk.json",
+        "impact_scale": 0.25
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "fire",
+        "shoot"
+      ]
+    },
+    "noctarine": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 150,
+      "recharge": 15.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.8,
+      "instant_damage": 160.0,
+      "poison_duration": 8.0,
+      "poison_dps": 38.0,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_shadowshroom_par.json",
+        "scale": 0.68,
+        "offset": [
+          0.0,
+          -32.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "pam_aloe": {
+      "behavior": "shoot",
+      "attack_style": "heal_ally",
+      "targeting": "ally_wounded",
+      "cost": 75,
+      "recharge": 7.5,
+      "interval": 4.0,
+      "heal_amount": 180.0,
+      "heal_mode": "front",
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_aloe_heal.json",
+      "animation_test": false,
+      "action_clip": "attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "pam_chomper": {
+      "behavior": "shoot",
+      "attack_style": "chomp",
+      "targeting": "melee",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.0,
+      "front_range_px": 155.0,
+      "chew_duration": 8.0,
+      "chew_clip": "special_idle",
+      "chew_end_clip": "special_end",
+      "animation_test": false,
+      "action_clip": "bite",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "pam_nightshade": {
+      "behavior": "shoot",
+      "cost": 75,
+      "recharge": 5.0,
+      "interval": 1.65,
+      "projectile_damage": 55.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_nightshade.json",
+        "motion": "straight",
+        "speed": 420.0,
+        "scale": 0.377,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_dusk.json",
+        "impact_scale": 0.25
+      },
+      "animation_test": false,
+      "action_clip": "attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "pam_sporeshroom": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 2.5,
+      "projectile_damage": 55.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_spore_shroom.json",
+        "motion": "lob",
+        "speed": 365.0,
+        "scale": 0.541,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_spore_shroom.json",
+        "impact_scale": 0.28,
+        "poison_duration": 5.0,
+        "poison_dps": 20.0
+      },
+      "animation_test": false,
+      "action_clip": "attack",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "parsnip": {
+      "behavior": "shoot",
+      "attack_style": "melee",
+      "targeting": "melee",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 0.65,
+      "attack_damage": 40.0,
+      "front_range_px": 140.0,
+      "melee_cleave": true,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "hit"
+      ]
+    },
+    "peach": {
+      "behavior": "shoot",
+      "attack_style": "heal_ally",
+      "targeting": "ally_wounded",
+      "cost": 125,
+      "recharge": 7.5,
+      "interval": 4.5,
+      "heal_amount": 140.0,
+      "heal_mode": "area_3x3",
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_aloe_heal.json",
+      "animation_test": false,
+      "action_clip": "Heal",
+      "action_commands": [
+        "heal"
+      ]
+    },
+    "peacommando": {
+      "behavior": "shoot",
+      "cost": 225,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 22.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 445.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "AttackStart",
+      "action_commands": [
+        "head_2",
+        "head_1",
+        "head_0"
+      ]
+    },
+    "peacommando_mgp": {
+      "behavior": "shoot",
+      "cost": 525,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 26.0,
+      "burst_count": 2,
+      "burst_interval": 0.09,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 465.0,
+        "scale": 0.51,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "AttackStart",
+      "action_commands": [
+        "head_2",
+        "head_1",
+        "head_0"
+      ]
+    },
+    "peanut": {
+      "behavior": "block",
+      "also_shoot": true,
+      "cost": 150,
+      "recharge": 5.0,
+      "health": 3500.0,
+      "interval": 1.45,
+      "projectile_damage": 20.0,
+      "burst_count": 2,
+      "burst_interval": 0.14,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot00",
+      "action_commands": [
+        "Shoot"
+      ],
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "peapod": {
+      "behavior": "shoot",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 20.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot1",
+        "Shoot4",
+        "Shoot3",
+        "Shoot0",
+        "Shoot2"
+      ]
+    },
+    "peapod_mgp": {
+      "behavior": "shoot",
+      "cost": 450,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 22.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 455.0,
+        "scale": 0.493,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot1",
+        "Shoot4",
+        "Shoot3",
+        "Shoot0",
+        "Shoot2"
+      ]
+    },
+    "peppermint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "lane",
+      "instant_damage": 1200.0,
+      "damage_type": "fire",
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_snapdragon_ground.json",
+        "scale": 0.34,
+        "fill_lane": true,
+        "duration": 0.7,
+        "fade_out": 0.2,
+        "offset_y": -10.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "pepperpult": {
+      "behavior": "shoot",
+      "cost": 200,
+      "recharge": 10.0,
+      "interval": 2.7,
+      "projectile_damage": 65.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pepper.json",
+        "motion": "lob",
+        "speed": 360.0,
+        "scale": 0.24,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "fire",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pepper.json",
+        "impact_scale": 0.28,
+        "splash_radius": 108.0,
+        "splash_damage": 35.0
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "phatbeet": {
+      "behavior": "shoot",
+      "attack_style": "radial_aoe",
+      "targeting": "area_3x3",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.65,
+      "attack_damage": 30.0,
+      "range_cells": 1.65,
+      "row_span": 1,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_phatbeet_wave.json",
+        "scale": 0.52,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "phatbeet_rhythm": {
+      "behavior": "shoot",
+      "attack_style": "radial_aoe",
+      "targeting": "area_3x3",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "attack_damage": 35.0,
+      "range_cells": 1.65,
+      "row_span": 1,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_phatbeet_wave.json",
+        "scale": 0.54,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "pineapple": {
+      "behavior": "block",
+      "cost": 100,
+      "recharge": 10.0,
+      "health": 2800.0,
+      "thorns_damage": 20.0,
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "pinkstarfruit": {
+      "behavior": "shoot",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 1.4,
+      "projectile_damage": 28.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pinkstar.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.4,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_star.json",
+        "impact_scale": 0.25,
+        "angles_deg": [
+          0.0,
+          -68.0,
+          68.0,
+          -142.0,
+          142.0
+        ],
+        "spin_speed": 9.0,
+        "muzzle_offset": [
+          0.0,
+          -40.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Shoot0",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "poisonpeashooter": {
+      "behavior": "shoot",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 1.5,
+      "projectile_damage": 25.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_goo.json",
+        "motion": "straight",
+        "speed": 420.0,
+        "scale": 0.479,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_goo.json",
+        "impact_scale": 0.25,
+        "poison_duration": 6.5,
+        "poison_dps": 28.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "poisonpeashooter_mgp": {
+      "behavior": "shoot",
+      "cost": 475,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 28.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_goo.json",
+        "motion": "straight",
+        "speed": 445.0,
+        "scale": 0.507,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_goo.json",
+        "impact_scale": 0.25,
+        "poison_duration": 7.5,
+        "poison_dps": 36.0,
+        "tile_liquid": {
+          "vfx_actor": "res://assets/plant_vfx/actors/tile_goo.json",
+          "duration": 4.5,
+          "scale": 0.36,
+          "poison_duration": 4.0,
+          "poison_dps": 25.0
+        }
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot",
+        "Shoot5"
+      ]
+    },
+    "potatomine": {
+      "behavior": "instant",
+      "trigger": "armed_proximity",
+      "cost": 25,
+      "recharge": 15.0,
+      "arm_time": 6.0,
+      "unarmed_clip": "Idle_Baby",
+      "arm_clip": "Grow",
+      "trigger_range_px": 56.0,
+      "trigger_row_span": 0,
+      "area_mode": "radius",
+      "effect_row_span": 0,
+      "effect_range_cells": 1.0,
+      "instant_damage": 1800.0,
+      "damage_type": "explosion",
+      "free_on_trigger": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_potato_spudow.json",
+        "scale": 0.56,
+        "offset": [
+          0.0,
+          -18.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Charging",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "primalpeashooter": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 5.0,
+      "interval": 2.4,
+      "projectile_damage": 50.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_primal.json",
+        "motion": "straight",
+        "speed": 415.0,
+        "scale": 0.391,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_primal.json",
+        "impact_scale": 0.288,
+        "stun_duration": 0.65,
+        "knockback_px": 52.0,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "primalpeashooter_mgp": {
+      "behavior": "shoot",
+      "cost": 575,
+      "recharge": 5.0,
+      "interval": 1.9,
+      "projectile_damage": 55.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_primal_fire.json",
+        "motion": "straight",
+        "speed": 445.0,
+        "scale": 0.22,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "fire",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_fire_yellow.json",
+        "impact_scale": 0.25,
+        "stun_duration": 0.65,
+        "knockback_px": 58.0,
+        "splash_radius": 62.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot",
+        "Shoot5"
+      ]
+    },
+    "primalpotatomine": {
+      "behavior": "instant",
+      "trigger": "armed_proximity",
+      "cost": 50,
+      "recharge": 15.0,
+      "arm_time": 2.5,
+      "unarmed_clip": "Idle_Baby",
+      "arm_clip": "Grow",
+      "trigger_range_px": 64.0,
+      "trigger_row_span": 0,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.75,
+      "instant_damage": 2400.0,
+      "damage_type": "explosion",
+      "free_on_trigger": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_primal_potato_spudow.json",
+        "scale": 0.62,
+        "offset": [
+          0.0,
+          -18.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Charging",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "primalsunflower": {
+      "behavior": "sun",
+      "cost": 75,
+      "recharge": 5.0,
+      "interval": 10.0,
+      "sun_count": 1,
+      "sun_value_mult": 1.5,
+      "animation_test": false,
+      "action_clip": "Produce",
+      "action_commands": [
+        "Produce"
+      ]
+    },
+    "primalwallnut": {
+      "behavior": "block",
+      "cost": 75,
+      "recharge": 5.0,
+      "health": 4500.0,
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "puffshroom": {
+      "behavior": "shoot",
+      "cost": 0,
+      "recharge": 5.0,
+      "interval": 1.4,
+      "range_cells": 3.6,
+      "projectile_damage": 20.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_puff_spore.json",
+        "motion": "straight",
+        "speed": 410.0,
+        "scale": 0.65,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_spore_shroom.json",
+        "impact_scale": 0.25,
+        "max_range": 300.0,
+        "muzzle_offset": [
+          22.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "pumpkin": {
+      "behavior": "block",
+      "cost": 150,
+      "recharge": 15.0,
+      "health": 4000.0,
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "pvine": {
+      "behavior": "shoot",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 1.4,
+      "projectile_damage": 25.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 440.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "pyrevine": {
+      "behavior": "shoot",
+      "attack_style": "cone_aoe",
+      "targeting": "cone_3x2",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 2.0,
+      "attack_damage": 35.0,
+      "range_cells": 2.6,
+      "row_span": 0,
+      "damage_type": "fire",
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_snapdragon_fire.json",
+        "scale": 0.36,
+        "flip_x": true,
+        "offset": [
+          34.0,
+          -38.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "AttackStart",
+      "action_commands": [
+        "fire"
+      ]
+    },
+    "redstinger": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.4,
+      "projectile_damage": 22.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_redstinger.json",
+        "motion": "straight",
+        "speed": 460.0,
+        "scale": 0.65,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_redstinger.json",
+        "impact_scale": 0.29
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "reinforcemint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "board",
+      "knockback_px": 240.0,
+      "knockback_leap": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_blover_wind.json",
+        "scale": 0.58,
+        "offset": [
+          90.0,
+          -36.0
+        ],
+        "duration": 0.75
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "repeater": {
+      "behavior": "shoot",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 20.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 435.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "repeater_mgp": {
+      "behavior": "shoot",
+      "cost": 450,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 24.0,
+      "burst_count": 2,
+      "burst_interval": 0.08,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 460.0,
+        "scale": 0.51,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "sapfling": {
+      "behavior": "shoot",
+      "cost": 75,
+      "recharge": 5.0,
+      "interval": 2.6,
+      "projectile_damage": 10.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_sapfling.json",
+        "motion": "lob",
+        "speed": 360.0,
+        "scale": 0.343,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_sapfling.json",
+        "impact_scale": 0.426,
+        "chill_duration": 5.0,
+        "chill_factor": 0.5,
+        "tile_liquid": {
+          "vfx_actor": "res://assets/plant_vfx/actors/tile_sap.json",
+          "duration": 6.0,
+          "scale": 0.34,
+          "chill_duration": 4.0,
+          "chill_factor": 0.5
+        }
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "scaredyshroom": {
+      "behavior": "shoot",
+      "cost": 25,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 22.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_scaredy_spore.json",
+        "motion": "straight",
+        "speed": 440.0,
+        "scale": 0.602,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_spore_shroom.json",
+        "impact_scale": 0.25
+      },
+      "animation_test": false,
+      "action_clip": "Shoot2",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "seashooter": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 20.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_sea.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.497,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_sea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot2",
+        "shoot0",
+        "shoot1"
+      ]
+    },
+    "seashooter_mgp": {
+      "behavior": "shoot",
+      "cost": 500,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 24.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_sea.json",
+        "motion": "straight",
+        "speed": 460.0,
+        "scale": 0.528,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_sea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot2",
+        "shoot0",
+        "shoot1"
+      ]
+    },
+    "seashroom": {
+      "behavior": "shoot",
+      "cost": 0,
+      "recharge": 5.0,
+      "interval": 1.4,
+      "range_cells": 3.6,
+      "projectile_damage": 20.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_sea_spore.json",
+        "motion": "straight",
+        "speed": 410.0,
+        "scale": 0.65,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_spore_shroom.json",
+        "impact_scale": 0.25,
+        "max_range": 300.0,
+        "muzzle_offset": [
+          22.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "shadowpeashooter": {
+      "behavior": "shoot",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 1.55,
+      "projectile_damage": 35.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_shadow.json",
+        "motion": "straight",
+        "speed": 450.0,
+        "scale": 0.65,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_shadow.json",
+        "impact_scale": 0.314,
+        "pierce_count": 4,
+        "chill_duration": 3.5,
+        "chill_factor": 0.65
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "shadowpeashooter_mgp": {
+      "behavior": "shoot",
+      "cost": 500,
+      "recharge": 5.0,
+      "interval": 1.4,
+      "projectile_damage": 40.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_shadow.json",
+        "motion": "straight",
+        "speed": 480.0,
+        "scale": 0.65,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_shadow.json",
+        "impact_scale": 0.314,
+        "pierce_count": 5,
+        "chill_duration": 4.5,
+        "chill_factor": 0.6
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot",
+        "shoot5"
+      ]
+    },
+    "shadowshroom": {
+      "behavior": "block",
+      "cost": 50,
+      "recharge": 10.0,
+      "health": 150.0,
+      "poison_on_bite": true,
+      "poison_duration": 14.0,
+      "poison_dps": 55.0,
+      "animation_test": false
+    },
+    "shinevine": {
+      "behavior": "sun",
+      "cost": 75,
+      "recharge": 5.0,
+      "interval": 11.0,
+      "sun_count": 1,
+      "sun_value_mult": 1.5,
+      "animation_test": false,
+      "action_clip": "Produce",
+      "action_commands": [
+        "produce"
+      ]
+    },
+    "shootingstarfruit": {
+      "behavior": "shoot",
+      "cost": 250,
+      "recharge": 5.0,
+      "interval": 1.65,
+      "projectile_damage": 35.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_shootingstar.json",
+        "motion": "straight",
+        "speed": 450.0,
+        "scale": 0.327,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_star.json",
+        "impact_scale": 0.25,
+        "angles_deg": [
+          -32.0,
+          -12.0,
+          0.0,
+          12.0,
+          32.0
+        ],
+        "spin_speed": 10.0,
+        "muzzle_offset": [
+          10.0,
+          -44.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "shrinkingviolet": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 15.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.85,
+      "shrink_scale": 0.62,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_shrink_par.json",
+        "scale": 0.58,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "shrink"
+      ]
+    },
+    "skyshooter": {
+      "behavior": "shoot",
+      "cost": 175,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 26.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_sky.json",
+        "motion": "straight",
+        "speed": 440.0,
+        "scale": 0.39,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_sky.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "skyshooter_mgp": {
+      "behavior": "shoot",
+      "cost": 525,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 30.0,
+      "burst_count": 3,
+      "burst_interval": 0.08,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_sky.json",
+        "motion": "straight",
+        "speed": 465.0,
+        "scale": 0.413,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_sky.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "slingpea": {
+      "behavior": "shoot",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 2.6,
+      "projectile_damage": 28.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_sling.json",
+        "motion": "lob",
+        "speed": 410.0,
+        "scale": 0.56,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_sling.json",
+        "impact_scale": 0.389,
+        "cluster_targets": 5
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "slingpea_mgp": {
+      "behavior": "shoot",
+      "cost": 550,
+      "recharge": 5.0,
+      "interval": 2.2,
+      "projectile_damage": 34.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_sling.json",
+        "motion": "lob",
+        "speed": 440.0,
+        "scale": 0.56,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_sling.json",
+        "impact_scale": 0.389,
+        "cluster_targets": 8
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "snapdragon": {
+      "behavior": "shoot",
+      "attack_style": "cone_aoe",
+      "targeting": "cone_3x2",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 2.1,
+      "attack_damage": 40.0,
+      "range_cells": 3.1,
+      "row_span": 1,
+      "damage_type": "fire",
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_snapdragon_fire.json",
+        "scale": 0.44,
+        "flip_x": true,
+        "offset": [
+          42.0,
+          -44.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attackPar",
+        "attack"
+      ]
+    },
+    "snappea": {
+      "behavior": "shoot",
+      "attack_style": "chomp",
+      "targeting": "melee",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 1.2,
+      "front_range_px": 210.0,
+      "chew_duration": 6.5,
+      "chew_clip": "ChewLoop",
+      "chew_end_clip": "ChewEnd",
+      "chew_finish_action": "spit_projectile",
+      "spit_damage": 160.0,
+      "spit_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_primal.json",
+        "motion": "straight",
+        "speed": 470.0,
+        "scale": 0.457,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_primal.json",
+        "impact_scale": 0.288,
+        "knockback_px": 45.0
+      },
+      "animation_test": false,
+      "action_clip": "DiveLoop",
+      "action_commands": [
+        "detect"
+      ]
+    },
+    "snappea_mgp": {
+      "behavior": "shoot",
+      "attack_style": "chomp",
+      "targeting": "melee",
+      "cost": 550,
+      "recharge": 5.0,
+      "interval": 1.0,
+      "front_range_px": 240.0,
+      "chew_duration": 4.5,
+      "chew_clip": "ChewLoop",
+      "chew_end_clip": "ChewEnd",
+      "chew_finish_action": "spit_projectile",
+      "spit_damage": 260.0,
+      "spit_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_primal_fire.json",
+        "motion": "straight",
+        "speed": 500.0,
+        "scale": 0.22,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "fire",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_fire_yellow.json",
+        "impact_scale": 0.25,
+        "splash_radius": 85.0
+      },
+      "animation_test": false,
+      "action_clip": "DiveLoop",
+      "action_commands": [
+        "detect"
+      ]
+    },
+    "snowdrop": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 2.4,
+      "projectile_damage": 35.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_snowdrop.json",
+        "motion": "lob",
+        "speed": 365.0,
+        "scale": 0.331,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "ice",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_snowdrop.json",
+        "impact_scale": 0.28,
+        "chill_duration": 6.5,
+        "chill_factor": 0.5
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "snowpea": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 25.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_snow.json",
+        "motion": "straight",
+        "speed": 425.0,
+        "scale": 0.536,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "ice",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_snow.json",
+        "impact_scale": 0.431,
+        "chill_duration": 6.0,
+        "chill_factor": 0.5
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "snowpea_mgp": {
+      "behavior": "shoot",
+      "cost": 525,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 30.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea_snow.json",
+        "motion": "straight",
+        "speed": 455.0,
+        "scale": 0.571,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "ice",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea_snow.json",
+        "impact_scale": 0.431,
+        "chill_duration": 7.0,
+        "chill_factor": 0.45,
+        "splash_radius": 54.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot",
+        "Shoot5"
+      ]
+    },
+    "solarsage": {
+      "behavior": "sun",
+      "cost": 0,
+      "recharge": 12.0,
+      "interval": 6.5,
+      "sun_count": 1,
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "solartomato": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 100,
+      "recharge": 15.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.85,
+      "stun_duration": 6.5,
+      "sun_per_hit": 50,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_solartomato_splat.json",
+        "scale": 0.56,
+        "offset": [
+          0.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "explode"
+      ]
+    },
+    "spearmint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "lane",
+      "instant_damage": 500.0,
+      "damage_type": "crush",
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_iceweed_saw.json",
+        "scale": 0.52,
+        "fill_lane": true,
+        "duration": 0.45,
+        "offset_y": -24.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "spikerock": {
+      "behavior": "shoot",
+      "attack_style": "spike",
+      "targeting": "ground_tile",
+      "cost": 250,
+      "recharge": 5.0,
+      "interval": 0.8,
+      "attack_damage": 30.0,
+      "health": 900.0,
+      "untargetable_by_bite": true,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "spikeweed": {
+      "behavior": "shoot",
+      "attack_style": "spike",
+      "targeting": "ground_tile",
+      "cost": 100,
+      "recharge": 5.0,
+      "interval": 0.85,
+      "attack_damage": 15.0,
+      "untargetable_by_bite": true,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "splitpea": {
+      "behavior": "shoot",
+      "cost": 125,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 20.0,
+      "targeting": "lane_both",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "ShootRL",
+      "action_commands": [
+        "ShootR",
+        "ShootL"
+      ]
+    },
+    "splitpea_mgp": {
+      "behavior": "shoot",
+      "cost": 475,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 22.0,
+      "targeting": "lane_both",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 455.0,
+        "scale": 0.493,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "ShootRL",
+      "action_commands": [
+        "ShootR",
+        "ShootR5",
+        "ShootL"
+      ]
+    },
+    "sporeshroom": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 2.5,
+      "projectile_damage": 55.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_spore_shroom.json",
+        "motion": "lob",
+        "speed": 365.0,
+        "scale": 0.541,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_spore_shroom.json",
+        "impact_scale": 0.28,
+        "poison_duration": 5.0,
+        "poison_dps": 20.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "shoot"
+      ]
+    },
+    "springbean": {
+      "behavior": "shoot",
+      "attack_style": "knockback",
+      "targeting": "melee",
+      "cost": 50,
+      "recharge": 12.0,
+      "interval": 4.5,
+      "attack_damage": 15.0,
+      "front_range_px": 96.0,
+      "knockback_px": 200.0,
+      "animation_test": false,
+      "action_clip": "Bounce",
+      "action_commands": [
+        "sleep"
+      ]
+    },
+    "squash": {
+      "behavior": "shoot",
+      "attack_style": "squash",
+      "targeting": "melee",
+      "cost": 50,
+      "recharge": 12.0,
+      "interval": 0.4,
+      "initial_delay": 0.1,
+      "attack_damage": 1800.0,
+      "front_range_px": 140.0,
+      "back_range_px": 100.0,
+      "animation_test": false,
+      "action_clip": "LookR",
+      "action_commands": [
+        "judgeTarget"
+      ]
+    },
+    "stallia": {
+      "behavior": "instant",
+      "trigger": "proximity",
+      "cost": 0,
+      "recharge": 15.0,
+      "trigger_range_px": 76.0,
+      "trigger_row_span": 1,
+      "area_mode": "radius",
+      "effect_row_span": 1,
+      "effect_range_cells": 1.65,
+      "instant_damage": 0.0,
+      "chill_duration": 11.0,
+      "chill_factor": 0.5,
+      "free_on_trigger": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_stallia_slow.json",
+        "scale": 0.62,
+        "offset": [
+          0.0,
+          -34.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "starfruit": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.5,
+      "projectile_damage": 22.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_star.json",
+        "motion": "straight",
+        "speed": 410.0,
+        "scale": 0.378,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_star.json",
+        "impact_scale": 0.25,
+        "angles_deg": [
+          0.0,
+          -68.0,
+          68.0,
+          -142.0,
+          142.0
+        ],
+        "spin_speed": 8.0,
+        "muzzle_offset": [
+          0.0,
+          -40.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    },
+    "stickybombrice": {
+      "behavior": "shoot",
+      "cost": 225,
+      "recharge": 5.0,
+      "interval": 2.7,
+      "projectile_damage": 35.0,
+      "targeting": "three_lanes",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_stickybomb.json",
+        "motion": "lob",
+        "speed": 370.0,
+        "scale": 0.56,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_stickybomb.json",
+        "impact_scale": 0.529,
+        "lanes": [
+          -1,
+          0,
+          1
+        ],
+        "sticky_fuse": 1.4,
+        "sticky_damage": 120.0,
+        "sticky_radius": 108.0
+      },
+      "animation_test": false,
+      "action_clip": "ShootR",
+      "action_commands": [
+        "lob_R"
+      ]
+    },
+    "strawburst": {
+      "behavior": "shoot",
+      "cost": 400,
+      "recharge": 10.0,
+      "interval": 3.4,
+      "projectile_damage": 400.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_strawburst.json",
+        "motion": "lob",
+        "speed": 370.0,
+        "scale": 0.478,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_strawburst.json",
+        "impact_scale": 0.28,
+        "splash_radius": 120.0,
+        "splash_damage": 200.0
+      },
+      "animation_test": false,
+      "action_clip": "Shoot2",
+      "action_commands": [
+        "throw2"
+      ]
+    },
+    "stunion": {
+      "behavior": "instant",
+      "trigger": "proximity",
+      "cost": 25,
+      "recharge": 15.0,
+      "trigger_range_px": 115.0,
+      "trigger_row_span": 0,
+      "area_mode": "radius",
+      "effect_row_span": 0,
+      "effect_range_cells": 2.1,
+      "instant_damage": 20.0,
+      "stun_duration": 8.0,
+      "poison_duration": 6.0,
+      "poison_dps": 22.0,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_stunion_gas.json",
+        "scale": 0.48,
+        "offset": [
+          58.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "judge"
+      ]
+    },
+    "sunshroom": {
+      "behavior": "sun",
+      "cost": 25,
+      "recharge": 5.0,
+      "interval": 9.5,
+      "sun_count": 1,
+      "grow_clip": "Grow",
+      "grow_stages": [
+        {
+          "idle_clip": "Idle_Small",
+          "sun_mult": 0.5,
+          "duration": 10.0
+        },
+        {
+          "idle_clip": "Idle_Mid",
+          "sun_mult": 1.0,
+          "duration": 12.0
+        },
+        {
+          "idle_clip": "Idle",
+          "sun_mult": 1.5,
+          "duration": 999.0
+        }
+      ],
+      "animation_test": false,
+      "action_clip": "Produce",
+      "action_commands": [
+        "Produce"
+      ]
+    },
+    "sweetpotato": {
+      "behavior": "block",
+      "cost": 150,
+      "recharge": 15.0,
+      "health": 4000.0,
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "tallnut": {
+      "behavior": "block",
+      "cost": 125,
+      "recharge": 15.0,
+      "health": 8000.0,
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "tanglekelp": {
+      "behavior": "shoot",
+      "attack_style": "drag_swallow",
+      "targeting": "melee",
+      "cost": 25,
+      "recharge": 10.0,
+      "interval": 1.5,
+      "front_range_px": 115.0,
+      "max_uses": 1,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_tanglekelp_hands.json",
+        "scale": 0.48,
+        "duration": 0.75
+      },
+      "animation_test": false,
+      "action_clip": "Dive",
+      "action_commands": [
+        "dive",
+        "kelp"
+      ]
+    },
+    "threepeater": {
+      "behavior": "shoot",
+      "cost": 300,
+      "recharge": 5.0,
+      "interval": 1.45,
+      "projectile_damage": 20.0,
+      "targeting": "three_lanes",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 430.0,
+        "scale": 0.476,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot111",
+      "action_commands": [
+        "shootU",
+        "shootD",
+        "shootM"
+      ]
+    },
+    "threepeater_mgp": {
+      "behavior": "shoot",
+      "cost": 650,
+      "recharge": 5.0,
+      "interval": 1.35,
+      "projectile_damage": 22.0,
+      "targeting": "three_lanes",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_pea.json",
+        "motion": "straight",
+        "speed": 460.0,
+        "scale": 0.493,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_pea.json",
+        "impact_scale": 0.25,
+        "ignite_by_torchwood": true
+      },
+      "animation_test": false,
+      "action_clip": "Shoot111",
+      "action_commands": [
+        "shootU",
+        "shootD",
+        "shootM",
+        "shootU5",
+        "shootD5",
+        "shootM5"
+      ]
+    },
+    "thymewarp": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 100,
+      "recharge": 25.0,
+      "initial_delay": 0.05,
+      "area_mode": "board",
+      "warp_back": true,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_thymewarp_par.json",
+        "scale": 0.58,
+        "offset": [
+          0.0,
+          -40.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Play",
+      "allow_fallback_fire": true,
+      "action_fallback_progress": 0.45
+    },
+    "toadstool": {
+      "behavior": "shoot",
+      "attack_style": "chomp",
+      "targeting": "melee",
+      "cost": 200,
+      "recharge": 5.0,
+      "interval": 1.2,
+      "front_range_px": 225.0,
+      "chew_duration": 7.5,
+      "chew_clip": "Chew",
+      "chew_end_clip": "ChewEnd",
+      "chew_finish_action": "produce_sun",
+      "sun_count": 1,
+      "sun_value_mult": 2.0,
+      "animation_test": false,
+      "action_clip": "AttackStart",
+      "action_commands": [
+        "attack"
+      ]
+    },
+    "tool_projectile_bowling_explodeonut": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling_explodeonut.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.326,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 4,
+        "spin_speed": 7.5,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_cherry_explode.json",
+        "impact_scale": 0.36,
+        "splash_radius": 140.0,
+        "count": 1,
+        "damage": 900.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "tool_projectile_bowling_holonut": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling0.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.425,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 4,
+        "spin_speed": 7.5,
+        "damage_type": "electric",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42,
+        "shock_tint": 0.25,
+        "count": 1,
+        "damage": 220.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "tool_projectile_bowling_primalwallnut": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling_wallnut.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.28,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 4,
+        "spin_speed": 7.5,
+        "damage_type": "crush",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42,
+        "stun_duration": 1.5,
+        "count": 1,
+        "damage": 360.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "tool_projectile_bowling_tallnut": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling_wallnut.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.28,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 7,
+        "spin_speed": 7.5,
+        "damage_type": "crush",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42,
+        "count": 1,
+        "damage": 480.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "tool_projectile_bowling_wallnut": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling_wallnut.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.28,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 4,
+        "spin_speed": 7.5,
+        "damage_type": "crush",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42,
+        "count": 1,
+        "damage": 260.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "tool_projectile_bowlingbulb1": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling0.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.425,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 4,
+        "spin_speed": 7.5,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42,
+        "count": 1,
+        "damage": 80.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "tool_projectile_bowlingbulb2": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling1.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.35,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 4,
+        "spin_speed": 7.5,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42,
+        "count": 1,
+        "damage": 140.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "tool_projectile_bowlingbulb3": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling2.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.289,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 4,
+        "spin_speed": 7.5,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42,
+        "count": 1,
+        "damage": 240.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "tool_projectile_bowlingbulb_explode": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling2.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.289,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 4,
+        "spin_speed": 7.5,
+        "damage_type": "explosion",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42,
+        "splash_radius": 115.0,
+        "count": 1,
+        "damage": 420.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "tool_projectile_bowlingbulb_iceburg": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 50,
+      "recharge": 3.0,
+      "initial_delay": 0.05,
+      "area_mode": "radius",
+      "instant_damage": 0.0,
+      "scatter_projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_bowling_iceberg.json",
+        "motion": "bowling",
+        "speed": 430.0,
+        "scale": 0.343,
+        "hit_radius": 34.0,
+        "despawn_x": 1380.0,
+        "bounce_count": 4,
+        "spin_speed": 7.5,
+        "damage_type": "ice",
+        "impact_vfx": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+        "impact_scale": 0.42,
+        "freeze_duration": 4.0,
+        "chill_duration": 8.0,
+        "count": 1,
+        "damage": 140.0
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "torchwood": {
+      "behavior": "block",
+      "cost": 175,
+      "recharge": 5.0,
+      "health": 1200.0,
+      "ignite_peas": true,
+      "thorns_damage": 28.0,
+      "thorns_context": {
+        "damage_type": "fire"
+      },
+      "hit_vfx": "res://assets/plant_vfx/actors/par_pea_fire_yellow.json",
+      "ambient_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_torchwood_yellow.json",
+        "scale": 0.4,
+        "offset": [
+          0.0,
+          -68.0
+        ]
+      },
+      "on_death_effect": {
+        "area_mode": "lane",
+        "instant_damage": 1200.0,
+        "damage_type": "fire",
+        "instant_vfx": {
+          "vfx_actor": "res://assets/plant_vfx/actors/vfx_snapdragon_ground.json",
+          "scale": 0.34,
+          "fill_lane": true,
+          "duration": 0.65,
+          "fade_out": 0.2,
+          "offset_y": -10.0
+        }
+      },
+      "animation_test": false
+    },
+    "turkeypult": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 2.6,
+      "projectile_damage": 65.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_turkey.json",
+        "motion": "lob",
+        "speed": 350.0,
+        "scale": 0.368,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_turkey.json",
+        "impact_scale": 0.301
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "turnip": {
+      "behavior": "block",
+      "cost": 100,
+      "recharge": 10.0,
+      "health": 3200.0,
+      "animation_test": false,
+      "damage_clip": "Idle1",
+      "heavy_damage_clip": "Idle2"
+    },
+    "twinsunflower": {
+      "behavior": "sun",
+      "cost": 125,
+      "recharge": 10.0,
+      "interval": 11.0,
+      "sun_count": 2,
+      "animation_test": false,
+      "action_clip": "Produce",
+      "action_commands": [
+        "Produce"
+      ]
+    },
+    "umbrellaleaf": {
+      "behavior": "block",
+      "cost": 100,
+      "recharge": 7.5,
+      "health": 1500.0,
+      "animation_test": false
+    },
+    "vamporcini": {
+      "behavior": "shoot",
+      "attack_style": "radial_aoe",
+      "targeting": "area_3x3",
+      "cost": 100,
+      "recharge": 10.0,
+      "interval": 2.0,
+      "attack_damage": 40.0,
+      "range_cells": 1.8,
+      "row_span": 1,
+      "lifesteal_heal": 45.0,
+      "attack_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_vamporcini_bats.json",
+        "scale": 0.48,
+        "offset": [
+          0.0,
+          -42.0
+        ],
+        "duration": 0.7
+      },
+      "animation_test": false,
+      "action_clip": "AbsorbStart",
+      "action_commands": [
+        "absorbStart"
+      ]
+    },
+    "wasabiwhip": {
+      "behavior": "shoot",
+      "attack_style": "melee",
+      "targeting": "melee",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 0.72,
+      "attack_damage": 45.0,
+      "front_range_px": 165.0,
+      "back_range_px": 150.0,
+      "damage_type": "fire",
+      "hit_vfx": "res://assets/plant_vfx/actors/par_pea_fire_yellow.json",
+      "animation_test": false,
+      "action_clip": "AttackR",
+      "action_commands": [
+        "hit_R"
+      ]
+    },
+    "wintermelon": {
+      "behavior": "shoot",
+      "cost": 500,
+      "recharge": 5.0,
+      "interval": 2.8,
+      "projectile_damage": 90.0,
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_wintermelon.json",
+        "motion": "lob",
+        "speed": 350.0,
+        "scale": 0.27,
+        "hit_radius": 44.0,
+        "despawn_x": 1380.0,
+        "spin_speed": 4.2,
+        "damage_type": "ice",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_wintermelon.json",
+        "impact_scale": 0.28,
+        "splash_radius": 120.0,
+        "splash_damage": 50.0,
+        "chill_duration": 8.0,
+        "chill_factor": 0.5
+      },
+      "animation_test": false,
+      "action_clip": "Lob",
+      "action_commands": [
+        "Lob"
+      ]
+    },
+    "wintermint": {
+      "behavior": "instant",
+      "trigger": "immediate",
+      "cost": 0,
+      "recharge": 20.0,
+      "initial_delay": 0.15,
+      "area_mode": "board",
+      "instant_damage": 160.0,
+      "damage_type": "ice",
+      "freeze_duration": 5.5,
+      "chill_duration": 10.0,
+      "instant_vfx": {
+        "vfx_actor": "res://assets/plant_vfx/actors/vfx_icebloom_burst.json",
+        "scale": 0.6,
+        "offset": [
+          0.0,
+          -36.0
+        ]
+      },
+      "animation_test": false,
+      "allow_direct_action": true
+    },
+    "witchhazel": {
+      "behavior": "shoot",
+      "attack_style": "chain_lightning",
+      "targeting": "any_lane",
+      "cost": 200,
+      "recharge": 12.0,
+      "interval": 4.0,
+      "attack_damage": 1200.0,
+      "chain_count": 1,
+      "chain_radius_px": 180.0,
+      "hit_vfx": "res://assets/plant_vfx/actors/vfx_witchhazel_hit.json",
+      "animation_test": false,
+      "action_clip": "Attack",
+      "action_commands": [
+        "magic"
+      ]
+    },
+    "xshot": {
+      "behavior": "shoot",
+      "cost": 150,
+      "recharge": 5.0,
+      "interval": 1.6,
+      "projectile_damage": 20.0,
+      "targeting": "any_lane",
+      "projectile": {
+        "vfx_actor": "res://assets/plant_vfx/actors/prj_rotobaga.json",
+        "motion": "straight",
+        "speed": 410.0,
+        "scale": 0.65,
+        "hit_radius": 26.0,
+        "despawn_x": 1360.0,
+        "damage_type": "normal",
+        "impact_vfx": "res://assets/plant_vfx/actors/par_rotobaga.json",
+        "impact_scale": 0.55,
+        "angles_deg": [
+          -42.0,
+          42.0,
+          -138.0,
+          138.0
+        ],
+        "muzzle_offset": [
+          0.0,
+          -44.0
+        ]
+      },
+      "animation_test": false,
+      "action_clip": "Shoot",
+      "action_commands": [
+        "Shoot"
+      ]
+    }
+  },
+  "zombies": {
+    "abbot_3section_staff": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "hit1"
+      ],
+      "attack_damage": 120.0,
+      "attack_range": 54.0
+    },
+    "abbot_chi": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "launch"
+      ],
+      "attack_damage": 180.0,
+      "attack_range": 52.0
+    },
+    "abbot_fan": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "launch"
+      ],
+      "attack_damage": 180.0,
+      "attack_range": 52.0
+    },
+    "beach_fisherman": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "Attack"
+      ],
+      "attack_damage": 150.0,
+      "attack_range": 50.0
+    },
+    "beach_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "beach_surfer": {
+      "bite_clip": "Stab",
+      "attack_mode": "action",
+      "attack_clip": "Stab",
+      "attack_commands": [
+        "stab"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 56.0
+    },
+    "beach_surfer_veteran": {
+      "bite_clip": "Stab",
+      "attack_mode": "action",
+      "attack_clip": "Stab",
+      "attack_commands": [
+        "stab"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 56.0
+    },
+    "birthday_barrel": {
+      "bite_damage": 1500.0,
+      "bite_interval": 0.35,
+      "bite_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 50.0
+    },
+    "birthday_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "cannon": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "Shoot"
+      ],
+      "attack_damage": 150.0,
+      "attack_range": 50.0
+    },
+    "catapult": {
+      "bite_clip": "Lob",
+      "attack_mode": "action",
+      "attack_clip": "Lob",
+      "attack_commands": [
+        "Lob"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 56.0
+    },
+    "cowboy_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "dark_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "dark_king": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "give"
+      ],
+      "attack_damage": 150.0,
+      "attack_range": 50.0
+    },
+    "dark_king_veteran": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "give"
+      ],
+      "attack_damage": 150.0,
+      "attack_range": 50.0
+    },
+    "dino_bully": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 300.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 54.0
+    },
+    "dino_bully_veteran": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 54.0
+    },
+    "dino_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "easter_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "egypt_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "eighties_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "eighties_mc": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "attack"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 56.0
+    },
+    "feastivus_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "feastivus_piano": {
+      "bite_damage": 1500.0,
+      "bite_interval": 0.35,
+      "bite_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 50.0
+    },
+    "football_mech": {
+      "bite_clip": "Push",
+      "attack_mode": "action",
+      "attack_clip": "Push",
+      "attack_commands": [
+        "push"
+      ],
+      "attack_damage": 400.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 56.0
+    },
+    "future_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "halloween_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "holiday_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "iceage_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "kongfu_boss_blade": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 3600.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "kongfu_boss_chi": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "kongfu_boss_explode": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "shoot"
+      ],
+      "attack_damage": 300.0,
+      "attack_context": {
+        "damage_type": "explosion"
+      },
+      "attack_range": 64.0
+    },
+    "kongfu_bronze_chi": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "kongfu_bronze_hook": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "kongfu_bronze_strong": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "lostcity_excavator": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "hit"
+      ],
+      "attack_damage": 200.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 52.0
+    },
+    "lostcity_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "modern_allstar": {
+      "bite_clip": "Punch",
+      "attack_mode": "action",
+      "attack_clip": "Punch",
+      "attack_commands": [
+        "Punch"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 52.0
+    },
+    "monk_blade": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "hit"
+      ],
+      "attack_damage": 160.0,
+      "attack_range": 52.0
+    },
+    "monk_drink": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "hit"
+      ],
+      "attack_damage": 160.0,
+      "attack_range": 52.0
+    },
+    "monk_drink_veteran": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "hit"
+      ],
+      "attack_damage": 160.0,
+      "attack_range": 52.0
+    },
+    "piano": {
+      "bite_damage": 1500.0,
+      "bite_interval": 0.35,
+      "bite_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 50.0
+    },
+    "pirate_barrel": {
+      "bite_damage": 1500.0,
+      "bite_interval": 0.35,
+      "bite_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 50.0
+    },
+    "pirate_captain_parrot": {
+      "walk_clip": "Flying"
+    },
+    "pirate_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "sky_airraid_twin": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "bullet_upper",
+        "bullet_lower"
+      ],
+      "attack_damage": 120.0,
+      "attack_range": 56.0
+    },
+    "sky_battleplane": {
+      "bite_clip": "Walk_Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Walk_Shoot",
+      "attack_commands": [
+        "bullet"
+      ],
+      "attack_damage": 120.0,
+      "attack_range": 56.0
+    },
+    "sky_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "sky_gargantuar_armor2_thrower": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "sportzball_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "summer_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "supernova_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 2700.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "tutorial_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "valentines_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "vase_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    },
+    "zomboni": {
+      "bite_damage": 1500.0,
+      "bite_interval": 0.35,
+      "bite_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 50.0
+    },
+    "zombossmech_beach": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "shoot"
+      ],
+      "attack_damage": 500.0,
+      "attack_range": 72.0
+    },
+    "zombossmech_beach2": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "shoot"
+      ],
+      "attack_damage": 500.0,
+      "attack_range": 72.0
+    },
+    "zombossmech_cowboy": {
+      "bite_clip": "Stomp",
+      "attack_mode": "action",
+      "attack_clip": "Stomp",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_cowboy2": {
+      "bite_clip": "Stomp",
+      "attack_mode": "action",
+      "attack_clip": "Stomp",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_dark": {
+      "bite_clip": "FireLoop",
+      "bite_damage": 120.0,
+      "bite_interval": 0.4,
+      "bite_context": {
+        "damage_type": "fire"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_dark2": {
+      "bite_clip": "FireLoop",
+      "bite_damage": 120.0,
+      "bite_interval": 0.4,
+      "bite_context": {
+        "damage_type": "fire"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_dino": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "shoot"
+      ],
+      "attack_damage": 500.0,
+      "attack_range": 72.0
+    },
+    "zombossmech_dino2": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "shoot"
+      ],
+      "attack_damage": 500.0,
+      "attack_range": 72.0
+    },
+    "zombossmech_egypt": {
+      "bite_clip": "Stomp",
+      "attack_mode": "action",
+      "attack_clip": "Stomp",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_egypt2": {
+      "bite_clip": "Stomp",
+      "attack_mode": "action",
+      "attack_clip": "Stomp",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_future": {
+      "bite_clip": "Stomp",
+      "attack_mode": "action",
+      "attack_clip": "Stomp",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_future2": {
+      "bite_clip": "Stomp",
+      "attack_mode": "action",
+      "attack_clip": "Stomp",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_iceage": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "shoot"
+      ],
+      "attack_damage": 500.0,
+      "attack_range": 72.0
+    },
+    "zombossmech_iceage2": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "shoot"
+      ],
+      "attack_damage": 500.0,
+      "attack_range": 72.0
+    },
+    "zombossmech_lostcity": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "plane"
+      ],
+      "attack_damage": 500.0,
+      "attack_range": 72.0
+    },
+    "zombossmech_lostcity2": {
+      "bite_clip": "Shoot",
+      "attack_mode": "action",
+      "attack_clip": "Shoot",
+      "attack_commands": [
+        "plane"
+      ],
+      "attack_damage": 500.0,
+      "attack_range": 72.0
+    },
+    "zombossmech_modern1": {
+      "bite_clip": "Stomp",
+      "attack_mode": "action",
+      "attack_clip": "Stomp",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_pirate": {
+      "bite_clip": "Stomp",
+      "attack_mode": "action",
+      "attack_clip": "Stomp",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_pirate2": {
+      "bite_clip": "Stomp",
+      "attack_mode": "action",
+      "attack_clip": "Stomp",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zombossmech_sky": {
+      "bite_clip": "Attack",
+      "attack_mode": "action",
+      "attack_clip": "Attack",
+      "attack_commands": [
+        "stabD"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 72.0
+    },
+    "zoybean_gargantuar": {
+      "bite_clip": "Smash",
+      "attack_mode": "action",
+      "attack_clip": "Smash",
+      "attack_commands": [
+        "smash"
+      ],
+      "attack_damage": 1500.0,
+      "attack_context": {
+        "damage_type": "crush"
+      },
+      "attack_range": 64.0
+    }
+  },
+  "statistics": {
+    "weapon_attack": 11,
+    "smash": 31,
+    "stab": 2,
+    "vehicle_crush": 5,
+    "vehicle_special": 4,
+    "push": 1,
+    "boss_special": 11,
+    "punch": 1,
+    "walk_fix": 1,
+    "stomp": 10
+  },
+  "note": "Source-verified zombie melee/smash/stomp/push/crush combat overrides referencing compiled DragonBones frame events."
+}

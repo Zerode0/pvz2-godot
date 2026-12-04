@@ -1,11 +1,11 @@
 ---
 name: pvz2-resource-search
-description: "查找或补齐本项目 PAM、骨骼动画、贴图、图集、资源包及相关工具时使用。统一委派 PAgent Luna，支持多个子代理。"
+description: "查找或补齐本项目 PAM、骨骼动画、贴图、图集、资源包及相关工具时使用。委派资源调研子 agent，支持按来源并行。"
 ---
 
 # 资源查找
 
-团队共享素材与工具范围见 docs/资源与工具.md。已配置 PAgent 的成员沿用下述 Luna 路由；没有该配置的成员由当前 AI 执行同一资源查找任务，使用已有文件、来源记录和当前可用工具。
+团队共享素材与工具范围见 docs/资源与工具.md。子 agent 优先 GPT-6.1 Sol，普通调用优先原生入口；指定 PAgent 时使用对应配置。已有任务保留模型和会话。没有可用子 agent 的成员由当前 AI 使用已有文件、来源记录和工具完成查找。
 
 ## 先查已有动画库
 
@@ -17,10 +17,16 @@ DragonBones 入口为 `reference/pam-resources/pvzge-actors-462f116/library.json
 
 ## 新来源调查
 
+按伤害来源的死亡资源核对：`reference/damage-death-actor-research.md` 与 `reference/damage-death-effects-research.md`。小冰鼬 burn/shock、钢琴 Death_Ash、渡渡鸟 Shock 已有可调用工程资源；独立 zombieAsh 的 Normal/Tough/Imp/Gargantuar 骨架与 atlas 在追加库，PNG 仍候选。后续补图可从报告里的固定版本和 atlas→texture 引用继续；源 `ash/die` 事件组织 Shock→PlayFloor/PlaySky。不能仅凭 Shock 名称判断受击或死亡，需核对部件和终结证据。
+
+非角色动画补充库：`reference/pam-resources/additional-animation-research-20261111/dragonbones/runtime-export/verified-index.json` 按对象给出骨架、图集、真实 PNG 和动作；导出有 384 个描述，383 个含有效骨架，190 份骨架中 92 份不在原角色库。投射物、恐龙、地砖、液体、墓碑、花瓶可查此索引。NPC、UI 和通用特效另查上级 `index.json`，它收录 Art 的 494 套骨架/图集目录，PNG 仍是候选。范围、单帧状态与缺口见 `docs/动画资源续查-2026-11-11.md`。两批索引有重叠，不相加统计。
+
+同批 `native/index.json` 收录另一版向日葵 PAM（230 帧、28 个配图引用均完整）及 Newspaper Zombie 的 Cosmic Pea、Pirate Bombthrower 本体/投射物三个 XFL 工程。XFL 来源为转换器 README 链接的公开集合，动作与配图已保存，尚未转换为 Godot 数据。完整来源和后续目录入口见同目录 `REPORT.md`。
+
 - 先看项目 `reference/pam-resources/*/SOURCE.md`；已有 PAM、配套图集和来源记录可直接复用。
-- 资源查找统一由 Luna 子代理承担；主 agent 负责分工、核验结果与接入工程。独立方向可并行多个，按资源或来源分开，避免重复搜索。
-- Luna 只查找素材和工具文件；技术方法咨询、方案选择及代码接入由主 agent 处理。
-- 读取 `$pagent`，使用 PAgent Luna 配置 `gptluna0`，连续任务复用同一会话。引用 `reference/RESEARCH_PROTOCOL.md`，只补本轮目标与新增线索。
+- 资源查找委派子 agent；主 agent 负责分工、核验结果与接入工程。独立方向可按来源并行，避免重复搜索。
+- 资源子 agent 查找素材和工具文件；技术方法咨询、方案选择及代码接入由主 agent 处理。
+- 引用 `reference/RESEARCH_PROTOCOL.md`，只补本轮目标与新增线索。需要 PAgent 时读取 `$pagent`：6.1 Sol 为 `gpt61sol`，明确使用 Luna 时为 `gptluna0`；连续任务复用原会话。
 - 批量角色资源调查引用 `reference/ANIMATION_RESOURCE_PROTOCOL.md`，按来源分工；报告交接后将文件和索引放入可共享的 reference/pam-resources/。
 - 旧任务状态未明时先核实状态，避免重复提交。
 

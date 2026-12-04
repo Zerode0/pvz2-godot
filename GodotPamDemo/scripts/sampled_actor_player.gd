@@ -6,6 +6,8 @@ var _actor: SampledAnimationData
 var _rigs: Array[SampledAnimationData] = []
 var _components: Array = []
 var _event_frames: Dictionary = {}
+var _arm_all_hand_keys: Array[String] = []
+var _speed_curves: Dictionary = {}
 
 func load_actor(path: String) -> Error:
 	_actor = SampledAnimationData.acquire(path, "sampled_actor_v1")
@@ -99,19 +101,113 @@ func seek_frame(frame: int) -> void:
 			_apply_frame()
 			return
 
+func has_breakable_arm() -> bool:
+	for index in _rigs.size():
+		if not bool(_components[index].get("visible", true)):
+			continue
+		for slot_name in _rigs[index].data.get("slots", []):
+			if str(slot_name).contains("_HAND"):
+				return true
+	return false
+
+func create_arm_drop_visual() -> Node2D:
+	var keys := _arm_drop_keys if not _arm_drop_keys.is_empty() else _arm_all_hand_keys
+	return _build_arm_drop_visual(keys)
+
+func get_speed_curve(clip_name: String) -> PackedFloat32Array:
+	if _speed_curves.has(clip_name):
+		return _speed_curves[clip_name]
+	var empty := PackedFloat32Array()
+	if _rigs.is_empty() or _actor == null:
+		_speed_curves[clip_name] = empty
+		return empty
+	var primary := int(_actor.data.get("primary_component", 0))
+	if primary < 0 or primary >= _rigs.size():
+		_speed_curves[clip_name] = empty
+		return empty
+	var rig := _rigs[primary]
+	var actual := _component_clip(primary, clip_name)
+	var clip_data: Dictionary = rig.data.get("clips", {}).get(actual, {})
+	var frames: Array = clip_data.get("frames", [])
+	var slots: Array = rig.data.get("slots", [])
+	if frames.size() < 4 or slots.is_empty():
+		_speed_curves[clip_name] = empty
+		return empty
+	var foot_indices: Array[int] = []
+	for fname in ["foot_there_root", "foot_here_root", "foot_there", "foot_here"]:
+		var idx := slots.find(fname)
+		if idx >= 0:
+			foot_indices.append(idx)
+	if foot_indices.is_empty():
+		_speed_curves[clip_name] = empty
+		return empty
+	var count := frames.size()
+	var deltas := PackedFloat32Array()
+	deltas.resize(count)
+	var total := 0.0
+	var min_d := INF
+	var max_d := -INF
+	for i in count:
+		var next_i := (i + 1) % count
+		var best_dx := 0.0
+		for si in foot_indices:
+			var x0 := _slot_x(frames[i], si)
+			var x1 := _slot_x(frames[next_i], si)
+			if is_finite(x0) and is_finite(x1):
+				var dx := x1 - x0
+				# Ignore large wrap/lift jumps when a foot snaps back forward.
+				if dx > 0.0 and dx < 12.0:
+					best_dx = maxf(best_dx, dx)
+		deltas[i] = best_dx
+		total += best_dx
+		min_d = minf(min_d, best_dx)
+		max_d = maxf(max_d, best_dx)
+	if total <= 1.0 or (max_d - min_d) <= 0.35:
+		_speed_curves[clip_name] = empty
+		return empty
+	var mean := total / float(count)
+	for i in count:
+		deltas[i] = maxf(0.25, deltas[i] / mean)
+	# Re-normalize after flooring to preserve exact cycle mean = 1.0.
+	var norm_sum := 0.0
+	for v in deltas:
+		norm_sum += v
+	var renorm := norm_sum / float(count)
+	for i in count:
+		deltas[i] /= renorm
+	_speed_curves[clip_name] = deltas
+	return deltas
+
+func _slot_x(snapshot: Array, slot_index: int) -> float:
+	for pose: Dictionary in snapshot:
+		if int(pose.get("slot", -1)) == slot_index:
+			var tr: Array = pose.get("transform", [])
+			if tr.size() >= 2:
+				return float(tr[tr.size() - 2])
+	return NAN
+
 func _apply_frame() -> void:
 	for part: Sprite2D in _nodes.values():
 		part.visible = false
+	_arm_drop_keys.clear()
+	_arm_all_hand_keys.clear()
 	visible_parts = 0
 	for index in _components.size():
 		var component: Dictionary = _components[index]
 		if not bool(component.get("visible", true)):
 			continue
 		var rig := _rigs[index]
+		var slots: Array = rig.data.get("slots", [])
 		var clip := _component_clip(index, current_clip)
 		var snapshot: Array = rig.data.clips[clip].frames[_component_frame(index)]
 		var parent_transform := _component_transform(index)
 		for pose: Dictionary in snapshot:
+			var slot_idx := int(pose.slot)
+			var slot_name := str(slots[slot_idx]) if slot_idx >= 0 and slot_idx < slots.size() else ""
+			if arm_visible and slot_name.contains("_ARM"):
+				continue
+			if not arm_visible and slot_name.contains("_HAND"):
+				continue
 			var key := "%d/%s" % [index, str(pose.slot)]
 			var part: Sprite2D = _nodes.get(key)
 			if part == null:
@@ -131,6 +227,10 @@ func _apply_frame() -> void:
 			part.transform = parent_transform * local_transform
 			var color: Array = pose.color
 			part.modulate = Color(float(color[0]), float(color[1]), float(color[2]), float(color[3]))
+			if slot_name.contains("_HAND") and float(color[3]) > 0.01:
+				_arm_all_hand_keys.append(key)
+				if not slot_name.begins_with("arm_here_") and not slot_name.begins_with("arm_there_"):
+					_arm_drop_keys.append(key)
 			var additive := bool(pose.get("additive", false))
 			if _hit_material != null:
 				part.material = _hit_additive_material if additive else _hit_material

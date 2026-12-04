@@ -27,4 +27,4 @@ description: 为团队配置本 Godot 工程、启动游戏、选择检查范围
 
 ## 测试关卡接口
 
-入口 scenes/development_sandbox.tscn，继承第一关场景，使用 DevelopmentSandbox extends FrontyardLevel 和相同 LevelSession/CombatSystem。配置 data/levels/development_sandbox.json 复用 actor_catalog；植物和僵尸选择器从该目录自动读取。spawn_test_zombie(kind, row) 使用从 0 开始的行号；界面显示从 1 开始。辅助开关为 unlimited_sun、no_cooldown，默认关闭；空场不会自动胜利，不记录地图通关。清空操作调用 reset_level()，仍可继续测试。
+入口 `scenes/development_sandbox.tscn`，使用 `DevelopmentSandbox extends FrontyardLevel` 和相同 `LevelSession/CombatSystem`，独立场景保留正式关卡节点契约。配置 `data/levels/development_sandbox.json` 引用完整 `data/actor_library.json`；植物/僵尸均由分页卡牌选择、点击格子放置。`spawn_test_zombie(kind, row)` 保留右侧按行刷怪，`spawn_test_zombie_at(kind, cell)` 支持指定格子，索引从 0 开始。辅助开关 `unlimited_sun`、`no_cooldown` 默认开启；空场不会自动胜利，不记录地图通关。`reset_level()` 清空后仍可继续测试；右侧可预览所选角色全部动作。接口见 `docs/开发测试关卡.md`。

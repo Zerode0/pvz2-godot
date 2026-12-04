@@ -36,14 +36,12 @@ target.take_damage(500.0, DamageContext.create(DamageContext.EXPLOSION, &"cherry
 | mode | 行为 | 需要的配置 |
 | --- | --- | --- |
 | `actor` | 在原身体播放器上播放死亡序列 | `clips: Array[String]` |
-| `replace` | 在原实体脚底创建独立效果播放器，加载及整条动作链核验成功后隐藏原身体 | `animation`、`clips`，可选 `display_scale`、`visual_offset`、`shadow_visible` |
+| `replace` | 在原实体脚底创建独立效果播放器，加载及整条动作链核验成功后隐藏原身体 | `animation`、`clips`，可选 `display_scale`、`scale_to_unit_height`、`scale_multiplier`、`visual_offset`、`shadow_visible` |
 | `disappear` | 生命归零时立即隐藏并释放，不留下尸体 | `mode`；由角色显式决定采用，未全局绑定吞食/碾压 |
 
-`replace.animation` 复用 `ActorAnimationFactory`，接受工程内 PAM `.tres` 或已编译的 `sampled_actor_v1` JSON；骨架、图集、armature 的选择和脚底原点保存在该资源中，运行时不直接读取原始 DragonBones。`display_scale` 默认 1，是独立效果的绝对比例；`visual_offset` 是实体局部坐标的像素偏移 `[x,y]`。原阴影默认隐藏，可用 `shadow_visible: true` 保留。
+`replace.animation` 复用 `ActorAnimationFactory`，接受工程内 PAM `.tres` 或已编译的 `sampled_actor_v1` JSON；骨架、图集、armature 的选择和脚底原点保存在该资源中，运行时不直接读取原始 DragonBones。`scale_to_unit_height: true` 时按单位 `height` 与替身 `bounds` 高度自动换算缩放并保留脚底原点对齐；未开启时沿用 `display_scale`（默认 1）。`visual_offset` 是实体局部坐标的像素偏移 `[x,y]`。原阴影默认隐藏，可用 `shadow_visible: true` 保留。
 
-`advance_commands` 可选，按片段名指定提前推进事件，如 `{"Shock":"ash", "PlayFloor":"die"}` 配合 `clips: ["Shock", "PlayFloor"]`。当前帧命令派发完成后推进；未收到事件则在片段结束时推进，因此现有 sampled 动画缺失事件不会卡住。效果命令仅驱动本效果序列，不重发射弹、扣血或产生其它攻击逻辑。
-
-独立灰烬资源完成配图和编译后即可使用 `replace` 与上述事件链。本轮未配置尚未核实的 PNG，也没有把小冰鼬身体当通用灰烬。
+`advance_commands` 可选，按片段名指定提前推进事件，如 `{"Shock":"ash", "PlayFloor":"die"}` 配合 `clips: ["Shock", "PlayFloor"]`。当前帧命令派发完成后推进；未收到事件则在片段结束时推进。命中显式 `death_responses` 时，金手指通用染色/短时长回退（`POWERUP_DEATH_EFFECTS`）不会截断或覆盖该真实死亡动画。效果命令仅驱动本效果序列，不重发射弹、扣血或产生其它攻击逻辑。
 
 ## 生命周期与回退
 
@@ -53,16 +51,15 @@ target.take_damage(500.0, DamageContext.create(DamageContext.EXPLOSION, &"cherry
 
 ## 已核实资源
 
-| 角色／资源 | 本轮接入 | 状态 |
+| 角色／资源 | 当前接入 | 状态 |
 | --- | --- | --- |
-| 小冰鼬 `pam_iceage_weasel` | fire/ash → `weasel_burn`，electric → `weasel_shock` | 完整 PAM 与贴图，96/39 帧 |
-| 钢琴僵尸 `piano/feastivus_piano` | fire/explosion/ash → `Death_Ash` | 75 帧，已有 sampled 数据和贴图 |
-| 渡渡鸟 `iceage_dodo/stpatrick_dodo` | electric → `Shock` | 115 帧，已有 sampled 数据和贴图 |
-| 独立 Normal/Tough/Imp/Gargantuar 灰烬 | 暂未指定 replace 资源 | 骨架和 atlas 已有，PNG 候选待核实；支持 Shock → PlayFloor/PlaySky 链 |
-| 通用冻碎／碾压／吞食 | 保留类型与表现入口，使用普通回退 | 未找到已确认、可直接调用的通用死亡动画 |
-
-这是依据资源内容选择的项目映射，不声称所有伤害类型完全复刻来源游戏。证据见仓库根 `reference/damage-death-actor-research.md`、`reference/damage-death-effects-research.md`；现有采样片段缺少原始部分帧事件，接口已保留片段完成回退。
+| 小冰鼬 `pam_iceage_weasel` | fire/explosion/ash → `weasel_burn`，electric → `weasel_shock` | 完整 PAM 与贴图，96/39 帧 |
+| 钢琴僵尸 `piano/feastivus_piano` | fire/explosion/ash → `Death_Ash`（`die`） | 75 帧，已有 sampled 数据与源事件 |
+| 渡渡鸟 `iceage_dodo/stpatrick_dodo` | electric → `Shock`（`die`） | 115 帧，已有 sampled 数据与源事件 |
+| 公牛 `west_bull/west_bull_veteran` | electric → `Shock`（`playDeath`）→ `Death` | 30 + 50 帧，已有 sampled 数据与源事件 |
+| 16 套官方独立灰烬替身 `assets/death_effects/actors/ash_*.json` | fire/explosion/ash → `PlayFloor`/`PlaySky`（`die`）；electric → `Shock`（`ash`）→ `PlayFloor`/`PlaySky`（`die`） | 覆盖 305 个僵尸及第一关 `snowpea_test`，由 `node Tools/compile_death_effects.mjs` 编译，来源见 `assets/death_effects/SOURCE.md` |
+| 通用冻碎／碾压／吞食 | 保留类型与表现入口，使用普通回退或金手指回退 | 未找到通用冻碎／碾压替身动画 |
 
 ## 验证
 
-`Tools/project.ps1 Verify -Suite damage-deaths -Headless` 使用真实开发关卡与实体检查上下文快照、专用死亡、回退、独立播放器和序列、暂停/清理及真实伤害来源传递。普通反应回归沿用 `-Suite actor-reactions`。这些流程检查不等同于全部特殊死亡的逐帧美术验收。
+`Tools/project.ps1 Verify -Suite damage-deaths -Headless`、`Tools/project.ps1 Verify -Suite zombie-actions`（支持 `-Headless`）与 `Tools/project.ps1 Verify -Suite actor-reactions -Headless` 使用真实开发关卡和第一关核对上下文快照、砸击与专属近战、官方化灰/电击替身序列、暂停与清理。

@@ -16,4 +16,5 @@ description: "在本 PvZ2 工程设计或重组特效、补充美术时使用，
 - 蓄力、爆发、持续、消散沿用目标动作的缩放、换图与透明度节奏；保留局部白亮峰值和低亮度辅助层。
 - `Par`、`Particle` 在上述骨架中是动画拆件；是否另有粒子发射配置、何时触发，由实际调用数据核对。
 - 金手指特效已由 `Tools/prepare_powerup_assets.py`（从 1536 原图按 `rigs_fingersPowerUp/atlas.json` 打包 `GodotPamDemo/assets/powerups/fingersPowerUp_tex.png` 及图标/雪球/雪花溅射/火焰地表贴图）与 `Tools/compile_powerup_rigs.mjs`（用缓存官方 DragonBones core 编译 `power_zap_finger`、`power_zap_point`、`power_fire_finger`、`power_fire_tile`、`power_toss_wind` 到 `assets/powerups/actors/`）生成；发光槽位保留 `additive` 混合。
+- 植物投射物与攻击特效（171 套官方 DragonBones 投射物、命中溅射、爆炸、喷火/喷冰、喷雾、激光、闪电、音浪、风/气/治疗与地面液体）由 `node Tools/compile_plant_vfx.mjs` 编译至 `GodotPamDemo/assets/plant_vfx/`（`manifest.json` 与 `SOURCE.md` 记录尺寸、动作与来源，复用 `actor_library/textures/` 共享图集）；运行时通过 `PlantVfx.spawn_effect()` / `spawn_beam()` / `spawn_tile_liquid()` 复用。
 - 精确文件、动作、帧段与看图结论见 [特效组成与画风](../../../docs/特效组成与画风.md)；接入动画再读对应集成/验证技能。

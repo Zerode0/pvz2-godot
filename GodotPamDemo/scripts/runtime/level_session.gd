@@ -19,6 +19,7 @@ var plants: Dictionary = {}
 var zombies: Array[LawnZombie] = []
 var dying_zombies: Array[LawnZombie] = []
 var dying_plants: Array[LawnPlant] = []
+var dropped_arms: Array[Dictionary] = []
 var mowers: Array[LawnMower] = []
 var projectiles: Array[Dictionary] = []
 var suns: Array[Dictionary] = []
@@ -36,10 +37,12 @@ var notice_time: float = 0.0
 var shots_fired: int = 0
 var sunflower_events: int = 0
 var sky_clock: float = 4.0
+var show_health: bool = false
 
 signal phase_changed(value: Phase)
 signal run_reset
 signal level_finished(result: Dictionary)
+signal show_health_changed(enabled: bool)
 
 var catalog := ContentCatalog.new()
 var deck: Array[String] = []
@@ -50,6 +53,23 @@ var pickups: PickupSystem
 var powerups: PowerupSystem
 var _accumulator: float = 0.0
 var _result_emitted := false
+
+func _exit_tree() -> void:
+	if combat != null:
+		combat.reset()
+		combat.vfx = null
+		combat.world = null
+		combat = null
+	if powerups != null:
+		powerups.reset()
+		powerups.world = null
+		powerups = null
+	if planting != null:
+		planting.world = null
+		planting = null
+	if pickups != null:
+		pickups.world = null
+		pickups = null
 
 func initialize_run(deck_override: Array[String] = []) -> Error:
 	var error := catalog.load_content(level_path)
@@ -102,6 +122,7 @@ func reset_level() -> void:
 	zombies.clear()
 	dying_zombies.clear()
 	dying_plants.clear()
+	dropped_arms.clear()
 	mowers.clear()
 	projectiles.clear()
 	suns.clear()
@@ -133,6 +154,8 @@ func reset_level() -> void:
 	rng.seed = int(level_data.random_seed)
 	if powerups != null:
 		powerups.reset()
+	if combat != null:
+		combat.reset()
 	run_reset.emit()
 
 func start_level() -> void:
@@ -152,6 +175,21 @@ func set_paused(value: bool) -> void:
 func set_speed(value: int) -> void:
 	if value in [1, 2]:
 		speed = value
+
+func set_show_health(enabled: bool) -> void:
+	if show_health == enabled:
+		return
+	show_health = enabled
+	for plant: LawnPlant in plants.values():
+		plant.set_show_health(show_health)
+	for zombie: LawnZombie in zombies:
+		zombie.set_show_health(show_health)
+	show_health_changed.emit(show_health)
+
+func toggle_show_health() -> bool:
+	set_show_health(not show_health)
+	notify("已开启血量显示 [H]" if show_health else "已关闭血量显示 [H]")
+	return show_health
 
 func set_shovel(value: bool) -> void:
 	if value and powerups != null and powerups.is_locked():
@@ -184,6 +222,9 @@ func select_powerup(kind: String) -> bool:
 		selected = ""
 		shovel = false
 	return true
+
+func equip_mint(kind: String) -> bool:
+	return powerups != null and powerups.equip_mint(kind)
 
 func cancel_powerup() -> void:
 	if powerups != null:
@@ -251,6 +292,7 @@ func get_run_state() -> Dictionary:
 	return {
 		"level_id": str(level_data.get("id", "")), "phase": phase, "paused": paused,
 		"speed": speed, "sun": sun, "selected": selected, "shovel": shovel,
+		"show_health": show_health,
 		"elapsed": elapsed, "defeated": defeated, "notice": notice if notice_time > 0.0 else "",
 		"wave": director.current_wave, "wave_count": level_data.get("waves", []).size(),
 		"enemy_count": director.schedule.size(), "plant_count": plants.size(),

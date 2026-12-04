@@ -4,6 +4,11 @@ extends Node2D
 const POWERUP_DEATH_EFFECTS := {
 	&"power_zap": {"speed": 2.4, "max_hold": 0.28, "fade_duration": 0.25, "tint": "shock"},
 	&"power_snow": {"speed": 1.8, "max_hold": 0.25, "fade_duration": 0.28, "tint": "frost"},
+	&"power_mint": {"speed": 1.6, "max_hold": 0.25, "fade_duration": 0.28, "tint": "scorch"},
+	&"power_mint_arma": {"speed": 1.6, "max_hold": 0.25, "fade_duration": 0.28, "tint": "scorch"},
+	&"power_mint_pepper": {"speed": 1.6, "max_hold": 0.25, "fade_duration": 0.28, "tint": "scorch"},
+	&"power_mint_fila": {"speed": 2.2, "max_hold": 0.28, "fade_duration": 0.25, "tint": "shock"},
+	&"power_mint_winter": {"speed": 1.8, "max_hold": 0.25, "fade_duration": 0.28, "tint": "frost"},
 }
 
 signal died(unit: LawnUnit)
@@ -13,6 +18,7 @@ var row: int
 var health: float
 var max_health: float
 var alive: bool = true
+var show_health: bool = false
 var animation: PamPlayer
 var visual: Node2D
 var _flash: float = 0.0
@@ -93,7 +99,6 @@ func _begin_death() -> void:
 	visual.rotation = 0.0
 	visual.modulate = Color.WHITE
 	_death_elapsed = 0.0
-	_configure_powerup_death()
 	var by_idle: Dictionary = definition.get("death_clips_by_idle", {})
 	var previous := _reaction_return_clip if not _hit_clip.is_empty() else animation.current_clip
 	_hit_clip = ""
@@ -101,11 +106,13 @@ func _begin_death() -> void:
 	# Explicit normal overrides elemental damage; otherwise try style, then type.
 	var keys: Array[StringName] = [_death_context.death_style, _death_context.damage_type]
 	var started := false
+	var matched_specific := false
 	for key in keys:
 		if key == DamageContext.NORMAL:
 			break
 		if responses.has(String(key)) and _try_death_response(responses[String(key)]):
 			started = true
+			matched_specific = true
 			break
 	if not started:
 		var normal_clip := str(by_idle.get(previous, definition.get("death_clip", "")))
@@ -115,12 +122,13 @@ func _begin_death() -> void:
 		_death_fade_duration = float(definition.get("death_fade_duration", 0.3))
 		animation.playing = false
 		_death_fading = true
-	if _death_context != null and POWERUP_DEATH_EFFECTS.has(_death_context.source_id) and not is_queued_for_deletion():
+	_configure_powerup_death(matched_specific)
+	if not matched_specific and _death_context != null and POWERUP_DEATH_EFFECTS.has(_death_context.source_id) and not is_queued_for_deletion():
 		_death_fade_duration = float(POWERUP_DEATH_EFFECTS[_death_context.source_id].fade_duration)
 		_update_death_tint()
 
-func _configure_powerup_death() -> void:
-	if _death_context == null or not POWERUP_DEATH_EFFECTS.has(_death_context.source_id):
+func _configure_powerup_death(matched_specific: bool = false) -> void:
+	if matched_specific or _death_context == null or not POWERUP_DEATH_EFFECTS.has(_death_context.source_id):
 		_death_speed_scale = 1.0
 		_death_max_hold = -1.0
 		_death_tint_mode = ""
@@ -137,6 +145,8 @@ func _update_death_tint() -> void:
 			visual.modulate = Color(0.75 + 0.25 * pulse, 0.55 + 0.45 * pulse, 1.0, 1.0)
 		"frost":
 			visual.modulate = Color(0.58, 0.86, 1.0, 1.0)
+		"scorch":
+			visual.modulate = Color(0.32, 0.26, 0.24, 1.0)
 
 ## Snapshots let completion listeners inspect the fatal hit without retaining its source node.
 func get_death_context() -> DamageContext:
@@ -164,6 +174,17 @@ func _try_death_response(response: Dictionary) -> bool:
 		player = ActorAnimationFactory.create(response)
 		if player == null:
 			return false
+		if bool(response.get("scale_to_unit_height", false)) and player is SampledActorPlayer:
+			var sampled := player as SampledActorPlayer
+			if sampled._actor != null:
+				var bounds: Array = sampled._actor.data.get("bounds", [])
+				if bounds.size() >= 4 and float(bounds[3]) > 1.0:
+					var target_height := float(definition.get("height", 120.0)) * float(response.get("scale_multiplier", 1.0))
+					var zoom := target_height / float(bounds[3])
+					player.scale = Vector2.ONE * zoom
+					player.position = -player.animation_asset.origin * zoom
+					var offset: Array = response.get("visual_offset", [0.0, 0.0])
+					player.position += Vector2(float(offset[0]), float(offset[1]))
 	var clips: Array[String] = []
 	clips.assign(response.get("clips", []))
 	var valid := not clips.is_empty()
@@ -253,8 +274,31 @@ func advance_visual(seconds: float, playback_scale: float = 1.0) -> void:
 func _update_hit_flash() -> void:
 	animation.set_hit_flash(0.7 * clampf(_flash / 0.13, 0.0, 1.0))
 
+func set_show_health(enabled: bool) -> void:
+	if show_health != enabled:
+		show_health = enabled
+		queue_redraw()
+
 func _draw() -> void:
-	if alive and health < max_health:
-		var top := -float(definition.get("height", 100)) - 8
-		draw_rect(Rect2(-26, top, 52, 5), Color(0.08, 0.12, 0.06, 0.9))
-		draw_rect(Rect2(-25, top + 1, 50 * health / max_health, 3), Color("b9e652"))
+	if not alive:
+		return
+	if not show_health and health >= max_health:
+		return
+	var top := -float(definition.get("height", 100)) - 8.0
+	var ratio := clampf(health / maxf(1.0, max_health), 0.0, 1.0)
+	var bar_color := Color("b9e652")
+	if ratio <= 0.25:
+		bar_color = Color("f05a46")
+	elif ratio <= 0.5:
+		bar_color = Color("f3c24b")
+	draw_rect(Rect2(-26, top, 52, 5), Color(0.08, 0.12, 0.06, 0.9))
+	draw_rect(Rect2(-25, top + 1, 50.0 * ratio, 3), bar_color)
+	if show_health:
+		var font := ThemeDB.fallback_font
+		if font != null:
+			var label := "%d/%d" % [ceili(health), ceili(max_health)]
+			var font_size := 12
+			var text_size := font.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size)
+			var text_pos := Vector2(-text_size.x * 0.5, top - 4.0)
+			draw_string_outline(font, text_pos, label, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, 3, Color(0.04, 0.08, 0.04, 0.95))
+			draw_string(font, text_pos, label, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, Color("f6fae6"))

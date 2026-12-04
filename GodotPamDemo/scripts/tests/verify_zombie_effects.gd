@@ -46,13 +46,61 @@ func _run() -> void:
 		level.advance_seconds(level.STEP)
 		if zombie.health < zombie.max_health:
 			break
-	if not check(zombie.health == 125.0 and level.shots_fired > 0, "Actual pea collision damages the zombie"):
+	if not check(zombie.max_health == 300.0 and zombie.health == zombie.max_health - 25.0 and level.shots_fired > 0, "Actual pea collision damages the doubled-health zombie"):
 		return
 	if not check(zombie.animation._hit_material != null and other.animation._hit_material == null, "Hit flash is isolated to the damaged instance"):
 		return
 	await capture("02-hit")
 	level.advance_seconds(0.15)
 	if not check(is_zero_approx(float(zombie.animation._hit_material.get_shader_parameter("hit_flash"))), "Flash recovers after the hit"):
+		return
+	# Verify H key toggles health display across living plants and zombies.
+	var key_h := InputEventKey.new()
+	key_h.keycode = KEY_H
+	key_h.pressed = true
+	level._unhandled_input(key_h)
+	if not check(level.show_health and level.get_run_state().show_health and zombie.show_health and level.plants[Vector2i(2, 2)].show_health, "H key enables health display for units"):
+		return
+	await capture("02b-health-key")
+	level._unhandled_input(key_h)
+	if not check(not level.show_health and not zombie.show_health, "H key toggles health display off"):
+		return
+	# Verify speed randomness and speed curve across spawned zombies.
+	var random_scales := {}
+	for i in 6:
+		var sample_z := level.spawn_zombie("snowpea_test", 0)
+		random_scales[sample_z.speed_random_scale] = true
+		sample_z.queue_free()
+		level.zombies.erase(sample_z)
+	if not check(random_scales.size() >= 2, "Zombie speed randomness varies across instances"):
+		return
+	var curve_samples := {}
+	for step_i in 15:
+		curve_samples[snappedf(zombie.get_speed_curve_multiplier(), 0.01)] = true
+		level.advance_seconds(0.1)
+	if not check(curve_samples.size() >= 3, "Zombie walk speed follows a non-flat speed curve"):
+		return
+	# Verify arm loss at <= 50% HP for both PAM (snowpea_test) and sampled (tutorial) zombies.
+	var arm_test := level.spawn_zombie("tutorial", 3)
+	arm_test.position.x = 920.0
+	if not check(arm_test.max_health == 360.0 and arm_test.have_arm and arm_test.animation.arm_visible, "Tutorial zombie has doubled health and intact arm"):
+		return
+	arm_test.take_damage(100.0)
+	if not check(arm_test.have_arm and arm_test.animation.arm_visible, "Arm remains intact above 50% health"):
+		return
+	arm_test.take_damage(90.0)
+	if not check(not arm_test.have_arm and not arm_test.animation.arm_visible and not level.dropped_arms.is_empty(), "Arm breaks at <= 50% health and spawns dropped arm"):
+		return
+	await capture("02c-arm-broken")
+	level.advance_seconds(2.2)
+	await process_frame
+	if not check(level.dropped_arms.is_empty(), "Dropped arm settles, fades, and cleans up"):
+		return
+	arm_test.queue_free()
+	level.zombies.erase(arm_test)
+	if zombie.have_arm:
+		zombie.take_damage(zombie.health - zombie.max_health * 0.5)
+	if not check(not zombie.have_arm and not zombie.animation.arm_visible, "Snowpea PAM zombie also drops arm at <= 50% health"):
 		return
 	zombie.take_damage(zombie.health)
 	var death_frame := zombie.animation.current_frame

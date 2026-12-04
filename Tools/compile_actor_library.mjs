@@ -29,6 +29,8 @@ const context = vm.createContext({console: {log() {}, info() {}, assert() {},
   warn: recordWarning, error: recordWarning}});
 vm.runInContext(fs.readFileSync(path.join(root, 'reference/dragonbones-tooling/dragonBones-core.js'), 'utf8'), context);
 const db = context.dragonBones;
+const vmParse = vm.runInContext('JSON.parse', context);
+const readVm = file => vmParse(fs.readFileSync(file, 'utf8'));
 let eventSink = null;
 const proxy = () => ({dbInit() {}, dbClear() {}, dbUpdate() {}, dispose() {},
   hasDBEventListener: () => true,
@@ -111,13 +113,13 @@ function sampleRig(rig) {
   currentRigWarnings=new Set();
   const factory=new Factory();
   const atlasTextures=new Map();
-  factory.parseDragonBonesData(read(path.join(source,rig.skeleton)),rig.skeleton);
+  factory.parseDragonBonesData(readVm(path.join(source,rig.skeleton)),rig.skeleton);
   // The official factory's first image lookup uses the skeleton registration key.
-  atlasTextures.set(factory.parseTextureAtlasData(read(path.join(source,rig.atlas)),null,rig.skeleton),texture);
+  atlasTextures.set(factory.parseTextureAtlasData(readVm(path.join(source,rig.atlas)),null,rig.skeleton),texture);
   factory.externalArmatures=externalArmatures[rig.skeleton];
   for(const fallback of Object.values(factory.externalArmatures??{})) {
-    factory.parseDragonBonesData(read(path.join(source,fallback.skeleton)),fallback.skeleton);
-    atlasTextures.set(factory.parseTextureAtlasData(read(path.join(source,fallback.atlas)),null,fallback.skeleton),textureFor(fallback));
+    factory.parseDragonBonesData(readVm(path.join(source,fallback.skeleton)),fallback.skeleton);
+    atlasTextures.set(factory.parseTextureAtlasData(readVm(path.join(source,fallback.atlas)),null,fallback.skeleton),textureFor(fallback));
   }
   const armature=factory.buildArmature(rig.armature,rig.skeleton,null,rig.skeleton);
   if (!armature) throw new Error('Missing armature: '+rig.armature);
@@ -178,6 +180,13 @@ function sampleRig(rig) {
         bones[bone].push(transform.every(Number.isFinite)?transform:[0,0,0,0,0,0]);
       }
       if(eventSink.length) events[index]=eventSink;
+    }
+    eventSink=[];
+    armature.advanceTime(1/data.fps+1e-4);
+    factory._dragonBones.advanceTime(0);
+    if(eventSink.length) {
+      const last=count-1;
+      events[last]=[...(events[last]??[]),...eventSink];
     }
     data.clips[name]={duration:clip.duration,frames,events,bones};
   }
@@ -240,7 +249,7 @@ function firstParts(actor) {
   return parts;
 }
 const base=read(path.join(project,'data/actors.json'));
-const catalog={schema_version:1,includes:['res://data/pam_library.json'],reaction_catalog:'res://data/actor_reactions.json',death_catalog:'res://data/actor_death_responses.json',visual_catalog:'res://data/actor_visuals.json',plants:{...base.plants},zombies:{...base.zombies},source:{revision:library.revision,format:library.format},statistics:{}};
+const catalog={schema_version:1,includes:['res://data/pam_library.json'],reaction_catalog:'res://data/actor_reactions.json',visual_catalog:'res://data/actor_visuals.json',combat_catalog:'res://data/actor_combat.json',death_catalog:'res://data/actor_death_responses.json',plants:{...base.plants},zombies:{...base.zombies},source:{revision:library.revision,format:library.format},statistics:{}};
 if(catalog.zombies.snowpea_test)catalog.zombies.snowpea_test={...catalog.zombies.snowpea_test,icon:'res://assets/pam_library/icons/snowpea_test.png'};
 const usedDescriptors=new Set();
 const previews={};
@@ -280,7 +289,7 @@ function addActor(id,title,group,entry,feature=null,category='character') {
   write(file,actor);
   const height=group==='plants'?85:120;
   const definition={title,animation:res(file),display_scale:rounded(height/Math.max(1,actor.bounds[3])),height,
-    health:group==='plants'?160:180,icon:res(path.join(output,'icons',id+'.png')),animation_test:true,
+    health:group==='plants'?160:360,icon:res(path.join(output,'icons',id+'.png')),animation_test:true,
     category,source_descriptor:entry.item.descriptor,source_codename:feature?.CODENAME??'',
     source_world:feature?.OBTAINWORLD??'',idle_clip:actor.default_clip};
   if(group==='plants')Object.assign(definition,{cost:0,recharge:0.1,behavior:'display'});
@@ -288,7 +297,7 @@ function addActor(id,title,group,entry,feature=null,category='character') {
     const primary=actor.components.find(c=>c.visible)??actor.components[0];
     const names=Object.keys(rigByPath.get(primary.rig).clips);
     Object.assign(definition,{speed:category==='armor'?0:20,bite_damage:30,bite_interval:0.8,
-      walk_clip:actor.default_clip,bite_clip:names.find(n=>/^(eat|attack|bite)$/i.test(n))??actor.default_clip});
+      walk_clip:actor.default_clip,bite_clip:names.find(n=>/^(eat|smash|attack|stab|punch|push|stomp|bite)$/i.test(n))??actor.default_clip});
   }
   catalog[group][id]=definition;
   previews[id]={icon:definition.icon,bounds:actor.bounds,parts};

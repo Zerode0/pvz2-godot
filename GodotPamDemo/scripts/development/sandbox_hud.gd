@@ -47,8 +47,8 @@ func _button(value: String, rect: Rect2, action: Callable, parent: Node = self) 
 	UI_STYLE.button(button)
 	return button
 
-func build_powerups(definitions: Dictionary, powerup_order: Array[String], _rect: Rect2 = Rect2(525, 77, 290, 126)) -> void:
-	super.build_powerups(definitions, powerup_order, Rect2(525, 77, 290, 126))
+func build_powerups(definitions: Dictionary, powerup_order: Array[String], _rect: Rect2 = Rect2(518, 77, 304, 126), mints: Array[String] = []) -> void:
+	super.build_powerups(definitions, powerup_order, Rect2(518, 77, 304, 126), mints)
 	if is_instance_valid(powerup_panel):
 		powerup_panel.add_theme_stylebox_override("panel", UI_STYLE.paper())
 		for child in powerup_panel.get_children():
@@ -58,6 +58,18 @@ func build_powerups(definitions: Dictionary, powerup_order: Array[String], _rect
 				child.add_theme_color_override("font_color", UI_STYLE.MUTED)
 	for kind: String in powerup_buttons:
 		UI_STYLE.card(powerup_buttons[kind])
+	if is_instance_valid(mint_toggle_button):
+		UI_STYLE.button(mint_toggle_button)
+	if is_instance_valid(mint_picker_panel):
+		mint_picker_panel.add_theme_stylebox_override("panel", UI_STYLE.paper())
+		if is_instance_valid(mint_picker_title):
+			mint_picker_title.add_theme_color_override("font_color", UI_STYLE.INK)
+		if is_instance_valid(mint_picker_close_button):
+			UI_STYLE.button(mint_picker_close_button, true)
+		for kind: String in mint_buttons:
+			UI_STYLE.card(mint_buttons[kind])
+		for kind: String in mint_labels:
+			(mint_labels[kind] as Label).add_theme_color_override("font_color", UI_STYLE.INK)
 
 func refresh(world: LevelSession) -> void:
 	# Avoid allocating hundreds of card snapshots every frame for a small visible page.

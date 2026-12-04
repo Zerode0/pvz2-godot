@@ -24,6 +24,7 @@ var selected_label: Label
 var selected_details: Label
 var selected_portrait: TextureRect
 var sun_input: SpinBox
+var show_health_toggle: CheckBox
 var status: Label
 var clip_picker: OptionButton
 var preview_host: Control
@@ -44,6 +45,8 @@ func _ready() -> void:
 	set_filter("", "plants")
 	select_actor("plants", selected_actor)
 	start_level()
+	if is_instance_valid(hud.mint_picker_panel):
+		hud.move_child(hud.mint_picker_panel, -1)
 	hud.move_child(hud.modal, -1)
 
 func _build_controls() -> void:
@@ -124,6 +127,10 @@ func _build_controls() -> void:
 	_label(details, "测试选项", 18)
 	_toggle(details, "无限阳光", unlimited_sun, func(value): unlimited_sun = value)
 	_toggle(details, "取消种植冷却", no_cooldown, func(value): no_cooldown = value)
+	show_health_toggle = _toggle(details, "显示血量 [H]", show_health, func(value): set_show_health(value))
+	show_health_changed.connect(func(enabled: bool):
+		if is_instance_valid(show_health_toggle):
+			show_health_toggle.set_pressed_no_signal(enabled))
 	var sun_row := HBoxContainer.new()
 	details.add_child(sun_row)
 	sun_input = SpinBox.new()
@@ -222,6 +229,7 @@ func select_actor(group: String, kind: String) -> bool:
 	var definitions: Dictionary = plant_data if group == "plants" else zombie_data
 	if group not in ["plants", "zombies"] or not definitions.has(kind):
 		return false
+	hud.close_mint_picker()
 	cancel_powerup()
 	selected_group = group
 	selected_actor = kind
@@ -304,9 +312,11 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		var at: Vector2 = get_canvas_transform().affine_inverse() * event.position
 		if event.button_index == MOUSE_BUTTON_RIGHT and event.pressed:
+			hud.close_mint_picker()
 			cancel_selection()
 		elif event.button_index == MOUSE_BUTTON_LEFT:
 			if event.pressed:
+				hud.close_mint_picker()
 				if powerups != null and not powerups.selected.is_empty():
 					begin_powerup_stroke(at)
 				elif not collect_sun_at(at):
@@ -322,12 +332,27 @@ func _unhandled_input(event: InputEvent) -> void:
 			return
 		match event.keycode:
 			KEY_S:
+				hud.close_mint_picker()
 				set_shovel(not shovel)
 				_refresh_cards()
-			KEY_Q: select_powerup("zap")
-			KEY_W: select_powerup("toss")
-			KEY_E: select_powerup("flame")
-			KEY_R: select_powerup("snow")
+			KEY_Q:
+				hud.close_mint_picker()
+				select_powerup("zap")
+			KEY_W:
+				hud.close_mint_picker()
+				select_powerup("toss")
+			KEY_E:
+				hud.close_mint_picker()
+				select_powerup("flame")
+			KEY_R:
+				hud.close_mint_picker()
+				select_powerup("snow")
+			KEY_T:
+				hud.close_mint_picker()
+				select_powerup(powerups.equipped_mint if powerups != null else "mint")
+			KEY_Y:
+				hud.toggle_mint_picker()
+			KEY_H: toggle_show_health()
 			KEY_SPACE, KEY_ESCAPE: toggle_pause()
 			KEY_1, KEY_2, KEY_3, KEY_4, KEY_5, KEY_6, KEY_7, KEY_8:
 				var index: int = page_index * PAGE_SIZE + int(event.keycode) - KEY_1
@@ -364,6 +389,7 @@ func spawn_test_zombie_at(kind: String, cell: Vector2i) -> LawnZombie:
 	var zombie := spawn_zombie(kind, cell.y)
 	if zombie != null:
 		zombie.position = grid.foot(cell)
+		zombie.entering_lawn = zombie.position.x > zombie.lawn_enter_x
 	return zombie
 
 func reset_level() -> void:
@@ -403,9 +429,12 @@ func _layout_preview() -> void:
 	if not is_instance_valid(preview_player):
 		return
 	var height := maxf(40.0, float(_preview_definition.get("height", 100)))
-	var zoom := float(_preview_definition.get("display_scale", 1.0)) * minf(1.8, (preview_host.size.y - 20.0) / height)
+	var base_scale := maxf(0.0001, float(_preview_definition.get("display_scale", 1.0)))
+	var zoom := base_scale * minf(1.8, (preview_host.size.y - 20.0) / height)
+	var offset: Array = _preview_definition.get("visual_offset", [0.0, 0.0])
+	var factor := zoom / base_scale
 	preview_player.scale = Vector2.ONE * zoom
-	preview_player.position = Vector2(preview_host.size.x * 0.5, preview_host.size.y * 0.90) - preview_player.animation_asset.origin * zoom
+	preview_player.position = Vector2(preview_host.size.x * 0.5, preview_host.size.y * 0.90) - preview_player.animation_asset.origin * zoom + Vector2(float(offset[0]), float(offset[1])) * factor
 
 func _on_clip_selected(index: int) -> void:
 	if is_instance_valid(preview_player):
@@ -450,10 +479,11 @@ func _button(parent: Node, value: String, action: Callable) -> Button:
 	parent.add_child(button)
 	return button
 
-func _toggle(parent: Node, value: String, initial: bool, action: Callable) -> void:
+func _toggle(parent: Node, value: String, initial: bool, action: Callable) -> CheckBox:
 	var toggle := CheckBox.new()
 	toggle.text = value
 	toggle.button_pressed = initial
 	toggle.add_theme_font_override("font", hud.font)
 	toggle.toggled.connect(action)
 	parent.add_child(toggle)
+	return toggle

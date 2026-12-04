@@ -7,6 +7,20 @@ signal frame_changed(frame: int)
 signal animation_command(command: String, argument: String)
 signal clip_finished(clip: String)
 
+const DEFAULT_ARM_HIDE_SPRITES: PackedStringArray = [
+	"zombie_arm_outer_upper",
+	"zombie_arm_outer_lower",
+	"zombie_hand_outer_01",
+	"zombie_hand_outer_02",
+	"zombie_hand_outer_03",
+]
+const DEFAULT_ARM_DROP_SPRITES: PackedStringArray = [
+	"zombie_arm_outer_lower",
+	"zombie_hand_outer_01",
+	"zombie_hand_outer_02",
+	"zombie_hand_outer_03",
+]
+
 var pam: Dictionary
 var compiled: Dictionary
 var clips: Dictionary = {}
@@ -19,6 +33,7 @@ var looping: bool = true
 var fps: float = 30.0
 var show_rig: bool = false
 var show_costume: bool = false
+var arm_visible: bool = true
 var exploded: float = 0.0
 var visible_parts: int = 0
 var pivots: Array[Dictionary] = []
@@ -30,6 +45,10 @@ var _hit_additive_material: ShaderMaterial
 var _overlay: PivotOverlay
 var animation_asset: PamAnimationAsset
 var _advancing: bool = false
+var _arm_hide_sprites: PackedStringArray = DEFAULT_ARM_HIDE_SPRITES
+var _arm_drop_sprites: PackedStringArray = DEFAULT_ARM_DROP_SPRITES
+var _arm_show_sprites: PackedStringArray = []
+var _arm_drop_keys: Array[String] = []
 
 class PivotOverlay extends Node2D:
 
@@ -126,6 +145,78 @@ func seek_frame(frame: int) -> void:
 func refresh_pose() -> void:
 	_apply_frame()
 
+func get_clip_progress(clip_name: String = "") -> float:
+	var target := clip_name if not clip_name.is_empty() and clips.has(clip_name) else current_clip
+	if not clips.has(target):
+		return 0.0
+	var clip: Dictionary = clips[target]
+	var start_f := int(clip.start)
+	var count := maxi(1, int(clip.end) - start_f + 1)
+	var frac := clampf(_time * fps, 0.0, 0.999)
+	var offset := float(current_frame - start_f) + frac
+	return fposmod(offset / float(count), 1.0)
+
+func get_speed_curve(clip_name: String) -> PackedFloat32Array:
+	return animation_asset.get_speed_curve(clip_name) if animation_asset != null else PackedFloat32Array()
+
+func configure_arm_sprites(hide_names: PackedStringArray, drop_names: PackedStringArray = PackedStringArray(), show_names: PackedStringArray = PackedStringArray()) -> void:
+	_arm_hide_sprites = hide_names
+	_arm_drop_sprites = drop_names if not drop_names.is_empty() else hide_names
+	_arm_show_sprites = show_names
+
+func has_breakable_arm() -> bool:
+	for entry: Dictionary in pam.get("sprite", []):
+		if str(entry.get("name", "")) in _arm_hide_sprites:
+			return true
+	return false
+
+func set_arm_visible(visible_state: bool) -> void:
+	if arm_visible == visible_state:
+		return
+	arm_visible = visible_state
+	if not clips.is_empty():
+		_apply_frame()
+
+func create_arm_drop_visual() -> Node2D:
+	return _build_arm_drop_visual(_arm_drop_keys)
+
+func _build_arm_drop_visual(keys: Array[String]) -> Node2D:
+	var records: Array[Dictionary] = []
+	var centroid := Vector2.ZERO
+	for key in keys:
+		var node: Node2D = _nodes.get(key)
+		if not (node is Sprite2D) or not node.visible:
+			continue
+		var sprite := node as Sprite2D
+		if sprite.texture == null:
+			continue
+		var rel := Transform2D.IDENTITY
+		var cur: Node = sprite
+		while cur != null and cur != self:
+			if cur is Node2D:
+				rel = (cur as Node2D).transform * rel
+			cur = cur.get_parent()
+		var tex_size := sprite.region_rect.size if sprite.region_enabled else sprite.texture.get_size()
+		centroid += rel * (tex_size * 0.5)
+		records.append({"sprite": sprite, "rel": rel})
+	if records.is_empty():
+		return null
+	centroid /= float(records.size())
+	var container := Node2D.new()
+	container.set_meta("local_centroid", centroid)
+	for rec in records:
+		var src: Sprite2D = rec.sprite
+		var copy := Sprite2D.new()
+		copy.texture = src.texture
+		copy.centered = false
+		copy.region_enabled = src.region_enabled
+		copy.region_rect = src.region_rect
+		copy.region_filter_clip_enabled = src.region_filter_clip_enabled
+		copy.modulate = src.modulate
+		copy.transform = Transform2D(0.0, -centroid) * (rec.rel as Transform2D)
+		container.add_child(copy)
+	return container
+
 ## Materials belong to this player; shared animation resources stay immutable.
 func set_hit_flash(strength: float) -> void:
 	if _hit_material == null:
@@ -150,6 +241,7 @@ func _apply_frame() -> void:
 	for node: Node2D in _nodes.values():
 		node.visible = false
 	pivots.clear()
+	_arm_drop_keys.clear()
 	visible_parts = 0
 	_place(compiled.main, current_frame, self, "main", Transform2D.IDENTITY, false, [], 0)
 	if show_rig:
@@ -157,7 +249,7 @@ func _apply_frame() -> void:
 	frame_changed.emit(current_frame)
 
 func _place(timeline: Array, frame: int, parent: Node2D, path: String,
-		accumulated: Transform2D, additive: bool, stack: Array, depth: int) -> void:
+		accumulated: Transform2D, additive: bool, stack: Array, depth: int, in_arm_drop: bool = false) -> void:
 	if timeline.is_empty() or depth >= 128:
 		return
 	var actual_frame := posmod(frame, timeline.size())
@@ -168,9 +260,17 @@ func _place(timeline: Array, frame: int, parent: Node2D, path: String,
 			continue
 		var resource: int = int(layer.resource)
 		var is_sprite: bool = bool(layer.is_sprite)
-		if is_sprite and resource < pam.sprite.size() and not show_costume:
-			if animation_asset.is_hidden(str(pam.sprite[resource].get("name", ""))):
+		var child_in_arm_drop := in_arm_drop
+		if is_sprite and resource < pam.sprite.size():
+			var sprite_name := str(pam.sprite[resource].get("name", ""))
+			if not show_costume and animation_asset.is_hidden(sprite_name):
 				continue
+			if not arm_visible and sprite_name in _arm_hide_sprites:
+				continue
+			if arm_visible and sprite_name in _arm_show_sprites:
+				continue
+			if sprite_name in _arm_drop_sprites:
+				child_in_arm_drop = true
 		var key := path + "/%s_%s_%s" % [int(layer.index), "sprite" if is_sprite else "image", resource]
 		var node: Node2D = _nodes.get(key)
 		if node == null:
@@ -201,8 +301,10 @@ func _place(timeline: Array, frame: int, parent: Node2D, path: String,
 				continue
 			var elapsed: int = actual_frame - int(layer.first_frame)
 			var child_frame := int(floor(elapsed * float(layer.time_scale))) + int(layer.preload_frame)
-			_place(child, child_frame, node, key, world_matrix, use_additive, stack + [resource], depth + 1)
+			_place(child, child_frame, node, key, world_matrix, use_additive, stack + [resource], depth + 1, child_in_arm_drop)
 		else:
+			if in_arm_drop:
+				_arm_drop_keys.append(key)
 			var picture := node as Sprite2D
 			picture.texture = textures[resource]
 			picture.centered = false

@@ -1,5 +1,7535 @@
 {
   "schema_version": 1,
-  "plants": {},
-  "zombies": {}
+  "plants": {
+    "ailmint": {
+      "display_scale_multiplier": 0.85315,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "akee": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 0.90161,
+      "visual_offset": [
+        -0.5,
+        2.5
+      ]
+    },
+    "aloe": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.05274,
+      "visual_offset": [
+        8.2,
+        2.5
+      ]
+    },
+    "animation_ailmintdis": {
+      "display_scale_multiplier": 0.85315,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "animation_akeedis": {
+      "display_scale_multiplier": 0.90161,
+      "visual_offset": [
+        -0.5,
+        2.5
+      ]
+    },
+    "animation_aloedis": {
+      "display_scale_multiplier": 1.05274,
+      "visual_offset": [
+        8.2,
+        2.5
+      ]
+    },
+    "animation_anthuriumdis": {
+      "display_scale_multiplier": 1.01801,
+      "visual_offset": [
+        6.1,
+        2.5
+      ]
+    },
+    "animation_appeasemintdis": {
+      "display_scale_multiplier": 0.94634,
+      "visual_offset": [
+        -0.0,
+        2.5
+      ]
+    },
+    "animation_applemortardis": {
+      "display_scale_multiplier": 1.57254,
+      "visual_offset": [
+        -8.8,
+        2.5
+      ]
+    },
+    "animation_armamintdis": {
+      "display_scale_multiplier": 0.99544,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "animation_asparagusdis": {
+      "display_scale_multiplier": 0.63658,
+      "height": 70.0,
+      "visual_offset": [
+        -9.0,
+        -15.9
+      ]
+    },
+    "animation_atombombdis": {
+      "display_scale_multiplier": 1.12132,
+      "visual_offset": [
+        -6.2,
+        3.1
+      ]
+    },
+    "animation_bamboobusketdis": {
+      "display_scale_multiplier": 0.88986,
+      "visual_offset": [
+        -6.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_bambooshootdis": {
+      "display_scale_multiplier": 0.88613,
+      "visual_offset": [
+        3.8,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_bamboozledis": {
+      "display_scale_multiplier": 1.46454,
+      "visual_offset": [
+        -0.3,
+        2.9
+      ]
+    },
+    "animation_bananalauncherdis": {
+      "display_scale_multiplier": 1.3355,
+      "visual_offset": [
+        -0.4,
+        2.5
+      ]
+    },
+    "animation_blastberryvinedis": {
+      "display_scale_multiplier": 0.4978,
+      "visual_offset": [
+        -6.1,
+        2.9
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_bloomerangdis": {
+      "display_scale_multiplier": 1.03464,
+      "visual_offset": [
+        -1.4,
+        3.1
+      ]
+    },
+    "animation_bloomingheartdis": {
+      "display_scale_multiplier": 0.89843,
+      "visual_offset": [
+        -21.6,
+        2.5
+      ]
+    },
+    "animation_bloverdis": {
+      "display_scale_multiplier": 1.2631,
+      "visual_offset": [
+        -4.1,
+        2.5
+      ]
+    },
+    "animation_bombardmintdis": {
+      "display_scale_multiplier": 1.25052,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "animation_bonkchoydis": {
+      "display_scale_multiplier": 1.22282,
+      "visual_offset": [
+        2.5,
+        2.8
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_bowlingbulbdis": {
+      "visual_offset": [
+        -0.7,
+        11.7
+      ]
+    },
+    "animation_bowlingspawner1dis": {
+      "display_scale_multiplier": 0.48794,
+      "visual_offset": [
+        2.4,
+        -0.3
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_bowlingspawner2dis": {
+      "display_scale_multiplier": 0.59294,
+      "visual_offset": [
+        2.8,
+        0.2
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_bowlingspawner3dis": {
+      "display_scale_multiplier": 0.69794,
+      "visual_offset": [
+        3.8,
+        0.4
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_bowlingspawnerfooddis": {
+      "display_scale_multiplier": 0.73937,
+      "visual_offset": [
+        0.0,
+        11.6
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_bowlingspawnericebergdis": {
+      "display_scale_multiplier": 0.61805,
+      "visual_offset": [
+        4.6,
+        0.3
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_bowlingspawnerinfinutdis": {
+      "display_scale_multiplier": 1.07688,
+      "visual_offset": [
+        0.0,
+        3.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_bulbkekengidis": {
+      "display_scale_multiplier": 1.9522,
+      "visual_offset": [
+        0.2,
+        32.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_buttercupdis": {
+      "display_scale_multiplier": 1.35168,
+      "visual_offset": [
+        4.1,
+        2.5
+      ]
+    },
+    "animation_cabbagepultdis": {
+      "display_scale_multiplier": 1.04898,
+      "visual_offset": [
+        -14.3,
+        3.0
+      ]
+    },
+    "animation_cactusdis": {
+      "display_scale_multiplier": 1.39675,
+      "visual_offset": [
+        -8.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_cantaloupepultdis": {
+      "display_scale_multiplier": 1.39897,
+      "visual_offset": [
+        -35.5,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_caulipowerdis": {
+      "display_scale_multiplier": 1.1143,
+      "height": 107.2,
+      "visual_offset": [
+        -2.5,
+        -12.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_celerystalkerdis": {
+      "display_scale_multiplier": 1.34562,
+      "visual_offset": [
+        -2.3,
+        2.5
+      ]
+    },
+    "animation_chardguarddis": {
+      "display_scale_multiplier": 1.19689,
+      "visual_offset": [
+        -17.4,
+        2.5
+      ]
+    },
+    "animation_cherrybombdis": {
+      "display_scale_multiplier": 1.18946,
+      "visual_offset": [
+        -1.9,
+        3.0
+      ]
+    },
+    "animation_chilibeandis": {
+      "display_scale_multiplier": 0.79107,
+      "visual_offset": [
+        -9.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_chillypepperdis": {
+      "display_scale_multiplier": 1.28258,
+      "visual_offset": [
+        9.3,
+        3.1
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_chomperdis": {
+      "display_scale_multiplier": 1.44206,
+      "visual_offset": [
+        14.4,
+        2.5
+      ]
+    },
+    "animation_citrondis": {
+      "display_scale_multiplier": 0.87672,
+      "visual_offset": [
+        0.4,
+        3.0
+      ]
+    },
+    "animation_coconutcannondis": {
+      "display_scale_multiplier": 1.31999,
+      "visual_offset": [
+        -11.4,
+        2.7
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_coldsnapdragondis": {
+      "display_scale_multiplier": 1.39071,
+      "visual_offset": [
+        9.4,
+        2.5
+      ]
+    },
+    "animation_concealmintdis": {
+      "display_scale_multiplier": 0.84775,
+      "visual_offset": [
+        -0.5,
+        3.1
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_containmintdis": {
+      "display_scale_multiplier": 0.76329,
+      "visual_offset": [
+        0.2,
+        3.3
+      ]
+    },
+    "animation_cranjellydis": {
+      "display_scale_multiplier": 0.87027,
+      "visual_offset": [
+        -5.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_dandeliondis": {
+      "display_scale_multiplier": 1.07262,
+      "visual_offset": [
+        -4.9,
+        2.5
+      ]
+    },
+    "animation_darkmatterdragonfruitdis": {
+      "display_scale_multiplier": 1.57808,
+      "visual_offset": [
+        -3.7,
+        2.9
+      ]
+    },
+    "animation_doomshroomdis": {
+      "display_scale_multiplier": 1.30892,
+      "visual_offset": [
+        1.4,
+        3.1
+      ]
+    },
+    "animation_dragonbruitbabydis": {
+      "display_scale_multiplier": 1.1169,
+      "visual_offset": [
+        1.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_dragonbruitdis": {
+      "display_scale_multiplier": 1.22682,
+      "visual_offset": [
+        -1.5,
+        3.1
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_dusklobberdis": {
+      "display_scale_multiplier": 0.92736,
+      "visual_offset": [
+        -34.9,
+        3.4
+      ]
+    },
+    "animation_electricblueberrydis": {
+      "display_scale_multiplier": 0.65423,
+      "height": 60.5,
+      "visual_offset": [
+        -6.9,
+        -4.9
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_electriccurrantdis": {
+      "display_scale_multiplier": 1.10104,
+      "visual_offset": [
+        -1.2,
+        2.5
+      ]
+    },
+    "animation_electricpeashooterdis": {
+      "display_scale_multiplier": 1.44688,
+      "visual_offset": [
+        8.6,
+        3.1
+      ]
+    },
+    "animation_electricpeashootermgpdis": {
+      "display_scale_multiplier": 1.17206,
+      "visual_offset": [
+        -6.6,
+        3.1
+      ]
+    },
+    "animation_empeachdis": {
+      "display_scale_multiplier": 1.33987,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_enchantmintdis": {
+      "display_scale_multiplier": 1.01552,
+      "visual_offset": [
+        -0.0,
+        3.2
+      ]
+    },
+    "animation_enduriandis": {
+      "display_scale_multiplier": 1.20683,
+      "visual_offset": [
+        0.2,
+        2.5
+      ]
+    },
+    "animation_enforcemintdis": {
+      "display_scale_multiplier": 0.80419,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "animation_enlightenmintdis": {
+      "display_scale_multiplier": 1.47277,
+      "visual_offset": [
+        -9.5,
+        18.9
+      ]
+    },
+    "animation_escaperootdis": {
+      "display_scale_multiplier": 0.94848,
+      "visual_offset": [
+        -1.8,
+        2.9
+      ]
+    },
+    "animation_explodeonutdis": {
+      "display_scale_multiplier": 0.97015,
+      "visual_offset": [
+        -3.3,
+        2.5
+      ]
+    },
+    "animation_filamintdis": {
+      "display_scale_multiplier": 1.07382,
+      "visual_offset": [
+        0.3,
+        8.1
+      ]
+    },
+    "animation_firegourddis": {
+      "display_scale_multiplier": 1.10155,
+      "visual_offset": [
+        -12.9,
+        2.5
+      ]
+    },
+    "animation_firepeashooterdis": {
+      "display_scale_multiplier": 1.45923,
+      "visual_offset": [
+        -2.1,
+        3.1
+      ]
+    },
+    "animation_firepeashootermgpdis": {
+      "display_scale_multiplier": 1.12759,
+      "visual_offset": [
+        0.0,
+        4.5
+      ]
+    },
+    "animation_floawerpotdis": {
+      "display_scale_multiplier": 0.70388,
+      "height": 67.4,
+      "visual_offset": [
+        2.7,
+        -7.5
+      ]
+    },
+    "animation_fumeshroomdis": {
+      "display_scale_multiplier": 1.03696,
+      "visual_offset": [
+        9.3,
+        2.5
+      ]
+    },
+    "animation_garlicdis": {
+      "display_scale_multiplier": 0.99337,
+      "visual_offset": [
+        0.0,
+        3.0
+      ]
+    },
+    "animation_gatlingpeadis": {
+      "display_scale_multiplier": 1.10171,
+      "visual_offset": [
+        8.1,
+        3.1
+      ]
+    },
+    "animation_gatlingpeamgpdis": {
+      "display_scale_multiplier": 1.10107,
+      "visual_offset": [
+        8.7,
+        3.1
+      ]
+    },
+    "animation_ghostpepperdis": {
+      "display_scale_multiplier": 0.95816,
+      "height": 95.2,
+      "visual_offset": [
+        -0.8,
+        -13.8
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_glaciershroomdis": {
+      "display_scale_multiplier": 1.03086,
+      "visual_offset": [
+        -1.6,
+        6.1
+      ]
+    },
+    "animation_gloomshroomdis": {
+      "display_scale_multiplier": 1.04884,
+      "visual_offset": [
+        1.6,
+        2.5
+      ]
+    },
+    "animation_gloomvinedis": {
+      "display_scale_multiplier": 0.35774,
+      "visual_offset": [
+        -0.9,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_goldbloomdis": {
+      "display_scale_multiplier": 1.48582,
+      "visual_offset": [
+        -1.2,
+        2.5
+      ]
+    },
+    "animation_goldleafdis": {
+      "display_scale_multiplier": 0.75971,
+      "visual_offset": [
+        -1.2,
+        2.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_goopeashooterdis": {
+      "display_scale_multiplier": 0.95148,
+      "visual_offset": [
+        1.0,
+        4.7
+      ]
+    },
+    "animation_goopeashootermgpdis": {
+      "display_scale_multiplier": 1.17664,
+      "visual_offset": [
+        5.4,
+        4.7
+      ]
+    },
+    "animation_grapeshotdis": {
+      "display_scale_multiplier": 1.28782,
+      "visual_offset": [
+        -10.9,
+        2.5
+      ]
+    },
+    "animation_gravebusterdis": {
+      "display_scale_multiplier": 1.20396,
+      "visual_offset": [
+        1.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_grimrosedis": {
+      "display_scale_multiplier": 1.37253,
+      "visual_offset": [
+        2.1,
+        10.6
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_guacodiledis": {
+      "display_scale_multiplier": 0.60495,
+      "visual_offset": [
+        0.0,
+        1.6
+      ]
+    },
+    "animation_gumnutdis": {
+      "display_scale_multiplier": 0.88125,
+      "visual_offset": [
+        2.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_heavenlypeachdis": {
+      "display_scale_multiplier": 0.74301,
+      "visual_offset": [
+        3.6,
+        2.6
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_hollybarrierdis": {
+      "display_scale_multiplier": 0.92192,
+      "visual_offset": [
+        -1.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_hollybarrierfooddis": {
+      "display_scale_multiplier": 0.99742,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_hollyknightdis": {
+      "display_scale_multiplier": 1.11736,
+      "visual_offset": [
+        3.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_homingthistledis": {
+      "display_scale_multiplier": 1.33152,
+      "visual_offset": [
+        -1.1,
+        2.5
+      ]
+    },
+    "animation_hoolyknightplant": {
+      "display_scale_multiplier": 1.46454,
+      "visual_offset": [
+        -0.3,
+        2.9
+      ]
+    },
+    "animation_hotdatedis": {
+      "display_scale_multiplier": 1.57607,
+      "visual_offset": [
+        4.6,
+        2.8
+      ]
+    },
+    "animation_hotpotatodis": {
+      "display_scale_multiplier": 0.59912,
+      "visual_offset": [
+        1.7,
+        6.2
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_hurrikaledis": {
+      "display_scale_multiplier": 1.34295,
+      "visual_offset": [
+        -7.7,
+        2.5
+      ]
+    },
+    "animation_hypnoshroomdis": {
+      "display_scale_multiplier": 0.92542,
+      "visual_offset": [
+        -3.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_iceberglettucedis": {
+      "display_scale_multiplier": 0.67367,
+      "visual_offset": [
+        -0.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_icebloomdis": {
+      "display_scale_multiplier": 1.44234,
+      "visual_offset": [
+        -0.3,
+        3.0
+      ]
+    },
+    "animation_iceweeddis": {
+      "display_scale_multiplier": 0.56248,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_visible": false
+    },
+    "animation_imitaterdis": {
+      "display_scale_multiplier": 0.9843,
+      "visual_offset": [
+        -0.3,
+        3.1
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_infernodis": {
+      "display_scale_multiplier": 0.89559,
+      "visual_offset": [
+        -0.7,
+        2.5
+      ]
+    },
+    "animation_infinutdis": {
+      "display_scale_multiplier": 1.33367,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "animation_intensivecarrotdis": {
+      "display_scale_multiplier": 1.28368,
+      "visual_offset": [
+        -3.4,
+        3.7
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_jackolanterndis": {
+      "display_scale_multiplier": 1.33882,
+      "visual_offset": [
+        5.0,
+        2.5
+      ]
+    },
+    "animation_jalapenodis": {
+      "display_scale_multiplier": 1.33303,
+      "visual_offset": [
+        2.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_kernelpultdis": {
+      "display_scale_multiplier": 1.00559,
+      "visual_offset": [
+        -17.9,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_laserbeandis": {
+      "display_scale_multiplier": 1.21786,
+      "visual_offset": [
+        0.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_lavaguavadis": {
+      "display_scale_multiplier": 0.80382,
+      "visual_offset": [
+        0.0,
+        3.3
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_lightningreeddis": {
+      "display_scale_multiplier": 1.18605,
+      "visual_offset": [
+        -17.1,
+        2.5
+      ]
+    },
+    "animation_lilypaddis": {
+      "display_scale_multiplier": 0.60906,
+      "visual_offset": [
+        1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.46,
+        0.3
+      ],
+      "shadow_offset": [
+        0.0,
+        -2.0
+      ]
+    },
+    "animation_loquatdis": {
+      "display_scale_multiplier": 0.87397,
+      "height": 89.7,
+      "visual_offset": [
+        0.0,
+        -15.4
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_lotorpedodis": {
+      "display_scale_multiplier": 0.92518,
+      "visual_offset": [
+        -0.1,
+        3.2
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_lycheedis": {
+      "display_scale_multiplier": 1.11447,
+      "visual_offset": [
+        -3.3,
+        3.0
+      ]
+    },
+    "animation_magnetshroomdis": {
+      "display_scale_multiplier": 1.01283,
+      "visual_offset": [
+        4.9,
+        4.7
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_magnifyinggrassdis": {
+      "display_scale_multiplier": 1.00306,
+      "visual_offset": [
+        -2.6,
+        2.7
+      ]
+    },
+    "animation_marigoldbluedis": {
+      "display_scale_multiplier": 1.08424,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "animation_marigolddis": {
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "animation_marigoldgreendis": {
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "animation_marigoldorangedis": {
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "animation_marigoldpinkdis": {
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "animation_marigoldpurpledis": {
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "animation_marigoldreddis": {
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "animation_marigoldyellowdis": {
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "animation_megagatlingpeadis": {
+      "display_scale_multiplier": 1.11059,
+      "visual_offset": [
+        4.5,
+        3.1
+      ]
+    },
+    "animation_melonpultdis": {
+      "display_scale_multiplier": 1.37041,
+      "visual_offset": [
+        -36.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_meteorflowerdis": {
+      "display_scale_multiplier": 1.36266,
+      "visual_offset": [
+        1.2,
+        2.5
+      ]
+    },
+    "animation_mirrornutdis": {
+      "display_scale_multiplier": 1.08706,
+      "visual_offset": [
+        0.0,
+        5.0
+      ]
+    },
+    "animation_missiletoedis": {
+      "display_scale_multiplier": 1.15739,
+      "visual_offset": [
+        4.8,
+        2.5
+      ]
+    },
+    "animation_moonbeandis": {
+      "display_scale_multiplier": 1.16735,
+      "visual_offset": [
+        4.3,
+        3.9
+      ]
+    },
+    "animation_moonflowerdis": {
+      "display_scale_multiplier": 1.25408,
+      "visual_offset": [
+        -4.0,
+        3.1
+      ]
+    },
+    "animation_murkadamianutdis": {
+      "display_scale_multiplier": 0.78412,
+      "visual_offset": [
+        -0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_nightshadedis": {
+      "display_scale_multiplier": 1.06117,
+      "visual_offset": [
+        -4.5,
+        2.5
+      ]
+    },
+    "animation_noctarinedis": {
+      "display_scale_multiplier": 0.95625,
+      "visual_offset": [
+        -3.7,
+        4.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_parsnipdis": {
+      "display_scale_multiplier": 1.10248,
+      "visual_offset": [
+        -5.7,
+        3.0
+      ]
+    },
+    "animation_peacommandodis": {
+      "display_scale_multiplier": 0.82341,
+      "visual_offset": [
+        3.0,
+        0.8
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_peacommandomgpdis": {
+      "display_scale_multiplier": 0.89032,
+      "visual_offset": [
+        4.5,
+        2.4
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_peanutdis": {
+      "display_scale_multiplier": 1.042,
+      "visual_offset": [
+        -0.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_peapoddis": {
+      "display_scale_multiplier": 1.38016,
+      "visual_offset": [
+        -6.4,
+        3.0
+      ]
+    },
+    "animation_peapodmgpdis": {
+      "display_scale_multiplier": 1.25384,
+      "visual_offset": [
+        -6.6,
+        3.0
+      ]
+    },
+    "animation_peashooterdis": {
+      "display_scale_multiplier": 0.86987,
+      "visual_offset": [
+        9.3,
+        3.1
+      ]
+    },
+    "animation_peavinedis": {
+      "display_scale_multiplier": 0.46883,
+      "visual_offset": [
+        -2.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_peppermintdis": {
+      "display_scale_multiplier": 0.91571,
+      "visual_offset": [
+        0.4,
+        2.5
+      ]
+    },
+    "animation_pepperpultdis": {
+      "display_scale_multiplier": 1.59577,
+      "visual_offset": [
+        -43.0,
+        2.5
+      ]
+    },
+    "animation_perfumeshroomdis": {
+      "display_scale_multiplier": 0.75569,
+      "visual_offset": [
+        -5.7,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_phatbeetdis": {
+      "display_scale_multiplier": 0.84272,
+      "visual_offset": [
+        -1.7,
+        2.5
+      ]
+    },
+    "animation_pineappledis": {
+      "display_scale_multiplier": 1.20374,
+      "height": 113.4,
+      "visual_offset": [
+        1.3,
+        -11.1
+      ]
+    },
+    "animation_pinkstarfruitdis": {
+      "display_scale_multiplier": 0.82154,
+      "visual_offset": [
+        0.8,
+        4.3
+      ]
+    },
+    "animation_planterndis": {
+      "display_scale_multiplier": 1.34324,
+      "visual_offset": [
+        -0.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_potatominedis": {
+      "display_scale_multiplier": 0.76963,
+      "visual_offset": [
+        1.8,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_potioninvisibilitydis": {
+      "display_scale_multiplier": 0.61758,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_potionspeeddis": {
+      "display_scale_multiplier": 0.54439,
+      "visual_offset": [
+        3.9,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_potiontoughnessdis": {
+      "display_scale_multiplier": 0.8473,
+      "visual_offset": [
+        7.5,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_powerlilydis": {
+      "display_scale_multiplier": 0.96034,
+      "visual_offset": [
+        -3.7,
+        2.5
+      ]
+    },
+    "animation_primalpeadis": {
+      "display_scale_multiplier": 0.98933,
+      "visual_offset": [
+        7.3,
+        2.5
+      ]
+    },
+    "animation_primalpeamgpdis": {
+      "display_scale_multiplier": 1.1854,
+      "visual_offset": [
+        1.6,
+        2.5
+      ]
+    },
+    "animation_primalpotatominedis": {
+      "display_scale_multiplier": 0.68785,
+      "visual_offset": [
+        1.8,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_primalsunflowerdis": {
+      "display_scale_multiplier": 1.02991,
+      "visual_offset": [
+        -4.0,
+        2.5
+      ]
+    },
+    "animation_primalwallnutdis": {
+      "display_scale_multiplier": 1.16121,
+      "visual_offset": [
+        -2.6,
+        2.6
+      ]
+    },
+    "animation_puffshroomdis": {
+      "display_scale_multiplier": 0.64115,
+      "visual_offset": [
+        -0.6,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_pumpkindis": {
+      "display_scale_multiplier": 0.54871,
+      "visual_offset": [
+        0.0,
+        2.8
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_pyrevinedis": {
+      "display_scale_multiplier": 0.74637,
+      "visual_offset": [
+        10.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_redstingerdis": {
+      "display_scale_multiplier": 0.96689,
+      "visual_offset": [
+        1.0,
+        2.5
+      ]
+    },
+    "animation_reinforcemintdis": {
+      "display_scale_multiplier": 0.70146,
+      "visual_offset": [
+        -0.3,
+        2.5
+      ]
+    },
+    "animation_repeaterdis": {
+      "display_scale_multiplier": 0.95655,
+      "visual_offset": [
+        5.8,
+        3.1
+      ]
+    },
+    "animation_repeatermgpdis": {
+      "display_scale_multiplier": 1.14837,
+      "visual_offset": [
+        -1.0,
+        3.1
+      ]
+    },
+    "animation_rotobagadis": {
+      "display_scale_multiplier": 1.07505,
+      "height": 103.3,
+      "visual_offset": [
+        0.0,
+        -12.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_sapflingdis": {
+      "display_scale_multiplier": 1.12254,
+      "visual_offset": [
+        -23.6,
+        2.5
+      ]
+    },
+    "animation_scaredyshroomdis": {
+      "display_scale_multiplier": 1.06062,
+      "visual_offset": [
+        -11.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_seashooterdis": {
+      "display_scale_multiplier": 1.47542,
+      "visual_offset": [
+        -1.6,
+        2.9
+      ]
+    },
+    "animation_seashootermgpdis": {
+      "display_scale_multiplier": 1.68764,
+      "visual_offset": [
+        -1.4,
+        2.9
+      ]
+    },
+    "animation_seashroomdis": {
+      "display_scale_multiplier": 0.81838,
+      "visual_offset": [
+        -0.2,
+        10.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_seedlingdis": {
+      "display_scale_multiplier": 0.66417,
+      "visual_offset": [
+        0.1,
+        4.8
+      ],
+      "shadow_scale": [
+        0.18,
+        0.14
+      ]
+    },
+    "animation_shadowpeashooterdis": {
+      "display_scale_multiplier": 1.17634,
+      "visual_offset": [
+        4.4,
+        4.8
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_shadowpeashootermgpdis": {
+      "display_scale_multiplier": 1.0348,
+      "visual_offset": [
+        -0.6,
+        4.8
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_shadowshroomdis": {
+      "display_scale_multiplier": 0.83018,
+      "visual_offset": [
+        -1.8,
+        4.5
+      ]
+    },
+    "animation_shinevinedis": {
+      "display_scale_multiplier": 0.75914,
+      "visual_offset": [
+        -1.2,
+        3.4
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_shootingstarfruitdis": {
+      "display_scale_multiplier": 1.13525,
+      "visual_offset": [
+        -1.4,
+        5.3
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_shrinkingvioletdis": {
+      "display_scale_multiplier": 0.83968,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_skyshooterdis": {
+      "display_scale_multiplier": 1.18918,
+      "visual_offset": [
+        -0.3,
+        3.1
+      ]
+    },
+    "animation_skyshootermgpdis": {
+      "display_scale_multiplier": 1.11974,
+      "visual_offset": [
+        0.6,
+        3.1
+      ]
+    },
+    "animation_slingpeadis": {
+      "display_scale_multiplier": 0.60286,
+      "visual_offset": [
+        -7.8,
+        2.5
+      ]
+    },
+    "animation_slingpeamgpdis": {
+      "display_scale_multiplier": 0.7329,
+      "visual_offset": [
+        -6.6,
+        2.5
+      ]
+    },
+    "animation_snapdragondis": {
+      "display_scale_multiplier": 1.19687,
+      "visual_offset": [
+        8.3,
+        3.1
+      ]
+    },
+    "animation_snappeadis": {
+      "display_scale_multiplier": 1.45896,
+      "visual_offset": [
+        15.4,
+        2.5
+      ]
+    },
+    "animation_snappeamgpdis": {
+      "display_scale_multiplier": 1.55579,
+      "visual_offset": [
+        15.4,
+        2.5
+      ]
+    },
+    "animation_snowdropdis": {
+      "display_scale_multiplier": 1.19593,
+      "visual_offset": [
+        -9.5,
+        2.5
+      ]
+    },
+    "animation_snowpeadis": {
+      "display_scale_multiplier": 0.99148,
+      "visual_offset": [
+        2.7,
+        3.1
+      ]
+    },
+    "animation_snowpeamgpdis": {
+      "display_scale_multiplier": 1.19076,
+      "visual_offset": [
+        4.6,
+        3.1
+      ]
+    },
+    "animation_solarsagedis": {
+      "display_scale_multiplier": 1.35465,
+      "height": 125.3,
+      "visual_offset": [
+        -4.1,
+        -10.2
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_solartomatodis": {
+      "display_scale_multiplier": 1.41211,
+      "visual_offset": [
+        0.0,
+        26.6
+      ]
+    },
+    "animation_spearmintdis": {
+      "display_scale_multiplier": 0.74459,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "animation_spikerockdis": {
+      "display_scale_multiplier": 0.46852,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_visible": false
+    },
+    "animation_spikeweeddis": {
+      "display_scale_multiplier": 0.35441,
+      "visual_offset": [
+        -1.2,
+        2.5
+      ],
+      "shadow_visible": false
+    },
+    "animation_splitpeadis": {
+      "display_scale_multiplier": 0.90488,
+      "visual_offset": [
+        3.0,
+        3.1
+      ]
+    },
+    "animation_splitpeamgpdis": {
+      "display_scale_multiplier": 1.14071,
+      "visual_offset": [
+        5.1,
+        3.1
+      ]
+    },
+    "animation_sporeshroomdis": {
+      "visual_offset": [
+        -3.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_springbeandis": {
+      "display_scale_multiplier": 0.95036,
+      "visual_offset": [
+        -1.4,
+        4.7
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_squashdis": {
+      "display_scale_multiplier": 1.23944,
+      "visual_offset": [
+        -0.7,
+        2.5
+      ]
+    },
+    "animation_stalliadis": {
+      "display_scale_multiplier": 0.93063,
+      "visual_offset": [
+        -0.3,
+        3.0
+      ]
+    },
+    "animation_starfruitdis": {
+      "display_scale_multiplier": 0.80117,
+      "visual_offset": [
+        1.0,
+        3.0
+      ]
+    },
+    "animation_stickybombricedis": {
+      "display_scale_multiplier": 0.94876,
+      "visual_offset": [
+        -14.0,
+        2.5
+      ]
+    },
+    "animation_strawburstdis": {
+      "display_scale_multiplier": 0.95594,
+      "visual_offset": [
+        -0.4,
+        2.5
+      ]
+    },
+    "animation_stuniondis": {
+      "display_scale_multiplier": 1.08144,
+      "visual_offset": [
+        -7.8,
+        3.3
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_sunbeandis": {
+      "display_scale_multiplier": 0.83103,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_sunflowerdis": {
+      "visual_offset": [
+        0.5,
+        2.5
+      ]
+    },
+    "animation_sunflowertwindis": {
+      "display_scale_multiplier": 1.03444,
+      "visual_offset": [
+        -0.6,
+        2.5
+      ]
+    },
+    "animation_sunshroomdis": {
+      "display_scale_multiplier": 0.84478,
+      "visual_offset": [
+        0.0,
+        4.4
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_sweetpotatodis": {
+      "display_scale_multiplier": 1.13462,
+      "visual_offset": [
+        0.3,
+        2.5
+      ]
+    },
+    "animation_tallnutdis": {
+      "display_scale_multiplier": 1.51611,
+      "visual_offset": [
+        -0.1,
+        2.5
+      ]
+    },
+    "animation_tanglekelpdis": {
+      "display_scale_multiplier": 1.20084,
+      "visual_offset": [
+        -6.6,
+        3.0
+      ],
+      "shadow_visible": false
+    },
+    "animation_threepeaterdis": {
+      "display_scale_multiplier": 1.14803,
+      "visual_offset": [
+        1.6,
+        2.5
+      ]
+    },
+    "animation_threepeatermgpdis": {
+      "display_scale_multiplier": 1.26147,
+      "visual_offset": [
+        0.5,
+        2.5
+      ]
+    },
+    "animation_thymewarpdis": {
+      "display_scale_multiplier": 0.82367,
+      "visual_offset": [
+        0.7,
+        4.0
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "animation_tileturnipalphadis": {
+      "display_scale_multiplier": 1.08394,
+      "visual_offset": [
+        -2.4,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_tileturnipbetadis": {
+      "display_scale_multiplier": 1.08394,
+      "visual_offset": [
+        -1.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_tileturnipdeltadis": {
+      "display_scale_multiplier": 1.08714,
+      "visual_offset": [
+        -1.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_tileturnipepsilondis": {
+      "display_scale_multiplier": 1.08394,
+      "visual_offset": [
+        -1.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_tileturnipgammadis": {
+      "display_scale_multiplier": 1.08394,
+      "visual_offset": [
+        -1.4,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_toadstooldis": {
+      "display_scale_multiplier": 0.90752,
+      "visual_offset": [
+        -3.6,
+        3.0
+      ]
+    },
+    "animation_torchwooddis": {
+      "display_scale_multiplier": 1.46556,
+      "visual_offset": [
+        8.2,
+        2.6
+      ]
+    },
+    "animation_turkeypultdis": {
+      "display_scale_multiplier": 1.02232,
+      "visual_offset": [
+        -24.7,
+        2.5
+      ]
+    },
+    "animation_turnipdis": {
+      "display_scale_multiplier": 1.2832,
+      "visual_offset": [
+        -2.4,
+        6.5
+      ]
+    },
+    "animation_umbrellaleafdis": {
+      "display_scale_multiplier": 1.05698,
+      "visual_offset": [
+        -1.2,
+        2.5
+      ]
+    },
+    "animation_vamporcinidis": {
+      "display_scale_multiplier": 0.73137,
+      "visual_offset": [
+        -6.1,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_wallnutdis": {
+      "display_scale_multiplier": 1.06692,
+      "visual_offset": [
+        -0.2,
+        2.9
+      ]
+    },
+    "animation_wasabiwhipdis": {
+      "display_scale_multiplier": 1.6169,
+      "visual_offset": [
+        -37.7,
+        2.5
+      ]
+    },
+    "animation_wintermelondis": {
+      "display_scale_multiplier": 1.44544,
+      "visual_offset": [
+        -38.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "animation_wintermintdis": {
+      "display_scale_multiplier": 0.92252,
+      "visual_offset": [
+        -1.3,
+        12.2
+      ]
+    },
+    "animation_witchhazeldis": {
+      "display_scale_multiplier": 1.24366,
+      "visual_offset": [
+        -8.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "animation_zoybeanpoddis": {
+      "display_scale_multiplier": 1.36895,
+      "visual_offset": [
+        -7.9,
+        2.5
+      ]
+    },
+    "anthurium": {
+      "mint_family": "fila",
+      "display_scale_multiplier": 1.01801,
+      "visual_offset": [
+        6.1,
+        2.5
+      ]
+    },
+    "appeasemint": {
+      "display_scale_multiplier": 0.94634,
+      "visual_offset": [
+        -0.0,
+        2.5
+      ]
+    },
+    "applemortar": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 1.57254,
+      "visual_offset": [
+        -8.8,
+        2.5
+      ]
+    },
+    "armamint": {
+      "display_scale_multiplier": 0.99544,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "asparagus": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 0.63658,
+      "height": 70.0,
+      "visual_offset": [
+        -9.0,
+        -15.9
+      ]
+    },
+    "atombomb": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 1.12132,
+      "visual_offset": [
+        -6.2,
+        3.1
+      ]
+    },
+    "atombomb_seedling": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 0.66417,
+      "visual_offset": [
+        0.1,
+        4.8
+      ],
+      "shadow_scale": [
+        0.18,
+        0.14
+      ]
+    },
+    "bamboobusket": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 0.75378,
+      "visual_offset": [
+        -6.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "bambooshoot": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 0.88613,
+      "visual_offset": [
+        3.8,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "bamboozle": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.46454,
+      "visual_offset": [
+        -0.3,
+        2.9
+      ]
+    },
+    "banana": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 1.3355,
+      "visual_offset": [
+        -0.4,
+        2.5
+      ]
+    },
+    "blastberry": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 0.4978,
+      "visual_offset": [
+        -6.1,
+        2.9
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "bloomerang": {
+      "mint_family": "spear",
+      "display_scale_multiplier": 1.03464,
+      "visual_offset": [
+        -1.4,
+        3.1
+      ]
+    },
+    "bloominghearts": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 0.89843,
+      "visual_offset": [
+        -21.6,
+        2.5
+      ]
+    },
+    "blover": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.2631,
+      "visual_offset": [
+        -4.1,
+        2.5
+      ]
+    },
+    "bombardmint": {
+      "display_scale_multiplier": 1.25052,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "bonkchoy": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.22282,
+      "visual_offset": [
+        2.5,
+        2.8
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "bowlingbulb": {
+      "mint_family": "appease",
+      "visual_offset": [
+        -0.7,
+        11.7
+      ]
+    },
+    "bulbkekengi": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.9522,
+      "visual_offset": [
+        0.2,
+        32.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "buttercup": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.35168,
+      "visual_offset": [
+        4.1,
+        2.5
+      ]
+    },
+    "cabbagepult": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 1.04898,
+      "visual_offset": [
+        -14.3,
+        3.0
+      ]
+    },
+    "cactus": {
+      "mint_family": "spear",
+      "display_scale_multiplier": 1.39675,
+      "visual_offset": [
+        -8.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "cantaloupe": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 1.39897,
+      "visual_offset": [
+        -35.5,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "caulipower": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.1143,
+      "height": 107.2,
+      "visual_offset": [
+        -2.5,
+        -12.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "celerystalker": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.34562,
+      "visual_offset": [
+        -2.3,
+        2.5
+      ]
+    },
+    "chardguard": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.19689,
+      "visual_offset": [
+        -17.4,
+        2.5
+      ]
+    },
+    "cherry_bomb": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 1.18946,
+      "visual_offset": [
+        -1.9,
+        3.0
+      ]
+    },
+    "chilibean": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 0.79107,
+      "visual_offset": [
+        -9.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "chillypepper": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 1.28258,
+      "visual_offset": [
+        9.3,
+        3.1
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "chomper": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.44206,
+      "visual_offset": [
+        14.4,
+        2.5
+      ]
+    },
+    "citron": {
+      "mint_family": "fila",
+      "display_scale_multiplier": 0.87672,
+      "visual_offset": [
+        0.4,
+        3.0
+      ]
+    },
+    "coconutcannon": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 1.31999,
+      "visual_offset": [
+        -11.4,
+        2.7
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "coldsnapdragon": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 1.39071,
+      "visual_offset": [
+        9.4,
+        2.5
+      ]
+    },
+    "concealmint": {
+      "display_scale_multiplier": 0.84775,
+      "visual_offset": [
+        -0.5,
+        3.1
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "containmint": {
+      "display_scale_multiplier": 0.76329,
+      "visual_offset": [
+        0.2,
+        3.3
+      ]
+    },
+    "cranjelly": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 0.87027,
+      "visual_offset": [
+        -5.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "dandelion": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.07262,
+      "visual_offset": [
+        -4.9,
+        2.5
+      ]
+    },
+    "darkmatterdragonfruit": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.57808,
+      "visual_offset": [
+        -3.7,
+        2.9
+      ]
+    },
+    "doomshroom": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 1.30892,
+      "visual_offset": [
+        1.4,
+        3.1
+      ]
+    },
+    "dragonbabybruit": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.1169,
+      "visual_offset": [
+        1.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "dragonbruit": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.22682,
+      "visual_offset": [
+        -1.5,
+        3.1
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "dusklobber": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 0.92736,
+      "visual_offset": [
+        -34.9,
+        3.4
+      ]
+    },
+    "electricblueberry": {
+      "mint_family": "fila",
+      "display_scale_multiplier": 0.65423,
+      "height": 60.5,
+      "visual_offset": [
+        -6.9,
+        -4.9
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "electriccurrant": {
+      "mint_family": "fila",
+      "display_scale_multiplier": 1.10104,
+      "visual_offset": [
+        -1.2,
+        2.5
+      ]
+    },
+    "electricpeashooter": {
+      "mint_family": "fila",
+      "display_scale_multiplier": 1.44688,
+      "visual_offset": [
+        8.6,
+        3.1
+      ]
+    },
+    "electricpeashooter_mgp": {
+      "mint_family": "fila",
+      "display_scale_multiplier": 1.17206,
+      "visual_offset": [
+        -6.6,
+        3.1
+      ]
+    },
+    "empea": {
+      "mint_family": "fila",
+      "display_scale_multiplier": 1.33987,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "enchantmint": {
+      "display_scale_multiplier": 1.01552,
+      "visual_offset": [
+        -0.0,
+        3.2
+      ]
+    },
+    "endurian": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.20683,
+      "visual_offset": [
+        0.2,
+        2.5
+      ]
+    },
+    "enforcemint": {
+      "display_scale_multiplier": 0.80419,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "enlightenmint": {
+      "display_scale_multiplier": 1.47277,
+      "visual_offset": [
+        -9.5,
+        18.9
+      ]
+    },
+    "escaperoot": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 0.94848,
+      "visual_offset": [
+        -1.8,
+        2.9
+      ]
+    },
+    "explodeonut": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 0.97015,
+      "visual_offset": [
+        -3.3,
+        2.5
+      ]
+    },
+    "filamint": {
+      "display_scale_multiplier": 1.07382,
+      "visual_offset": [
+        0.3,
+        8.1
+      ]
+    },
+    "firegourd": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 1.10155,
+      "visual_offset": [
+        -12.9,
+        2.5
+      ]
+    },
+    "firepeashooter": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 1.45923,
+      "visual_offset": [
+        -2.1,
+        3.1
+      ]
+    },
+    "firepeashooter_mgp": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 1.12759,
+      "visual_offset": [
+        0.0,
+        4.5
+      ]
+    },
+    "floawerPot": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 0.70388,
+      "height": 67.4,
+      "visual_offset": [
+        2.7,
+        -7.5
+      ]
+    },
+    "fumeshroom": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 1.03696,
+      "visual_offset": [
+        9.3,
+        2.5
+      ]
+    },
+    "garlic": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 0.99337,
+      "visual_offset": [
+        0.0,
+        3.0
+      ]
+    },
+    "gatling": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.10171,
+      "visual_offset": [
+        8.1,
+        3.1
+      ]
+    },
+    "gatling_mgp": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.10107,
+      "visual_offset": [
+        8.7,
+        3.1
+      ]
+    },
+    "ghostpepper": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 0.95816,
+      "height": 95.2,
+      "visual_offset": [
+        -0.8,
+        -13.8
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "glaciershroom": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 1.03086,
+      "visual_offset": [
+        -1.6,
+        6.1
+      ]
+    },
+    "gloomshroom": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 1.15925,
+      "visual_offset": [
+        -0.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "gloomvine": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 0.35774,
+      "visual_offset": [
+        -0.9,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "goldbloom": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.48582,
+      "visual_offset": [
+        -1.2,
+        2.5
+      ]
+    },
+    "goldleaf": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 0.75971,
+      "visual_offset": [
+        -1.2,
+        2.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "grapeshot": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 1.28782,
+      "visual_offset": [
+        -10.9,
+        2.5
+      ]
+    },
+    "gravebuster": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.20396,
+      "visual_offset": [
+        1.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "grimrose": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.37253,
+      "visual_offset": [
+        2.1,
+        10.6
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "guacodile": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 0.60495,
+      "visual_offset": [
+        0.0,
+        1.6
+      ]
+    },
+    "gumnut": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 0.88125,
+      "visual_offset": [
+        2.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "hollybarrierleaf": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 0.92192,
+      "visual_offset": [
+        -1.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "hollybarrierleafplantfood": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 0.99742,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "hollyknight": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.11736,
+      "visual_offset": [
+        3.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "holonut": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.33367,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "homingthistle": {
+      "mint_family": "spear",
+      "display_scale_multiplier": 1.33152,
+      "visual_offset": [
+        -1.1,
+        2.5
+      ]
+    },
+    "hotdate": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 1.57607,
+      "visual_offset": [
+        4.6,
+        2.8
+      ]
+    },
+    "hotpotato": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 0.59912,
+      "visual_offset": [
+        1.7,
+        6.2
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "hurrikale": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.34295,
+      "visual_offset": [
+        -7.7,
+        2.5
+      ]
+    },
+    "hypnoshroom": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 0.92542,
+      "visual_offset": [
+        -3.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "icebloom": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 1.44234,
+      "visual_offset": [
+        -0.3,
+        3.0
+      ]
+    },
+    "iceburg": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 0.67367,
+      "visual_offset": [
+        -0.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "iceweed": {
+      "mint_family": "spear",
+      "display_scale_multiplier": 0.56248,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_visible": false
+    },
+    "imitater": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 0.9843,
+      "visual_offset": [
+        -0.3,
+        3.1
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "inferno": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 0.89559,
+      "visual_offset": [
+        -0.7,
+        2.5
+      ]
+    },
+    "intensivecarrot": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.28368,
+      "visual_offset": [
+        -3.4,
+        3.7
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "jackolantern": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 1.33882,
+      "visual_offset": [
+        5.0,
+        2.5
+      ]
+    },
+    "jalapeno": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 1.33303,
+      "visual_offset": [
+        2.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "kernelpult": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 1.00559,
+      "visual_offset": [
+        -17.9,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "laser_bean": {
+      "mint_family": "spear",
+      "display_scale_multiplier": 1.21786,
+      "visual_offset": [
+        0.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "lavaguava": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 0.80382,
+      "visual_offset": [
+        0.0,
+        3.3
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "library_peashooter": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.86987,
+      "visual_offset": [
+        9.3,
+        3.1
+      ]
+    },
+    "library_sunflower": {
+      "mint_family": "enlighten",
+      "visual_offset": [
+        0.5,
+        2.5
+      ]
+    },
+    "library_wallnut": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.06692,
+      "visual_offset": [
+        -0.2,
+        2.9
+      ]
+    },
+    "lightningreed": {
+      "mint_family": "fila",
+      "display_scale_multiplier": 1.18605,
+      "visual_offset": [
+        -17.1,
+        2.5
+      ]
+    },
+    "lilypad": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 0.60906,
+      "visual_offset": [
+        1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.46,
+        0.3
+      ],
+      "shadow_offset": [
+        0.0,
+        -2.0
+      ]
+    },
+    "loquat": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 0.87397,
+      "height": 89.7,
+      "visual_offset": [
+        0.0,
+        -15.4
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "lotorpedo": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 0.92518,
+      "visual_offset": [
+        -0.1,
+        3.2
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "lychee": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.11447,
+      "visual_offset": [
+        -3.3,
+        3.0
+      ]
+    },
+    "magnetshroom": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.01283,
+      "visual_offset": [
+        4.9,
+        4.7
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "magnifyinggrass": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.00306,
+      "visual_offset": [
+        -2.6,
+        2.7
+      ]
+    },
+    "marigold": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "marigold_blue": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.08424,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "marigold_green": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "marigold_orange": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "marigold_pink": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "marigold_purple": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "marigold_red": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "marigold_yellow": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.06364,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ]
+    },
+    "megagatling": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.11059,
+      "visual_offset": [
+        4.5,
+        3.1
+      ]
+    },
+    "melonpult": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 1.37041,
+      "visual_offset": [
+        -36.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "meteorflower": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 1.36266,
+      "visual_offset": [
+        1.2,
+        2.5
+      ]
+    },
+    "mirrornut": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.08706,
+      "visual_offset": [
+        0.0,
+        5.0
+      ]
+    },
+    "missiletoe": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 1.15739,
+      "visual_offset": [
+        4.8,
+        2.5
+      ]
+    },
+    "moonbean": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.16735,
+      "visual_offset": [
+        4.3,
+        3.9
+      ]
+    },
+    "moonflower": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.25408,
+      "visual_offset": [
+        -4.0,
+        3.1
+      ]
+    },
+    "murkadamia": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 0.78412,
+      "visual_offset": [
+        -0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "nightshade": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.06117,
+      "visual_offset": [
+        -4.5,
+        2.5
+      ]
+    },
+    "noctarine": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 0.95625,
+      "visual_offset": [
+        -3.7,
+        4.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "pam_aloe": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.04621,
+      "visual_offset": [
+        10.0,
+        0.0
+      ]
+    },
+    "pam_chomper": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.4228,
+      "visual_offset": [
+        21.0,
+        0.0
+      ]
+    },
+    "pam_nightshade": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.03981,
+      "visual_offset": [
+        -8.0,
+        0.0
+      ]
+    },
+    "pam_sporeshroom": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 0.89082,
+      "visual_offset": [
+        5.0,
+        0.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "parsnip": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.10248,
+      "visual_offset": [
+        -5.7,
+        3.0
+      ]
+    },
+    "peach": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 0.74301,
+      "visual_offset": [
+        3.6,
+        2.6
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "peacommando": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.82341,
+      "visual_offset": [
+        3.0,
+        0.8
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "peacommando_mgp": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.89032,
+      "visual_offset": [
+        4.5,
+        2.4
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "peanut": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.042,
+      "visual_offset": [
+        -0.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "peapod": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.38016,
+      "visual_offset": [
+        -6.4,
+        3.0
+      ]
+    },
+    "peapod_mgp": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.25384,
+      "visual_offset": [
+        -6.6,
+        3.0
+      ]
+    },
+    "peashooter": {
+      "mint_family": "appease",
+      "visual_offset": [
+        0.0,
+        -3.5
+      ]
+    },
+    "peppermint": {
+      "display_scale_multiplier": 0.91571,
+      "visual_offset": [
+        0.4,
+        2.5
+      ]
+    },
+    "pepperpult": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 1.59577,
+      "visual_offset": [
+        -43.0,
+        2.5
+      ]
+    },
+    "perfumeshroom": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 0.75569,
+      "visual_offset": [
+        -5.7,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "phatbeet": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 0.84272,
+      "visual_offset": [
+        -1.7,
+        2.5
+      ]
+    },
+    "phatbeet_rhythm": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 0.84272,
+      "visual_offset": [
+        -1.7,
+        2.5
+      ]
+    },
+    "pineapple": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.20374,
+      "height": 113.4,
+      "visual_offset": [
+        1.3,
+        -11.1
+      ]
+    },
+    "pinkstarfruit": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.82154,
+      "visual_offset": [
+        0.8,
+        4.3
+      ]
+    },
+    "plantern": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.34324,
+      "visual_offset": [
+        -0.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "poisonpeashooter": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 0.95148,
+      "visual_offset": [
+        1.0,
+        4.7
+      ]
+    },
+    "poisonpeashooter_mgp": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 1.17664,
+      "visual_offset": [
+        5.4,
+        4.7
+      ]
+    },
+    "potatomine": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 0.76963,
+      "visual_offset": [
+        1.8,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "powerlily": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 0.96034,
+      "visual_offset": [
+        -3.7,
+        2.5
+      ]
+    },
+    "powerplant": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.08394,
+      "visual_offset": [
+        -1.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "powerplant_alpha": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.08394,
+      "visual_offset": [
+        -2.4,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "powerplant_beta": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.08394,
+      "visual_offset": [
+        -1.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "powerplant_delta": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.08714,
+      "visual_offset": [
+        -1.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "powerplant_epsilon": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.08394,
+      "visual_offset": [
+        -1.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "powerplant_gamma": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.08394,
+      "visual_offset": [
+        -1.4,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "primalpeashooter": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.98933,
+      "visual_offset": [
+        7.3,
+        2.5
+      ]
+    },
+    "primalpeashooter_mgp": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.1854,
+      "visual_offset": [
+        1.6,
+        2.5
+      ]
+    },
+    "primalpotatomine": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 0.68785,
+      "visual_offset": [
+        1.8,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "primalsunflower": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.02991,
+      "visual_offset": [
+        -4.0,
+        2.5
+      ]
+    },
+    "primalwallnut": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.16121,
+      "visual_offset": [
+        -2.6,
+        2.6
+      ]
+    },
+    "puffshroom": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 0.64115,
+      "visual_offset": [
+        -0.6,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "pumpkin": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 0.54871,
+      "visual_offset": [
+        0.0,
+        3.0
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "pvine": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.46883,
+      "visual_offset": [
+        -2.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "pyrevine": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 0.7333,
+      "visual_offset": [
+        13.6,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "redstinger": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.96689,
+      "visual_offset": [
+        1.0,
+        2.5
+      ]
+    },
+    "reinforcemint": {
+      "display_scale_multiplier": 0.70146,
+      "visual_offset": [
+        -0.3,
+        2.5
+      ]
+    },
+    "repeater": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.95655,
+      "visual_offset": [
+        5.8,
+        3.1
+      ]
+    },
+    "repeater_mgp": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.14837,
+      "visual_offset": [
+        -1.0,
+        3.1
+      ]
+    },
+    "sapfling": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.12254,
+      "visual_offset": [
+        -23.6,
+        2.5
+      ]
+    },
+    "scaredyshroom": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 1.06062,
+      "visual_offset": [
+        -11.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "seashooter": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.47542,
+      "visual_offset": [
+        -1.6,
+        2.9
+      ]
+    },
+    "seashooter_mgp": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.68764,
+      "visual_offset": [
+        -1.4,
+        2.9
+      ]
+    },
+    "seashroom": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 0.81838,
+      "visual_offset": [
+        -0.2,
+        10.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "seedling": {
+      "display_scale_multiplier": 0.66417,
+      "visual_offset": [
+        0.1,
+        4.8
+      ],
+      "shadow_scale": [
+        0.18,
+        0.14
+      ]
+    },
+    "shadowpeashooter": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.17634,
+      "visual_offset": [
+        4.4,
+        4.8
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "shadowpeashooter_mgp": {
+      "mint_family": "conceal",
+      "display_scale_multiplier": 1.0348,
+      "visual_offset": [
+        -0.6,
+        4.8
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "shadowshroom": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 0.83018,
+      "visual_offset": [
+        -1.8,
+        4.5
+      ]
+    },
+    "shinevine": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 0.75914,
+      "visual_offset": [
+        -1.2,
+        3.4
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "shootingstarfruit": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.13525,
+      "visual_offset": [
+        -1.4,
+        5.3
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "shrinkingviolet": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 0.83968,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "skyshooter": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.18918,
+      "visual_offset": [
+        -0.3,
+        3.1
+      ]
+    },
+    "skyshooter_mgp": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.11974,
+      "visual_offset": [
+        0.6,
+        3.1
+      ]
+    },
+    "slingpea": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 0.60286,
+      "visual_offset": [
+        -7.8,
+        2.5
+      ]
+    },
+    "slingpea_mgp": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 0.7329,
+      "visual_offset": [
+        -6.6,
+        2.5
+      ]
+    },
+    "snapdragon": {
+      "mint_family": "pepper",
+      "display_scale_multiplier": 1.19687,
+      "visual_offset": [
+        8.3,
+        3.1
+      ]
+    },
+    "snappea": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.45896,
+      "visual_offset": [
+        15.4,
+        2.5
+      ]
+    },
+    "snappea_mgp": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.55579,
+      "visual_offset": [
+        15.4,
+        2.5
+      ]
+    },
+    "snowdrop": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 1.19593,
+      "visual_offset": [
+        -9.5,
+        2.5
+      ]
+    },
+    "snowpea": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 0.99148,
+      "visual_offset": [
+        2.7,
+        3.1
+      ]
+    },
+    "snowpea_mgp": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 1.19076,
+      "visual_offset": [
+        4.6,
+        3.1
+      ]
+    },
+    "solarsage": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.35465,
+      "height": 125.3,
+      "visual_offset": [
+        -4.1,
+        -10.2
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "solartomato": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.41211,
+      "visual_offset": [
+        0.0,
+        26.6
+      ]
+    },
+    "spearmint": {
+      "display_scale_multiplier": 0.74459,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "spikerock": {
+      "mint_family": "spear",
+      "display_scale_multiplier": 0.46852,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_visible": false
+    },
+    "spikeweed": {
+      "mint_family": "spear",
+      "display_scale_multiplier": 0.35441,
+      "visual_offset": [
+        -1.2,
+        2.5
+      ],
+      "shadow_visible": false
+    },
+    "splitpea": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.90488,
+      "visual_offset": [
+        3.0,
+        3.1
+      ]
+    },
+    "splitpea_mgp": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.14071,
+      "visual_offset": [
+        5.1,
+        3.1
+      ]
+    },
+    "sporeshroom": {
+      "mint_family": "ail",
+      "visual_offset": [
+        -3.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "springbean": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 0.95036,
+      "visual_offset": [
+        -1.4,
+        4.7
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "squash": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.23944,
+      "visual_offset": [
+        -0.7,
+        2.5
+      ]
+    },
+    "stallia": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 0.93063,
+      "visual_offset": [
+        -0.3,
+        3.0
+      ]
+    },
+    "starfruit": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 0.80117,
+      "visual_offset": [
+        1.0,
+        3.0
+      ]
+    },
+    "stickybombrice": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 0.94876,
+      "visual_offset": [
+        -14.0,
+        2.5
+      ]
+    },
+    "strawburst": {
+      "mint_family": "bombard",
+      "display_scale_multiplier": 0.95594,
+      "visual_offset": [
+        -0.4,
+        2.5
+      ]
+    },
+    "stunion": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.08144,
+      "visual_offset": [
+        -7.8,
+        3.3
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "sunbean": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 0.83103,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "sunflower": {
+      "mint_family": "enlighten"
+    },
+    "sunshroom": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 0.84478,
+      "visual_offset": [
+        0.0,
+        4.4
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "sweetpotato": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.13462,
+      "visual_offset": [
+        0.3,
+        2.5
+      ]
+    },
+    "tallnut": {
+      "mint_family": "reinforce",
+      "display_scale_multiplier": 1.51611,
+      "visual_offset": [
+        -0.1,
+        2.5
+      ]
+    },
+    "tanglekelp": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.20084,
+      "visual_offset": [
+        -6.6,
+        3.0
+      ],
+      "shadow_visible": false
+    },
+    "threepeater": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.14803,
+      "visual_offset": [
+        1.6,
+        2.5
+      ]
+    },
+    "threepeater_mgp": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.26147,
+      "visual_offset": [
+        0.5,
+        2.5
+      ]
+    },
+    "thymewarp": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 0.82367,
+      "visual_offset": [
+        0.7,
+        4.0
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "toadstool": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 0.90752,
+      "visual_offset": [
+        -3.6,
+        3.0
+      ]
+    },
+    "tool_projectile_bowling_explodeonut": {
+      "display_scale_multiplier": 0.97015,
+      "visual_offset": [
+        -3.3,
+        4.4
+      ]
+    },
+    "tool_projectile_bowling_holonut": {
+      "display_scale_multiplier": 1.07688,
+      "visual_offset": [
+        0.0,
+        3.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "tool_projectile_bowling_primalwallnut": {
+      "display_scale_multiplier": 1.16121,
+      "visual_offset": [
+        -2.6,
+        2.6
+      ]
+    },
+    "tool_projectile_bowling_tallnut": {
+      "display_scale_multiplier": 1.51611,
+      "visual_offset": [
+        -0.1,
+        2.5
+      ]
+    },
+    "tool_projectile_bowling_wallnut": {
+      "display_scale_multiplier": 1.06692,
+      "visual_offset": [
+        -0.2,
+        4.8
+      ]
+    },
+    "tool_projectile_bowlingbulb1": {
+      "display_scale_multiplier": 0.48794,
+      "visual_offset": [
+        2.4,
+        -0.3
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "tool_projectile_bowlingbulb2": {
+      "display_scale_multiplier": 0.59294,
+      "visual_offset": [
+        2.8,
+        0.2
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "tool_projectile_bowlingbulb3": {
+      "display_scale_multiplier": 0.69794,
+      "visual_offset": [
+        3.8,
+        0.4
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "tool_projectile_bowlingbulb_explode": {
+      "display_scale_multiplier": 0.73937,
+      "visual_offset": [
+        0.0,
+        11.6
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "tool_projectile_bowlingbulb_iceburg": {
+      "display_scale_multiplier": 0.61805,
+      "visual_offset": [
+        4.6,
+        0.3
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "torchwood": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.46556,
+      "visual_offset": [
+        8.2,
+        2.6
+      ]
+    },
+    "turkeypult": {
+      "mint_family": "arma",
+      "display_scale_multiplier": 1.02232,
+      "visual_offset": [
+        -24.7,
+        2.5
+      ]
+    },
+    "turnip": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 1.2832,
+      "visual_offset": [
+        -2.4,
+        6.5
+      ]
+    },
+    "twinsunflower": {
+      "mint_family": "enlighten",
+      "display_scale_multiplier": 1.03444,
+      "visual_offset": [
+        -0.6,
+        2.5
+      ]
+    },
+    "umbrellaleaf": {
+      "mint_family": "contain",
+      "display_scale_multiplier": 0.70414,
+      "visual_offset": [
+        -0.8,
+        2.5
+      ],
+      "shadow_scale": [
+        0.18,
+        0.14
+      ]
+    },
+    "vamporcini": {
+      "mint_family": "ail",
+      "display_scale_multiplier": 0.73137,
+      "visual_offset": [
+        -6.1,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "wallnut": {
+      "mint_family": "reinforce",
+      "visual_offset": [
+        0.0,
+        8.0
+      ]
+    },
+    "wasabiwhip": {
+      "mint_family": "enforce",
+      "display_scale_multiplier": 1.6169,
+      "visual_offset": [
+        -37.7,
+        2.5
+      ]
+    },
+    "wintermelon": {
+      "mint_family": "winter",
+      "display_scale_multiplier": 1.44544,
+      "visual_offset": [
+        -38.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "wintermint": {
+      "display_scale_multiplier": 0.92252,
+      "visual_offset": [
+        -1.3,
+        12.2
+      ]
+    },
+    "witchhazel": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.24366,
+      "visual_offset": [
+        -8.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "xshot": {
+      "mint_family": "appease",
+      "display_scale_multiplier": 1.07505,
+      "height": 103.3,
+      "visual_offset": [
+        0.0,
+        -12.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "zombiepotion_invisibility": {
+      "display_scale_multiplier": 0.61758,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "zombiepotion_speed": {
+      "display_scale_multiplier": 0.54439,
+      "visual_offset": [
+        3.9,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "zombiepotion_toughness": {
+      "display_scale_multiplier": 0.8473,
+      "visual_offset": [
+        7.5,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "zoybeanpod": {
+      "mint_family": "enchant",
+      "display_scale_multiplier": 1.36895,
+      "visual_offset": [
+        -7.9,
+        2.5
+      ]
+    }
+  },
+  "zombies": {
+    "abbot": {
+      "display_scale_multiplier": 1.06383,
+      "visual_offset": [
+        -7.9,
+        2.5
+      ]
+    },
+    "abbot_3section_staff": {
+      "display_scale_multiplier": 1.12793,
+      "visual_offset": [
+        -33.7,
+        2.5
+      ]
+    },
+    "abbot_armor1": {
+      "display_scale_multiplier": 1.36667,
+      "visual_offset": [
+        -8.0,
+        2.5
+      ]
+    },
+    "abbot_armor2": {
+      "display_scale_multiplier": 1.37316,
+      "visual_offset": [
+        -17.7,
+        2.5
+      ]
+    },
+    "abbot_armor3": {
+      "display_scale_multiplier": 1.42057,
+      "visual_offset": [
+        -9.0,
+        2.5
+      ]
+    },
+    "abbot_armor4": {
+      "display_scale_multiplier": 1.40093,
+      "visual_offset": [
+        -14.3,
+        2.5
+      ]
+    },
+    "abbot_chi": {
+      "display_scale_multiplier": 1.04276,
+      "visual_offset": [
+        -4.1,
+        2.5
+      ]
+    },
+    "abbot_fan": {
+      "display_scale_multiplier": 1.07515,
+      "visual_offset": [
+        -15.3,
+        2.5
+      ]
+    },
+    "abbot_flag": {
+      "display_scale_multiplier": 1.41798,
+      "visual_offset": [
+        -21.0,
+        2.5
+      ]
+    },
+    "abbot_flag_veteran": {
+      "display_scale_multiplier": 1.48073,
+      "visual_offset": [
+        -53.5,
+        2.5
+      ]
+    },
+    "abbot_imp": {
+      "display_scale_multiplier": 0.73311,
+      "visual_offset": [
+        -8.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ],
+      "shadow_offset": [
+        -8.0,
+        0.0
+      ]
+    },
+    "abbot_torch": {
+      "display_scale_multiplier": 1.42655,
+      "visual_offset": [
+        -35.8,
+        2.5
+      ]
+    },
+    "animation_skyhelmetarmor": {
+      "display_scale_multiplier": 0.38367,
+      "visual_offset": [
+        0.0,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "barrelroller": {
+      "display_scale_multiplier": 1.11172,
+      "visual_offset": [
+        -19.2,
+        2.5
+      ]
+    },
+    "beach": {
+      "display_scale_multiplier": 1.15883,
+      "visual_offset": [
+        -12.6,
+        2.5
+      ]
+    },
+    "beach_armor1": {
+      "display_scale_multiplier": 1.47706,
+      "visual_offset": [
+        -12.5,
+        2.5
+      ]
+    },
+    "beach_armor2": {
+      "display_scale_multiplier": 1.50918,
+      "visual_offset": [
+        -16.0,
+        2.5
+      ]
+    },
+    "beach_armor4": {
+      "display_scale_multiplier": 1.42192,
+      "visual_offset": [
+        -19.4,
+        2.5
+      ]
+    },
+    "beach_fem": {
+      "display_scale_multiplier": 1.254,
+      "visual_offset": [
+        -11.9,
+        2.9
+      ]
+    },
+    "beach_fem_armor1": {
+      "display_scale_multiplier": 1.33403,
+      "visual_offset": [
+        -11.9,
+        2.9
+      ]
+    },
+    "beach_fem_armor2": {
+      "display_scale_multiplier": 1.33559,
+      "visual_offset": [
+        -16.1,
+        2.9
+      ]
+    },
+    "beach_fem_armor4": {
+      "display_scale_multiplier": 1.40883,
+      "visual_offset": [
+        -18.4,
+        2.9
+      ]
+    },
+    "beach_fisherman": {
+      "display_scale_multiplier": 1.21362,
+      "visual_offset": [
+        -25.9,
+        2.5
+      ]
+    },
+    "beach_flag": {
+      "display_scale_multiplier": 1.5099,
+      "visual_offset": [
+        -29.2,
+        2.5
+      ]
+    },
+    "beach_flag_veteran": {
+      "display_scale_multiplier": 1.3937,
+      "visual_offset": [
+        -51.0,
+        2.5
+      ]
+    },
+    "beach_gargantuar": {
+      "display_scale_multiplier": 2.38869,
+      "visual_offset": [
+        -30.3,
+        56.3
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "beach_imp": {
+      "display_scale_multiplier": 0.81119,
+      "visual_offset": [
+        -0.6,
+        2.8
+      ]
+    },
+    "beach_octopus": {
+      "display_scale_multiplier": 1.51336,
+      "visual_offset": [
+        3.3,
+        2.5
+      ]
+    },
+    "beach_snorkel": {
+      "display_scale_multiplier": 1.47321,
+      "visual_offset": [
+        -1.7,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ],
+      "shadow_offset": [
+        -8.0,
+        0.0
+      ]
+    },
+    "beach_surfer": {
+      "display_scale_multiplier": 1.10663,
+      "visual_offset": [
+        -10.8,
+        2.5
+      ]
+    },
+    "beach_surfer_veteran": {
+      "display_scale_multiplier": 1.10663,
+      "visual_offset": [
+        -14.6,
+        2.5
+      ]
+    },
+    "birthday": {
+      "display_scale_multiplier": 1.27211,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "birthday_armored": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "birthday_barrel": {
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "birthday_barrelroller": {
+      "display_scale_multiplier": 1.11172,
+      "visual_offset": [
+        -19.2,
+        2.5
+      ]
+    },
+    "birthday_flag": {
+      "display_scale_multiplier": 1.78353,
+      "visual_offset": [
+        -28.8,
+        2.5
+      ]
+    },
+    "birthday_gargantuar": {
+      "display_scale_multiplier": 1.94276,
+      "visual_offset": [
+        -33.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "birthday_jetpack": {
+      "display_scale_multiplier": 1.19651,
+      "height": 162.6,
+      "visual_offset": [
+        5.7,
+        -19.0
+      ]
+    },
+    "birthday_juggler": {
+      "display_scale_multiplier": 1.30273,
+      "visual_offset": [
+        11.8,
+        2.5
+      ],
+      "shadow_offset": [
+        10.0,
+        0.0
+      ]
+    },
+    "birthday_pharaoh": {
+      "display_scale_multiplier": 1.63837,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "birthday_pharaoh_inner": {
+      "display_scale_multiplier": 1.27211,
+      "visual_offset": [
+        -9.8,
+        2.5
+      ]
+    },
+    "birthday_troglobite": {
+      "display_scale_multiplier": 1.5305,
+      "visual_offset": [
+        -11.5,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "bobsled": {
+      "display_scale_multiplier": 1.10574,
+      "visual_offset": [
+        -11.1,
+        2.5
+      ]
+    },
+    "bobsled_team": {
+      "display_scale_multiplier": 1.02088,
+      "visual_offset": [
+        69.3,
+        3.0
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ],
+      "shadow_offset": [
+        68.0,
+        0.0
+      ]
+    },
+    "camel_onehump": {
+      "display_scale_multiplier": 1.29153,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "camel_onehump_touch": {
+      "display_scale_multiplier": 1.30018,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "camel_segment": {
+      "display_scale_multiplier": 1.29153,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "camel_segment_touch": {
+      "display_scale_multiplier": 1.30018,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "cannon": {
+      "display_scale_multiplier": 1.33768,
+      "visual_offset": [
+        -24.5,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ],
+      "shadow_offset": [
+        -20.0,
+        0.0
+      ]
+    },
+    "catapult": {
+      "display_scale_multiplier": 1.65443,
+      "visual_offset": [
+        0.0,
+        3.1
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "chicken": {
+      "display_scale_multiplier": 0.43011,
+      "visual_offset": [
+        1.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "chicken_farmer": {
+      "display_scale_multiplier": 1.18181,
+      "visual_offset": [
+        -9.9,
+        2.5
+      ]
+    },
+    "chicken_pumpkin": {
+      "display_scale_multiplier": 0.43802,
+      "visual_offset": [
+        1.2,
+        3.0
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "cowboy": {
+      "display_scale_multiplier": 1.22656,
+      "visual_offset": [
+        -7.0,
+        2.5
+      ]
+    },
+    "cowboy_armor1": {
+      "display_scale_multiplier": 1.4011,
+      "visual_offset": [
+        -7.0,
+        2.5
+      ]
+    },
+    "cowboy_armor2": {
+      "display_scale_multiplier": 1.33975,
+      "visual_offset": [
+        -13.0,
+        2.5
+      ]
+    },
+    "cowboy_armor4": {
+      "display_scale_multiplier": 1.51393,
+      "visual_offset": [
+        -25.1,
+        2.5
+      ]
+    },
+    "cowboy_flag": {
+      "display_scale_multiplier": 1.49581,
+      "visual_offset": [
+        -21.9,
+        2.5
+      ]
+    },
+    "cowboy_flag_veteran": {
+      "display_scale_multiplier": 1.5259,
+      "visual_offset": [
+        -49.4,
+        2.5
+      ]
+    },
+    "cowboy_gargantuar": {
+      "display_scale_multiplier": 1.91532,
+      "visual_offset": [
+        -41.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "dark": {
+      "display_scale_multiplier": 1.0681,
+      "visual_offset": [
+        -9.8,
+        2.5
+      ]
+    },
+    "dark_armor1": {
+      "display_scale_multiplier": 1.37355,
+      "visual_offset": [
+        -11.5,
+        2.5
+      ]
+    },
+    "dark_armor2": {
+      "display_scale_multiplier": 1.257,
+      "visual_offset": [
+        -15.9,
+        2.5
+      ]
+    },
+    "dark_armor3": {
+      "display_scale_multiplier": 1.19152,
+      "visual_offset": [
+        -15.8,
+        2.5
+      ]
+    },
+    "dark_armor4": {
+      "display_scale_multiplier": 1.66202,
+      "visual_offset": [
+        -15.4,
+        2.5
+      ]
+    },
+    "dark_flag": {
+      "display_scale_multiplier": 1.31812,
+      "visual_offset": [
+        -20.7,
+        2.5
+      ]
+    },
+    "dark_flag_veteran": {
+      "display_scale_multiplier": 1.4771,
+      "visual_offset": [
+        -49.9,
+        2.5
+      ]
+    },
+    "dark_gargantuar": {
+      "display_scale_multiplier": 2.17457,
+      "visual_offset": [
+        -40.1,
+        41.3
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "dark_imp": {
+      "display_scale_multiplier": 0.70772,
+      "visual_offset": [
+        -12.9,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ],
+      "shadow_offset": [
+        -8.0,
+        0.0
+      ]
+    },
+    "dark_imp_dragon": {
+      "display_scale_multiplier": 0.8097,
+      "visual_offset": [
+        -12.8,
+        2.6
+      ],
+      "shadow_offset": [
+        -8.0,
+        0.0
+      ]
+    },
+    "dark_juggler": {
+      "display_scale_multiplier": 1.30905,
+      "visual_offset": [
+        -1.3,
+        2.5
+      ],
+      "shadow_offset": [
+        10.0,
+        0.0
+      ]
+    },
+    "dark_king": {
+      "display_scale_multiplier": 2.01756,
+      "visual_offset": [
+        159.8,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ],
+      "shadow_offset": [
+        -4.0,
+        0.0
+      ]
+    },
+    "dark_king_veteran": {
+      "display_scale_multiplier": 2.01756,
+      "visual_offset": [
+        159.8,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ],
+      "shadow_offset": [
+        -4.0,
+        0.0
+      ]
+    },
+    "dark_wizard": {
+      "display_scale_multiplier": 1.34259,
+      "visual_offset": [
+        -23.0,
+        2.5
+      ]
+    },
+    "dark_wizard_veteran": {
+      "display_scale_multiplier": 1.35034,
+      "visual_offset": [
+        -23.0,
+        2.5
+      ]
+    },
+    "dino": {
+      "display_scale_multiplier": 1.04233,
+      "visual_offset": [
+        -11.5,
+        2.5
+      ]
+    },
+    "dino_armor1": {
+      "display_scale_multiplier": 1.4209,
+      "visual_offset": [
+        -11.5,
+        2.5
+      ]
+    },
+    "dino_armor2": {
+      "display_scale_multiplier": 1.37898,
+      "visual_offset": [
+        -13.0,
+        2.5
+      ]
+    },
+    "dino_armor3": {
+      "display_scale_multiplier": 1.41237,
+      "visual_offset": [
+        -17.6,
+        2.5
+      ]
+    },
+    "dino_armor4": {
+      "display_scale_multiplier": 1.13509,
+      "visual_offset": [
+        -18.8,
+        2.5
+      ]
+    },
+    "dino_bully": {
+      "display_scale_multiplier": 1.38709,
+      "visual_offset": [
+        -8.9,
+        3.0
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "dino_bully_veteran": {
+      "display_scale_multiplier": 1.38709,
+      "visual_offset": [
+        -2.0,
+        3.0
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "dino_flag": {
+      "display_scale_multiplier": 1.43588,
+      "visual_offset": [
+        -25.9,
+        2.5
+      ]
+    },
+    "dino_flag_veteran": {
+      "display_scale_multiplier": 1.41664,
+      "visual_offset": [
+        -62.4,
+        2.5
+      ]
+    },
+    "dino_gargantuar": {
+      "display_scale_multiplier": 2.07259,
+      "visual_offset": [
+        -31.5,
+        27.3
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "dino_imp": {
+      "display_scale_multiplier": 0.73913,
+      "visual_offset": [
+        -13.4,
+        2.8
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ],
+      "shadow_offset": [
+        -8.0,
+        0.0
+      ]
+    },
+    "disco_mech": {
+      "display_scale_multiplier": 1.6138,
+      "visual_offset": [
+        12.6,
+        3.1
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "duckytube": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -6.9,
+        2.5
+      ]
+    },
+    "duckytube_armor1": {
+      "display_scale_multiplier": 1.36305,
+      "visual_offset": [
+        -7.1,
+        2.5
+      ]
+    },
+    "duckytube_armor2": {
+      "display_scale_multiplier": 1.27625,
+      "visual_offset": [
+        -13.8,
+        2.5
+      ]
+    },
+    "duckytube_armor4": {
+      "display_scale_multiplier": 1.25418,
+      "visual_offset": [
+        -19.6,
+        2.5
+      ]
+    },
+    "duckytube_flag": {
+      "display_scale_multiplier": 1.51092,
+      "visual_offset": [
+        -19.6,
+        2.5
+      ]
+    },
+    "duckytube_flag_veteran": {
+      "display_scale_multiplier": 1.39591,
+      "visual_offset": [
+        -53.8,
+        2.5
+      ]
+    },
+    "easter": {
+      "display_scale_multiplier": 1.2116,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "easter_armor1": {
+      "display_scale_multiplier": 1.36305,
+      "visual_offset": [
+        -9.4,
+        2.5
+      ]
+    },
+    "easter_armor2": {
+      "display_scale_multiplier": 1.27901,
+      "visual_offset": [
+        -16.2,
+        2.5
+      ]
+    },
+    "easter_armor4": {
+      "display_scale_multiplier": 1.25418,
+      "visual_offset": [
+        -21.9,
+        2.5
+      ]
+    },
+    "easter_camel_onehump": {
+      "display_scale_multiplier": 1.2915,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "easter_camel_segment": {
+      "display_scale_multiplier": 1.2915,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "easter_egg": {
+      "display_scale_multiplier": 0.58625,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "easter_flag": {
+      "display_scale_multiplier": 1.51092,
+      "visual_offset": [
+        -21.9,
+        2.5
+      ]
+    },
+    "easter_gargantuar": {
+      "display_scale_multiplier": 2.50364,
+      "visual_offset": [
+        -23.8,
+        44.2
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "easter_imp": {
+      "display_scale_multiplier": 0.77907,
+      "visual_offset": [
+        -17.6,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "easter_poncho": {
+      "display_scale_multiplier": 1.11583,
+      "visual_offset": [
+        -16.0,
+        2.5
+      ]
+    },
+    "easter_wizard": {
+      "display_scale_multiplier": 1.34259,
+      "visual_offset": [
+        -23.0,
+        2.5
+      ]
+    },
+    "egypt_gargantuar": {
+      "display_scale_multiplier": 2.10846,
+      "visual_offset": [
+        -28.9,
+        24.0
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "egypt_imp": {
+      "display_scale_multiplier": 0.79517,
+      "visual_offset": [
+        -0.5,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "eighties": {
+      "display_scale_multiplier": 1.17374,
+      "visual_offset": [
+        -14.7,
+        3.0
+      ]
+    },
+    "eighties_8bit": {
+      "display_scale_multiplier": 1.10748,
+      "visual_offset": [
+        -8.7,
+        2.5
+      ]
+    },
+    "eighties_8bit_armor1": {
+      "display_scale_multiplier": 1.40557,
+      "visual_offset": [
+        -9.1,
+        2.5
+      ]
+    },
+    "eighties_8bit_armor2": {
+      "display_scale_multiplier": 1.32484,
+      "visual_offset": [
+        -16.0,
+        2.5
+      ]
+    },
+    "eighties_arcade": {
+      "display_scale_multiplier": 1.34017,
+      "visual_offset": [
+        -7.3,
+        2.5
+      ]
+    },
+    "eighties_armor1": {
+      "display_scale_multiplier": 1.35624,
+      "visual_offset": [
+        -14.7,
+        3.0
+      ]
+    },
+    "eighties_armor2": {
+      "display_scale_multiplier": 1.26839,
+      "visual_offset": [
+        -16.1,
+        3.0
+      ]
+    },
+    "eighties_armor4": {
+      "display_scale_multiplier": 1.27203,
+      "visual_offset": [
+        -27.8,
+        3.0
+      ]
+    },
+    "eighties_boombox": {
+      "display_scale_multiplier": 1.29732,
+      "visual_offset": [
+        -26.2,
+        2.5
+      ]
+    },
+    "eighties_breakdancer": {
+      "display_scale_multiplier": 1.08887,
+      "visual_offset": [
+        -15.7,
+        2.5
+      ]
+    },
+    "eighties_flag": {
+      "display_scale_multiplier": 1.56152,
+      "visual_offset": [
+        -23.3,
+        3.0
+      ]
+    },
+    "eighties_flag_veteran": {
+      "display_scale_multiplier": 1.53504,
+      "visual_offset": [
+        -55.5,
+        3.0
+      ]
+    },
+    "eighties_gargantuar": {
+      "display_scale_multiplier": 2.45462,
+      "visual_offset": [
+        -36.7,
+        50.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "eighties_glitter": {
+      "display_scale_multiplier": 1.22562,
+      "visual_offset": [
+        -11.5,
+        2.5
+      ]
+    },
+    "eighties_imp": {
+      "display_scale_multiplier": 0.93488,
+      "visual_offset": [
+        -18.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "eighties_mc": {
+      "display_scale_multiplier": 1.2721,
+      "visual_offset": [
+        -9.6,
+        2.5
+      ]
+    },
+    "eighties_punk": {
+      "display_scale_multiplier": 1.31999,
+      "visual_offset": [
+        -8.8,
+        2.5
+      ]
+    },
+    "eighties_punk_veteran": {
+      "display_scale_multiplier": 1.66786,
+      "visual_offset": [
+        -5.2,
+        2.5
+      ]
+    },
+    "eighties_skunk": {
+      "display_scale_multiplier": 0.44707,
+      "visual_offset": [
+        2.4,
+        5.4
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "explorer": {
+      "display_scale_multiplier": 1.37546,
+      "visual_offset": [
+        -36.5,
+        3.1
+      ]
+    },
+    "explorer_veteran": {
+      "display_scale_multiplier": 1.69922,
+      "visual_offset": [
+        -39.2,
+        3.1
+      ]
+    },
+    "feastivus": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -7.9,
+        2.5
+      ]
+    },
+    "feastivus_armor1": {
+      "display_scale_multiplier": 1.36305,
+      "visual_offset": [
+        -8.2,
+        2.5
+      ]
+    },
+    "feastivus_armor2": {
+      "display_scale_multiplier": 1.27625,
+      "visual_offset": [
+        -14.9,
+        2.5
+      ]
+    },
+    "feastivus_camel_onehump": {
+      "display_scale_multiplier": 1.32795,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "feastivus_camel_segment": {
+      "display_scale_multiplier": 1.32795,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "feastivus_flag": {
+      "display_scale_multiplier": 1.622,
+      "visual_offset": [
+        -35.5,
+        2.5
+      ]
+    },
+    "feastivus_gargantuar": {
+      "display_scale_multiplier": 2.1064,
+      "visual_offset": [
+        -32.2,
+        30.4
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "feastivus_imp": {
+      "display_scale_multiplier": 0.72747,
+      "visual_offset": [
+        -13.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "feastivus_piano": {
+      "display_scale_multiplier": 1.39034,
+      "visual_offset": [
+        -9.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "feastivus_poncho": {
+      "display_scale_multiplier": 1.2045,
+      "visual_offset": [
+        -8.3,
+        2.5
+      ]
+    },
+    "feastivus_poncho_no_plate": {
+      "display_scale_multiplier": 1.2045,
+      "visual_offset": [
+        -8.3,
+        2.5
+      ]
+    },
+    "feastivus_poncho_plate": {
+      "display_scale_multiplier": 1.2045,
+      "visual_offset": [
+        -8.3,
+        2.5
+      ]
+    },
+    "feastivus_swashbuckler": {
+      "display_scale_multiplier": 1.38964,
+      "visual_offset": [
+        -9.2,
+        2.7
+      ]
+    },
+    "foodfight": {
+      "display_scale_multiplier": 1.06542,
+      "visual_offset": [
+        -10.2,
+        2.5
+      ]
+    },
+    "foodfight_armor1": {
+      "display_scale_multiplier": 1.36206,
+      "visual_offset": [
+        -10.2,
+        2.5
+      ]
+    },
+    "foodfight_armor2": {
+      "display_scale_multiplier": 1.27307,
+      "visual_offset": [
+        -15.4,
+        2.5
+      ]
+    },
+    "foodfight_chefster": {
+      "display_scale_multiplier": 1.45514,
+      "visual_offset": [
+        -12.0,
+        2.5
+      ]
+    },
+    "foodfight_flag": {
+      "display_scale_multiplier": 1.50773,
+      "visual_offset": [
+        -21.1,
+        2.5
+      ]
+    },
+    "foodfight_gobbler_king": {
+      "display_scale_multiplier": 1.12934,
+      "visual_offset": [
+        -8.5,
+        2.5
+      ]
+    },
+    "foodfight_turkey": {
+      "display_scale_multiplier": 0.39879,
+      "visual_offset": [
+        7.2,
+        2.8
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "football_mech": {
+      "display_scale_multiplier": 1.42318,
+      "visual_offset": [
+        -7.5,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "future": {
+      "display_scale_multiplier": 1.10191,
+      "visual_offset": [
+        -10.7,
+        2.5
+      ]
+    },
+    "future_armor1": {
+      "display_scale_multiplier": 1.45558,
+      "visual_offset": [
+        -11.0,
+        2.5
+      ]
+    },
+    "future_armor2": {
+      "display_scale_multiplier": 1.26784,
+      "visual_offset": [
+        -17.3,
+        2.5
+      ]
+    },
+    "future_armor4": {
+      "display_scale_multiplier": 1.32077,
+      "visual_offset": [
+        -27.7,
+        2.5
+      ]
+    },
+    "future_flag": {
+      "display_scale_multiplier": 1.48167,
+      "visual_offset": [
+        -26.0,
+        2.5
+      ]
+    },
+    "future_flag_veteran": {
+      "display_scale_multiplier": 1.51666,
+      "visual_offset": [
+        -56.5,
+        2.5
+      ]
+    },
+    "future_gargantuar": {
+      "display_scale_multiplier": 1.99847,
+      "visual_offset": [
+        -20.5,
+        21.8
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "future_imp": {
+      "display_scale_multiplier": 0.83662,
+      "visual_offset": [
+        0.8,
+        -1.5
+      ]
+    },
+    "future_infinut_shield": {
+      "display_scale_multiplier": 1.20232,
+      "shadow_visible": false
+    },
+    "future_jetpack": {
+      "display_scale_multiplier": 1.20674,
+      "height": 177.8,
+      "visual_offset": [
+        5.7,
+        -33.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "future_jetpack_disco": {
+      "display_scale_multiplier": 1.32753,
+      "height": 192.3,
+      "visual_offset": [
+        1.5,
+        -33.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "future_jetpack_veteran": {
+      "display_scale_multiplier": 1.43104,
+      "height": 204.7,
+      "visual_offset": [
+        -5.7,
+        -33.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "future_protector": {
+      "display_scale_multiplier": 1.69453,
+      "visual_offset": [
+        -0.5,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "future_protector_shield": {
+      "display_scale_multiplier": 1.43933,
+      "shadow_visible": false
+    },
+    "halloween": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -11.6,
+        2.5
+      ]
+    },
+    "halloween_armor1": {
+      "display_scale_multiplier": 1.51903,
+      "visual_offset": [
+        -15.5,
+        2.5
+      ]
+    },
+    "halloween_armor2": {
+      "display_scale_multiplier": 1.27625,
+      "visual_offset": [
+        -18.5,
+        2.5
+      ]
+    },
+    "halloween_flag": {
+      "display_scale_multiplier": 1.53466,
+      "visual_offset": [
+        -22.4,
+        3.1
+      ]
+    },
+    "halloween_gargantuar": {
+      "display_scale_multiplier": 2.37497,
+      "visual_offset": [
+        -31.9,
+        33.6
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "halloween_imp": {
+      "display_scale_multiplier": 0.98913,
+      "visual_offset": [
+        -11.9,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "holiday_gargantuar": {
+      "display_scale_multiplier": 2.1973,
+      "visual_offset": [
+        -31.3,
+        30.4
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "holiday_imp": {
+      "display_scale_multiplier": 0.82546,
+      "visual_offset": [
+        -13.6,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "iceage": {
+      "display_scale_multiplier": 1.11173,
+      "visual_offset": [
+        -7.0,
+        2.5
+      ]
+    },
+    "iceage_armor1": {
+      "display_scale_multiplier": 1.36136,
+      "visual_offset": [
+        -7.0,
+        2.5
+      ]
+    },
+    "iceage_armor2": {
+      "display_scale_multiplier": 1.2693,
+      "visual_offset": [
+        -7.5,
+        2.5
+      ]
+    },
+    "iceage_armor3": {
+      "display_scale_multiplier": 1.19084,
+      "visual_offset": [
+        -10.0,
+        2.5
+      ]
+    },
+    "iceage_armor4": {
+      "display_scale_multiplier": 1.4568,
+      "visual_offset": [
+        -13.5,
+        2.5
+      ]
+    },
+    "iceage_dodo": {
+      "display_scale_multiplier": 1.33212,
+      "visual_offset": [
+        -11.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "iceage_flag": {
+      "display_scale_multiplier": 1.54512,
+      "visual_offset": [
+        -36.6,
+        2.5
+      ]
+    },
+    "iceage_flag_veteran": {
+      "display_scale_multiplier": 1.47478,
+      "visual_offset": [
+        -41.3,
+        2.5
+      ]
+    },
+    "iceage_gargantuar": {
+      "display_scale_multiplier": 2.22039,
+      "visual_offset": [
+        5.4,
+        41.4
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "iceage_hunter": {
+      "display_scale_multiplier": 1.13429,
+      "visual_offset": [
+        -5.4,
+        12.8
+      ]
+    },
+    "iceage_hunter_veteran": {
+      "display_scale_multiplier": 1.35248,
+      "visual_offset": [
+        -9.1,
+        18.8
+      ]
+    },
+    "iceage_imp": {
+      "display_scale_multiplier": 0.81216,
+      "visual_offset": [
+        -15.7,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "iceage_troglobite": {
+      "display_scale_multiplier": 1.38474,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "iceage_troglobite_1block": {
+      "display_scale_multiplier": 1.38474,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "iceage_troglobite_2block": {
+      "display_scale_multiplier": 1.38474,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "iceage_troglobite_veteran": {
+      "display_scale_multiplier": 1.38474,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "iceage_weasel": {
+      "display_scale_multiplier": 0.31094,
+      "visual_offset": [
+        7.2,
+        2.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "iceage_weaselhoarder": {
+      "display_scale_multiplier": 1.25639,
+      "visual_offset": [
+        -5.9,
+        2.6
+      ]
+    },
+    "kongfu": {
+      "display_scale_multiplier": 1.16787,
+      "visual_offset": [
+        -9.0,
+        2.5
+      ]
+    },
+    "kongfu_armor1": {
+      "display_scale_multiplier": 1.36904,
+      "visual_offset": [
+        -9.0,
+        2.5
+      ]
+    },
+    "kongfu_armor2": {
+      "display_scale_multiplier": 1.37553,
+      "visual_offset": [
+        -18.3,
+        2.5
+      ]
+    },
+    "kongfu_armor3": {
+      "display_scale_multiplier": 1.42294,
+      "visual_offset": [
+        -9.6,
+        2.5
+      ]
+    },
+    "kongfu_armor4": {
+      "display_scale_multiplier": 1.40331,
+      "visual_offset": [
+        -14.8,
+        2.5
+      ]
+    },
+    "kongfu_bomb": {
+      "display_scale_multiplier": 1.13262,
+      "visual_offset": [
+        -19.5,
+        2.5
+      ]
+    },
+    "kongfu_boss_blade": {
+      "display_scale_multiplier": 1.72531,
+      "visual_offset": [
+        -34.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "kongfu_boss_chi": {
+      "display_scale_multiplier": 1.85221,
+      "visual_offset": [
+        -5.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "kongfu_boss_explode": {
+      "display_scale_multiplier": 1.86018,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "kongfu_bronze_chi": {
+      "display_scale_multiplier": 1.88588,
+      "visual_offset": [
+        -28.3,
+        37.4
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "kongfu_bronze_hook": {
+      "display_scale_multiplier": 1.59504,
+      "visual_offset": [
+        2.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "kongfu_bronze_statue": {
+      "display_scale_multiplier": 1.58742,
+      "visual_offset": [
+        -8.5,
+        3.7
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "kongfu_bronze_strong": {
+      "display_scale_multiplier": 1.815,
+      "visual_offset": [
+        -23.6,
+        28.9
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "kongfu_chi": {
+      "display_scale_multiplier": 1.11975,
+      "visual_offset": [
+        -19.1,
+        3.0
+      ]
+    },
+    "kongfu_drink": {
+      "display_scale_multiplier": 1.1643,
+      "visual_offset": [
+        -21.1,
+        2.5
+      ]
+    },
+    "kongfu_flag": {
+      "display_scale_multiplier": 1.39492,
+      "visual_offset": [
+        -22.9,
+        2.5
+      ]
+    },
+    "kongfu_flag_veteran": {
+      "display_scale_multiplier": 1.45767,
+      "visual_offset": [
+        -55.3,
+        2.5
+      ]
+    },
+    "kongfu_gong": {
+      "display_scale_multiplier": 1.18234,
+      "visual_offset": [
+        -22.0,
+        2.5
+      ]
+    },
+    "kongfu_hammer": {
+      "display_scale_multiplier": 1.05923,
+      "visual_offset": [
+        -22.7,
+        2.5
+      ]
+    },
+    "kongfu_rocket_imp": {
+      "display_scale_multiplier": 1.07219,
+      "visual_offset": [
+        -2.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "kongfu_torch": {
+      "display_scale_multiplier": 1.34565,
+      "visual_offset": [
+        -30.3,
+        2.5
+      ]
+    },
+    "lawn": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lawn_armor1": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lawn_armor2": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lawn_armor3": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lawn_armor4": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lawn_flag": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lawn_flag_veteran": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lawn_gargantuar": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lawn_imp": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lostcity": {
+      "display_scale_multiplier": 1.07972,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ]
+    },
+    "lostcity_armor1": {
+      "display_scale_multiplier": 1.36974,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ]
+    },
+    "lostcity_armor2": {
+      "display_scale_multiplier": 1.27016,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ]
+    },
+    "lostcity_armor4": {
+      "display_scale_multiplier": 1.42648,
+      "visual_offset": [
+        -22.9,
+        2.5
+      ]
+    },
+    "lostcity_bug": {
+      "display_scale_multiplier": 1.07972,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ]
+    },
+    "lostcity_bug_armor1": {
+      "display_scale_multiplier": 1.36974,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ]
+    },
+    "lostcity_bug_armor2": {
+      "display_scale_multiplier": 1.27016,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ]
+    },
+    "lostcity_bug_armor4": {
+      "display_scale_multiplier": 1.42648,
+      "visual_offset": [
+        -22.9,
+        2.5
+      ]
+    },
+    "lostcity_crystalskull": {
+      "display_scale_multiplier": 1.07883,
+      "visual_offset": [
+        -27.1,
+        2.5
+      ]
+    },
+    "lostcity_excavator": {
+      "display_scale_multiplier": 1.0793,
+      "visual_offset": [
+        -13.3,
+        2.6
+      ]
+    },
+    "lostcity_flag": {
+      "display_scale_multiplier": 1.51092,
+      "visual_offset": [
+        -18.3,
+        2.5
+      ]
+    },
+    "lostcity_flag_veteran": {
+      "display_scale_multiplier": 1.44556,
+      "visual_offset": [
+        -48.0,
+        2.5
+      ]
+    },
+    "lostcity_gargantuar": {
+      "display_scale_multiplier": 2.29775,
+      "visual_offset": [
+        -28.2,
+        38.0
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "lostcity_imp": {
+      "display_scale_multiplier": 0.84,
+      "visual_offset": [
+        -16.7,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "lostcity_impporter": {
+      "display_scale_multiplier": 1.30864,
+      "visual_offset": [
+        28.2,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ],
+      "shadow_offset": [
+        8.0,
+        0.0
+      ]
+    },
+    "lostcity_jane": {
+      "display_scale_multiplier": 1.73605,
+      "visual_offset": [
+        -16.2,
+        3.0
+      ]
+    },
+    "lostcity_lostpilot": {
+      "display_scale_multiplier": 1.07563,
+      "visual_offset": [
+        8.8,
+        2.5
+      ]
+    },
+    "lostcity_lostpilot_veteran": {
+      "display_scale_multiplier": 1.07563,
+      "visual_offset": [
+        8.8,
+        2.5
+      ]
+    },
+    "lostcity_relichunter": {
+      "display_scale_multiplier": 1.20957,
+      "visual_offset": [
+        -15.7,
+        3.0
+      ]
+    },
+    "lunar": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "lunar_armor1": {
+      "display_scale_multiplier": 1.35355,
+      "visual_offset": [
+        -9.6,
+        2.5
+      ]
+    },
+    "lunar_armor2": {
+      "display_scale_multiplier": 1.41668,
+      "visual_offset": [
+        -12.8,
+        2.5
+      ]
+    },
+    "lunar_camel_onehump": {
+      "display_scale_multiplier": 1.2915,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "lunar_camel_segment": {
+      "display_scale_multiplier": 1.2915,
+      "visual_offset": [
+        -0.2,
+        2.5
+      ]
+    },
+    "lunar_flag": {
+      "display_scale_multiplier": 1.51092,
+      "visual_offset": [
+        -22.9,
+        2.5
+      ]
+    },
+    "lunar_superfanimp": {
+      "display_scale_multiplier": 1.13611,
+      "visual_offset": [
+        -10.7,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "mech_cone": {
+      "display_scale_multiplier": 1.46449,
+      "visual_offset": [
+        -2.4,
+        3.0
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "modern_allstar": {
+      "display_scale_multiplier": 1.32247,
+      "visual_offset": [
+        -4.8,
+        6.0
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "modern_balloon": {
+      "display_scale_multiplier": 1.19413,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ]
+    },
+    "modern_moonflower_shield": {
+      "display_scale_multiplier": 1.20232,
+      "shadow_visible": false
+    },
+    "modern_newspaper": {
+      "display_scale_multiplier": 1.09936,
+      "visual_offset": [
+        -20.9,
+        2.5
+      ]
+    },
+    "modern_superfanimp": {
+      "display_scale_multiplier": 1.13611,
+      "visual_offset": [
+        -10.7,
+        3.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "monk": {
+      "display_scale_multiplier": 1.06383,
+      "visual_offset": [
+        -7.4,
+        2.5
+      ]
+    },
+    "monk_armor1": {
+      "display_scale_multiplier": 1.36667,
+      "visual_offset": [
+        -7.5,
+        2.5
+      ]
+    },
+    "monk_armor2": {
+      "display_scale_multiplier": 1.37316,
+      "visual_offset": [
+        -17.3,
+        2.5
+      ]
+    },
+    "monk_armor3": {
+      "display_scale_multiplier": 1.42057,
+      "visual_offset": [
+        -8.6,
+        2.5
+      ]
+    },
+    "monk_armor4": {
+      "display_scale_multiplier": 1.40093,
+      "visual_offset": [
+        -13.8,
+        2.5
+      ]
+    },
+    "monk_blade": {
+      "display_scale_multiplier": 1.15557,
+      "visual_offset": [
+        -8.8,
+        2.5
+      ]
+    },
+    "monk_drink": {
+      "display_scale_multiplier": 1.23109,
+      "visual_offset": [
+        -11.8,
+        2.5
+      ]
+    },
+    "monk_drink_veteran": {
+      "display_scale_multiplier": 1.23109,
+      "visual_offset": [
+        -15.4,
+        2.5
+      ]
+    },
+    "monk_flag": {
+      "display_scale_multiplier": 1.39254,
+      "visual_offset": [
+        -21.9,
+        2.5
+      ]
+    },
+    "monk_flag_veteran": {
+      "display_scale_multiplier": 1.45528,
+      "visual_offset": [
+        -54.3,
+        2.5
+      ]
+    },
+    "monk_imp": {
+      "display_scale_multiplier": 0.73111,
+      "visual_offset": [
+        -10.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "monk_nunchaku": {
+      "display_scale_multiplier": 1.10084,
+      "visual_offset": [
+        -10.0,
+        2.5
+      ]
+    },
+    "monk_torch": {
+      "display_scale_multiplier": 1.73133,
+      "visual_offset": [
+        -2.2,
+        43.4
+      ]
+    },
+    "mummy": {
+      "display_scale_multiplier": 1.14037,
+      "visual_offset": [
+        -9.8,
+        2.5
+      ]
+    },
+    "mummy_armor1": {
+      "display_scale_multiplier": 1.38182,
+      "visual_offset": [
+        -9.8,
+        2.5
+      ]
+    },
+    "mummy_armor2": {
+      "display_scale_multiplier": 1.28658,
+      "visual_offset": [
+        -9.8,
+        2.5
+      ]
+    },
+    "mummy_armor4": {
+      "display_scale_multiplier": 1.36872,
+      "visual_offset": [
+        -13.5,
+        2.5
+      ]
+    },
+    "mummy_flag": {
+      "display_scale_multiplier": 1.44884,
+      "visual_offset": [
+        -26.6,
+        2.5
+      ]
+    },
+    "mummy_flag_veteran": {
+      "display_scale_multiplier": 1.50354,
+      "visual_offset": [
+        -58.9,
+        2.5
+      ]
+    },
+    "newspaper_veteran": {
+      "display_scale_multiplier": 1.15392,
+      "visual_offset": [
+        -32.0,
+        2.5
+      ]
+    },
+    "pam_iceage_weasel": {
+      "visual_offset": [
+        0.0,
+        2.0
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "pelican": {
+      "display_scale_multiplier": 1.97424,
+      "height": 262.6,
+      "visual_offset": [
+        -41.8,
+        -25.7
+      ]
+    },
+    "pharaoh": {
+      "display_scale_multiplier": 1.49558,
+      "visual_offset": [
+        -18.6,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "pharaoh_inner": {
+      "display_scale_multiplier": 1.32238,
+      "visual_offset": [
+        -9.9,
+        2.5
+      ]
+    },
+    "pharaoh_weak": {
+      "display_scale_multiplier": 1.49594,
+      "visual_offset": [
+        -18.6,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "piano": {
+      "display_scale_multiplier": 1.39034,
+      "visual_offset": [
+        -7.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "pirate": {
+      "display_scale_multiplier": 1.07728,
+      "visual_offset": [
+        -13.2,
+        3.1
+      ]
+    },
+    "pirate_armor1": {
+      "display_scale_multiplier": 1.37537,
+      "visual_offset": [
+        -13.2,
+        3.1
+      ]
+    },
+    "pirate_armor2": {
+      "display_scale_multiplier": 1.35458,
+      "visual_offset": [
+        -13.9,
+        3.1
+      ]
+    },
+    "pirate_armor4": {
+      "display_scale_multiplier": 1.23052,
+      "visual_offset": [
+        -23.3,
+        3.1
+      ]
+    },
+    "pirate_barrel": {
+      "display_scale_multiplier": 0.8179,
+      "visual_offset": [
+        0.0,
+        2.5
+      ]
+    },
+    "pirate_captain": {
+      "display_scale_multiplier": 1.31832,
+      "visual_offset": [
+        -15.4,
+        2.5
+      ]
+    },
+    "pirate_captain_parrot": {
+      "display_scale_multiplier": 0.36491,
+      "height": 75.8,
+      "visual_offset": [
+        0.0,
+        -32.0
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "pirate_flag": {
+      "display_scale_multiplier": 1.34004,
+      "visual_offset": [
+        -31.0,
+        3.1
+      ]
+    },
+    "pirate_flag_veteran": {
+      "display_scale_multiplier": 1.38183,
+      "visual_offset": [
+        -60.8,
+        3.1
+      ]
+    },
+    "pirate_gargantuar": {
+      "display_scale_multiplier": 1.96132,
+      "visual_offset": [
+        -29.7,
+        15.7
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "pirate_imp": {
+      "display_scale_multiplier": 0.72633,
+      "visual_offset": [
+        -14.6,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "poncho": {
+      "display_scale_multiplier": 1.11583,
+      "visual_offset": [
+        -16.0,
+        2.5
+      ]
+    },
+    "poncho_no_plate": {
+      "display_scale_multiplier": 1.11583,
+      "visual_offset": [
+        -16.0,
+        2.5
+      ]
+    },
+    "poncho_plate": {
+      "display_scale_multiplier": 1.11583,
+      "visual_offset": [
+        -16.0,
+        2.5
+      ]
+    },
+    "prospector": {
+      "display_scale_multiplier": 1.15245,
+      "visual_offset": [
+        -9.0,
+        2.5
+      ]
+    },
+    "ra": {
+      "display_scale_multiplier": 1.11152,
+      "visual_offset": [
+        -34.6,
+        2.5
+      ]
+    },
+    "seagull": {
+      "display_scale_multiplier": 1.56371,
+      "height": 212.3,
+      "visual_offset": [
+        2.9,
+        -24.7
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "sky": {
+      "display_scale_multiplier": 1.19984,
+      "height": 160.9,
+      "visual_offset": [
+        -6.3,
+        -16.9
+      ]
+    },
+    "sky_airraid_arbiterx": {
+      "display_scale_multiplier": 1.53313,
+      "height": 215.0,
+      "visual_offset": [
+        39.1,
+        -31.0
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "sky_airraid_twin": {
+      "display_scale_multiplier": 1.28161,
+      "height": 184.5,
+      "visual_offset": [
+        3.9,
+        -30.7
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "sky_arbiterx": {
+      "display_scale_multiplier": 1.53313,
+      "height": 215.0,
+      "visual_offset": [
+        39.1,
+        -31.0
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "sky_armor1": {
+      "display_scale_multiplier": 1.51921,
+      "height": 199.2,
+      "visual_offset": [
+        -6.3,
+        -16.9
+      ]
+    },
+    "sky_armor2": {
+      "display_scale_multiplier": 1.37312,
+      "height": 181.7,
+      "visual_offset": [
+        -6.3,
+        -16.9
+      ]
+    },
+    "sky_battery": {
+      "display_scale_multiplier": 1.12601,
+      "visual_offset": [
+        0.0,
+        0.4
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "sky_battery_lower": {
+      "display_scale_multiplier": 2.2839,
+      "height": 279.2,
+      "visual_offset": [
+        -3.1,
+        -5.1
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "sky_battleplane": {
+      "display_scale_multiplier": 1.18824,
+      "height": 154.2,
+      "visual_offset": [
+        1.4,
+        -11.6
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "sky_drone": {
+      "display_scale_multiplier": 0.47365,
+      "height": 79.7,
+      "visual_offset": [
+        -3.5,
+        -22.9
+      ]
+    },
+    "sky_dronemaker": {
+      "display_scale_multiplier": 1.80425,
+      "visual_offset": [
+        83.1,
+        8.4
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ],
+      "shadow_offset": [
+        85.0,
+        0.0
+      ]
+    },
+    "sky_dropship": {
+      "display_scale_multiplier": 1.99907,
+      "height": 263.9,
+      "visual_offset": [
+        0.0,
+        -24.0
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "sky_electric": {
+      "display_scale_multiplier": 1.29657,
+      "height": 172.5,
+      "visual_offset": [
+        -18.5,
+        -16.9
+      ]
+    },
+    "sky_flag": {
+      "display_scale_multiplier": 1.58493,
+      "height": 207.1,
+      "visual_offset": [
+        -1.4,
+        -16.9
+      ]
+    },
+    "sky_gargantuar": {
+      "display_scale_multiplier": 1.97252,
+      "visual_offset": [
+        -17.2,
+        3.4
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "sky_gargantuar_armor2_thrower": {
+      "display_scale_multiplier": 2.22913,
+      "visual_offset": [
+        -31.5,
+        3.4
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "sky_imp": {
+      "display_scale_multiplier": 0.81417,
+      "visual_offset": [
+        -5.8,
+        3.1
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "sky_twin": {
+      "display_scale_multiplier": 1.18836,
+      "height": 158.0,
+      "visual_offset": [
+        0.3,
+        -15.4
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "sky_twin_lower": {
+      "display_scale_multiplier": 1.18836,
+      "height": 158.0,
+      "visual_offset": [
+        0.3,
+        -15.4
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "sky_twin_upper": {
+      "display_scale_multiplier": 1.18836,
+      "height": 158.0,
+      "visual_offset": [
+        14.1,
+        -15.4
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "sky_unarmed": {
+      "display_scale_multiplier": 1.19984,
+      "height": 160.9,
+      "visual_offset": [
+        -2.1,
+        -16.9
+      ]
+    },
+    "sky_unarmed_flag": {
+      "display_scale_multiplier": 1.64487,
+      "height": 214.3,
+      "visual_offset": [
+        -24.0,
+        -16.9
+      ]
+    },
+    "sportzball": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "sportzball_armor1": {
+      "display_scale_multiplier": 1.36305,
+      "visual_offset": [
+        -9.4,
+        2.5
+      ]
+    },
+    "sportzball_armor2": {
+      "display_scale_multiplier": 1.37275,
+      "visual_offset": [
+        -9.7,
+        2.5
+      ]
+    },
+    "sportzball_balloon": {
+      "display_scale_multiplier": 1.19413,
+      "visual_offset": [
+        -10.4,
+        2.5
+      ]
+    },
+    "sportzball_flag": {
+      "display_scale_multiplier": 1.51092,
+      "visual_offset": [
+        -21.9,
+        2.5
+      ]
+    },
+    "sportzball_gargantuar": {
+      "display_scale_multiplier": 2.45273,
+      "visual_offset": [
+        -41.1,
+        42.2
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "sportzball_imp": {
+      "display_scale_multiplier": 0.93775,
+      "visual_offset": [
+        4.6,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "sportzball_wizard": {
+      "display_scale_multiplier": 1.37848,
+      "visual_offset": [
+        -24.9,
+        2.5
+      ]
+    },
+    "stpatrick": {
+      "display_scale_multiplier": 1.03584,
+      "visual_offset": [
+        -11.0,
+        2.5
+      ]
+    },
+    "stpatrick_armor1": {
+      "display_scale_multiplier": 1.36257,
+      "visual_offset": [
+        -11.0,
+        2.5
+      ]
+    },
+    "stpatrick_armor2": {
+      "display_scale_multiplier": 1.27625,
+      "visual_offset": [
+        -16.4,
+        2.5
+      ]
+    },
+    "stpatrick_dodo": {
+      "display_scale_multiplier": 1.25828,
+      "visual_offset": [
+        -1.1,
+        2.5
+      ]
+    },
+    "stpatrick_flag": {
+      "display_scale_multiplier": 1.51092,
+      "visual_offset": [
+        -22.1,
+        2.5
+      ]
+    },
+    "stpatrick_imp": {
+      "display_scale_multiplier": 0.8973,
+      "visual_offset": [
+        -12.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "summer_armor1": {
+      "display_scale_multiplier": 1.36788,
+      "visual_offset": [
+        -25.9,
+        2.5
+      ]
+    },
+    "summer_armor2": {
+      "display_scale_multiplier": 1.31075,
+      "visual_offset": [
+        -25.9,
+        2.5
+      ]
+    },
+    "summer_basic": {
+      "display_scale_multiplier": 1.13217,
+      "visual_offset": [
+        -25.9,
+        2.5
+      ]
+    },
+    "summer_bug": {
+      "display_scale_multiplier": 1.13217,
+      "visual_offset": [
+        -25.9,
+        2.5
+      ]
+    },
+    "summer_bug_armor1": {
+      "display_scale_multiplier": 1.36788,
+      "visual_offset": [
+        -25.9,
+        2.5
+      ]
+    },
+    "summer_bug_armor2": {
+      "display_scale_multiplier": 1.31075,
+      "visual_offset": [
+        -25.9,
+        2.5
+      ]
+    },
+    "summer_flag": {
+      "display_scale_multiplier": 1.53028,
+      "visual_offset": [
+        -25.9,
+        2.5
+      ]
+    },
+    "summer_gargantuar": {
+      "display_scale_multiplier": 2.54415,
+      "visual_offset": [
+        -32.2,
+        43.3
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "summer_imp": {
+      "display_scale_multiplier": 1.05946,
+      "visual_offset": [
+        1.5,
+        2.8
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "supernova_gargantuar": {
+      "display_scale_multiplier": 1.70953,
+      "visual_offset": [
+        -22.1,
+        2.5
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "swashbuckler": {
+      "display_scale_multiplier": 1.28249,
+      "visual_offset": [
+        -19.1,
+        2.5
+      ]
+    },
+    "tomb_raiser": {
+      "display_scale_multiplier": 1.17133,
+      "visual_offset": [
+        -19.5,
+        2.5
+      ]
+    },
+    "treasureyeti": {
+      "display_scale_multiplier": 1.32967,
+      "visual_offset": [
+        -6.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.54,
+        0.38
+      ]
+    },
+    "turkeypult_big_turkey": {
+      "display_scale_multiplier": 0.92707,
+      "visual_offset": [
+        10.4,
+        3.1
+      ]
+    },
+    "turkeypult_turkey": {
+      "display_scale_multiplier": 0.48602,
+      "visual_offset": [
+        8.7,
+        3.0
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "tutorial": {
+      "display_scale_multiplier": 1.06517,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "tutorial_armor1": {
+      "display_scale_multiplier": 1.36305,
+      "visual_offset": [
+        -9.4,
+        2.5
+      ]
+    },
+    "tutorial_armor2": {
+      "display_scale_multiplier": 1.27625,
+      "visual_offset": [
+        -16.1,
+        2.5
+      ]
+    },
+    "tutorial_armor4": {
+      "display_scale_multiplier": 1.25418,
+      "visual_offset": [
+        -21.9,
+        2.5
+      ]
+    },
+    "tutorial_flag": {
+      "display_scale_multiplier": 1.51092,
+      "visual_offset": [
+        -21.9,
+        2.5
+      ]
+    },
+    "tutorial_flag_veteran": {
+      "display_scale_multiplier": 1.39591,
+      "visual_offset": [
+        -56.1,
+        2.5
+      ]
+    },
+    "tutorial_gargantuar": {
+      "display_scale_multiplier": 2.16032,
+      "visual_offset": [
+        -36.2,
+        36.9
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "tutorial_imp": {
+      "display_scale_multiplier": 0.72747,
+      "visual_offset": [
+        -12.3,
+        2.5
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "valentines": {
+      "display_scale_multiplier": 1.08338,
+      "visual_offset": [
+        -9.2,
+        2.5
+      ]
+    },
+    "valentines_armor1": {
+      "display_scale_multiplier": 1.36305,
+      "visual_offset": [
+        -9.4,
+        2.5
+      ]
+    },
+    "valentines_armor2": {
+      "display_scale_multiplier": 1.27625,
+      "visual_offset": [
+        -16.1,
+        2.5
+      ]
+    },
+    "valentines_flag": {
+      "display_scale_multiplier": 1.6196,
+      "visual_offset": [
+        -39.6,
+        2.5
+      ]
+    },
+    "valentines_gargantuar": {
+      "display_scale_multiplier": 2.21861,
+      "visual_offset": [
+        -35.9,
+        37.9
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "valentines_imp": {
+      "display_scale_multiplier": 0.7802,
+      "visual_offset": [
+        -19.4,
+        2.5
+      ],
+      "shadow_scale": [
+        0.34,
+        0.27
+      ]
+    },
+    "vase_gargantuar": {
+      "display_scale_multiplier": 2.16032,
+      "visual_offset": [
+        -36.2,
+        36.9
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "west_bull": {
+      "display_scale_multiplier": 1.24811,
+      "visual_offset": [
+        -8.9,
+        4.0
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "west_bull_veteran": {
+      "display_scale_multiplier": 1.24811,
+      "visual_offset": [
+        -14.1,
+        4.0
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "west_bullrider": {
+      "display_scale_multiplier": 0.80845,
+      "visual_offset": [
+        -12.3,
+        2.8
+      ],
+      "shadow_scale": [
+        0.26,
+        0.21
+      ]
+    },
+    "zomboni": {
+      "display_scale_multiplier": 1.73335,
+      "visual_offset": [
+        0.0,
+        36.2
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    },
+    "zombossmech_beach": {
+      "display_scale_multiplier": 2.00661,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_beach2": {
+      "display_scale_multiplier": 2.00661,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_cowboy": {
+      "display_scale_multiplier": 2.35849,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_cowboy2": {
+      "display_scale_multiplier": 2.35849,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_dark": {
+      "display_scale_multiplier": 1.9506,
+      "height": 252.1,
+      "visual_offset": [
+        0.0,
+        -18.0
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_dark2": {
+      "display_scale_multiplier": 1.9506,
+      "height": 252.1,
+      "visual_offset": [
+        0.0,
+        -18.0
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_dino": {
+      "display_scale_multiplier": 2.05312,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_dino2": {
+      "display_scale_multiplier": 2.05312,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_egypt": {
+      "display_scale_multiplier": 2.22881,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_egypt2": {
+      "display_scale_multiplier": 2.22881,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_eighties": {
+      "display_scale_multiplier": 1.16853,
+      "visual_offset": [
+        -13.8,
+        8.5
+      ]
+    },
+    "zombossmech_eighties2": {
+      "display_scale_multiplier": 1.16853,
+      "visual_offset": [
+        -13.8,
+        8.5
+      ]
+    },
+    "zombossmech_future": {
+      "display_scale_multiplier": 2.34329,
+      "visual_offset": [
+        0.0,
+        2.9
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_future2": {
+      "display_scale_multiplier": 2.34329,
+      "visual_offset": [
+        0.0,
+        2.9
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_iceage": {
+      "display_scale_multiplier": 2.33743,
+      "height": 288.5,
+      "visual_offset": [
+        0.0,
+        -8.0
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_iceage2": {
+      "display_scale_multiplier": 2.33743,
+      "height": 288.5,
+      "visual_offset": [
+        0.0,
+        -8.0
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_lostcity": {
+      "display_scale_multiplier": 2.63019,
+      "height": 323.6,
+      "visual_offset": [
+        0.0,
+        -8.0
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_lostcity2": {
+      "display_scale_multiplier": 2.63019,
+      "height": 323.6,
+      "visual_offset": [
+        0.0,
+        -8.0
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_modern1": {
+      "display_scale_multiplier": 2.50496,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_pirate": {
+      "display_scale_multiplier": 2.41354,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_pirate2": {
+      "display_scale_multiplier": 2.41354,
+      "visual_offset": [
+        0.0,
+        2.5
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zombossmech_sky": {
+      "display_scale_multiplier": 2.28352,
+      "height": 292.0,
+      "visual_offset": [
+        0.0,
+        -18.0
+      ],
+      "shadow_scale": [
+        0.95,
+        0.55
+      ]
+    },
+    "zoybean": {
+      "display_scale_multiplier": 1.07914,
+      "visual_offset": [
+        -10.2,
+        2.5
+      ]
+    },
+    "zoybean_armor1": {
+      "display_scale_multiplier": 1.49135,
+      "visual_offset": [
+        -11.3,
+        2.5
+      ]
+    },
+    "zoybean_armor2": {
+      "display_scale_multiplier": 1.30376,
+      "visual_offset": [
+        -10.2,
+        2.5
+      ]
+    },
+    "zoybean_gargantuar": {
+      "display_scale_multiplier": 1.98816,
+      "visual_offset": [
+        -19.2,
+        55.8
+      ],
+      "shadow_scale": [
+        0.68,
+        0.45
+      ]
+    }
+  }
 }

@@ -70,9 +70,12 @@ func _layout_player() -> void:
 	if not is_instance_valid(player):
 		return
 	var fit := minf(size.x / 240.0, size.y / 220.0)
-	var zoom := float(definition.display_scale) * _preview_scale * fit
+	var base_scale := maxf(0.0001, float(definition.get("display_scale", 1.0)))
+	var zoom := base_scale * _preview_scale * fit
+	var offset: Array = definition.get("visual_offset", [0.0, 0.0])
+	var factor := zoom / base_scale
 	player.scale = Vector2.ONE * zoom
-	player.position = Vector2(size.x * 0.5, size.y * 0.82) - player.animation_asset.origin * zoom
+	player.position = Vector2(size.x * 0.5, size.y * 0.82) - player.animation_asset.origin * zoom + Vector2(float(offset[0]), float(offset[1])) * factor
 
 func _on_clip_finished(_clip: String) -> void:
 	play_clip(str(definition.get("idle_clip", player.animation_asset.default_clip)))

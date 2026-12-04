@@ -82,7 +82,7 @@ def main():
                 'hidden_sprite_prefixes = PackedStringArray("custom_", "_custom")\n'
                 'hidden_sprite_names = PackedStringArray("butter", "ground_swatch", "ground_swatch_plane")\n', encoding="utf-8")
             definition = {"title": title, "animation": resource(animation), "display_scale": 0.7,
-                          "health": 150, "height": 100, "idle_clip": default_clip,
+                          "health": 300 if group == "zombies" else 150, "height": 100, "idle_clip": default_clip,
                           "animation_test": True, "animation_format": "pam", "source_name": source.name}
             if group == "plants":
                 definition.update(cost=0, recharge=0.1, behavior="display")

@@ -29,9 +29,13 @@ func _ready() -> void:
 	if request != null or map_level_id.is_empty():
 		map_level_id = str(level_data.id)
 	hud.build(plant_data, str(level_data.title), deck)
-	hud.build_powerups(powerups.definitions, powerups.order)
-	hud.plant_selected.connect(select_plant)
-	hud.shovel_selected.connect(func(): set_shovel(not shovel))
+	hud.build_powerups(powerups.definitions, powerups.order, Rect2(1080, 742, 334, 96), powerups.mint_order)
+	hud.plant_selected.connect(func(kind: String):
+		hud.close_mint_picker()
+		select_plant(kind))
+	hud.shovel_selected.connect(func():
+		hud.close_mint_picker()
+		set_shovel(not shovel))
 	hud.powerup_selected.connect(select_powerup)
 	hud.start_requested.connect(start_level)
 	hud.pause_requested.connect(toggle_pause)
@@ -84,6 +88,7 @@ func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_RIGHT:
 		if _map_return_pending or scene_transition.busy:
 			return
+		hud.close_mint_picker()
 		cancel_selection()
 		_update_hover()
 		hud.refresh(self)
@@ -94,6 +99,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		var at: Vector2 = get_canvas_transform().affine_inverse() * event.position
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			if event.pressed:
+				hud.close_mint_picker()
 				if powerups != null and not powerups.selected.is_empty():
 					begin_powerup_stroke(at)
 				elif not collect_sun_at(at):
@@ -106,14 +112,36 @@ func _unhandled_input(event: InputEvent) -> void:
 			update_powerup_stroke(at)
 	elif event is InputEventKey and event.pressed and not event.echo:
 		match event.keycode:
-			KEY_1: select_slot(0)
-			KEY_2: select_slot(1)
-			KEY_3: select_slot(2)
-			KEY_S: set_shovel(not shovel)
-			KEY_Q: select_powerup("zap")
-			KEY_W: select_powerup("toss")
-			KEY_E: select_powerup("flame")
-			KEY_R: select_powerup("snow")
+			KEY_1:
+				hud.close_mint_picker()
+				select_slot(0)
+			KEY_2:
+				hud.close_mint_picker()
+				select_slot(1)
+			KEY_3:
+				hud.close_mint_picker()
+				select_slot(2)
+			KEY_S:
+				hud.close_mint_picker()
+				set_shovel(not shovel)
+			KEY_Q:
+				hud.close_mint_picker()
+				select_powerup("zap")
+			KEY_W:
+				hud.close_mint_picker()
+				select_powerup("toss")
+			KEY_E:
+				hud.close_mint_picker()
+				select_powerup("flame")
+			KEY_R:
+				hud.close_mint_picker()
+				select_powerup("snow")
+			KEY_T:
+				hud.close_mint_picker()
+				select_powerup(powerups.equipped_mint if powerups != null else "mint")
+			KEY_Y:
+				hud.toggle_mint_picker()
+			KEY_H: toggle_show_health()
 			KEY_SPACE:
 				if phase == Phase.READY: start_level()
 				else: toggle_pause()
@@ -122,6 +150,11 @@ func _unhandled_input(event: InputEvent) -> void:
 func select_slot(index: int) -> void:
 	if index >= 0 and index < deck.size():
 		select_plant(deck[index])
+
+func reset_level() -> void:
+	if is_instance_valid(hud):
+		hud.close_mint_picker()
+	super.reset_level()
 
 func return_to_map() -> void:
 	if scene_transition.busy:

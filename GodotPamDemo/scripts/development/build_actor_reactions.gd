@@ -42,6 +42,22 @@ func inventory(definition: Dictionary) -> Dictionary:
 		rig_cache[rig_path] = {"primary_source": rig_path, "source_armature": primary.get("source_armature", ""), "clips": evidence}
 	return rig_cache[rig_path]
 
+func _has_gameplay_events(events: Variant) -> bool:
+	if events is Dictionary:
+		for frame_events in events.values():
+			if frame_events is Array:
+				for item in frame_events:
+					if item is Dictionary:
+						if str(item.get("type", "")) == "soundEvent":
+							continue
+						var ev_name := str(item.get("name", ""))
+						if ev_name.to_lower() not in ["idle", "switchingfalse"]:
+							return true
+		return false
+	if events is Array:
+		return not events.is_empty()
+	return false
+
 func choose_reaction(definition: Dictionary) -> Dictionary:
 	var evidence := inventory(definition)
 	var clips: Dictionary = evidence.clips
@@ -63,7 +79,7 @@ func choose_reaction(definition: Dictionary) -> Dictionary:
 				break
 	# Hit is present on the shield and both Arbiter X bodies. Source Shock,
 	# Murkadamia's Damage0/1 state transitions, and Broken armor are not Hit.
-	var hit := "Hit" if clips.has("Hit") and int(clips.Hit.frames) > 1 and clips.Hit.events.is_empty() else ""
+	var hit := "Hit" if clips.has("Hit") and int(clips.Hit.frames) > 1 and not _has_gameplay_events(clips.Hit.events) else ""
 	var selected: Dictionary = {}
 	for clip in by_idle.values() + [hit, death]:
 		if not str(clip).is_empty():

@@ -69,10 +69,16 @@ func _add_plant(kind: String, cell: Vector2i) -> void:
 	plant.position = world.grid.foot(cell)
 	world.actors.add_child(plant)
 	plant.configure(kind, cell, world.plant_data[kind])
+	plant.set_show_health(world.show_health)
 	plant.shot_requested.connect(world._shoot)
 	plant.sun_requested.connect(world._produce_sun)
+	plant.instant_triggered.connect(world.combat._on_plant_instant_triggered)
+	plant.bitten.connect(world.combat._on_plant_bitten)
+	plant.chew_finished.connect(world.combat._on_plant_chew_finished)
+	plant.squash_landed.connect(world.combat._on_plant_squash_landed)
 	plant.died.connect(func(unit):
 		world.plants.erase(Vector2i(unit.column, unit.row))
+		world.combat._on_plant_died(unit)
 		if not unit.is_queued_for_deletion():
 			world.dying_plants.append(unit))
 	world.plants[cell] = plant

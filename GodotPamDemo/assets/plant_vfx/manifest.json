@@ -1,0 +1,4092 @@
+{
+  "prj_pea": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -32.2,
+      -29.4,
+      64.4,
+      58.8
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "pea0",
+    "texture": "res://assets/plant_vfx/textures/83c57c9fd70021c7.png"
+  },
+  "par_pea": {
+    "actor": "res://assets/plant_vfx/actors/par_pea.json",
+    "default_clip": "Play",
+    "bounds": [
+      -210.88191,
+      -93.66185,
+      245.94299,
+      174.06222
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 8,
+        "duration": 0.26667
+      },
+      "Play1": {
+        "frames": 8,
+        "duration": 0.26667
+      },
+      "Play2": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/plant_vfx/textures/83c57c9fd70021c7.png"
+  },
+  "prj_pea_fire_yellow": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_fire_yellow.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -155.545,
+      -75.6,
+      232.52,
+      158.96
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 5,
+        "duration": 0.20833
+      }
+    },
+    "armature": "YellowPeaPrj",
+    "texture": "res://assets/plant_vfx/textures/7cf98b2a5973020a.png"
+  },
+  "par_pea_fire_yellow": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_fire_yellow.json",
+    "default_clip": "Play",
+    "bounds": [
+      -120.95537,
+      -109.32421,
+      238.01532,
+      177.93571
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 10,
+        "duration": 0.33333
+      }
+    },
+    "armature": "YellowParticle",
+    "texture": "res://assets/plant_vfx/textures/7cf98b2a5973020a.png"
+  },
+  "prj_pea_fire_blue": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_fire_blue.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -155.545,
+      -75.6,
+      232.52,
+      158.96
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 5,
+        "duration": 0.20833
+      }
+    },
+    "armature": "BluePeaPrj",
+    "texture": "res://assets/plant_vfx/textures/7cf98b2a5973020a.png"
+  },
+  "par_pea_fire_blue": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_fire_blue.json",
+    "default_clip": "Play",
+    "bounds": [
+      -121.54437,
+      -104.93382,
+      239.1746,
+      173.83092
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 10,
+        "duration": 0.33333
+      }
+    },
+    "armature": "BlueParticle",
+    "texture": "res://assets/plant_vfx/textures/7cf98b2a5973020a.png"
+  },
+  "prj_pea_snow": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_snow.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -161.0141,
+      -28.5,
+      192.1641,
+      56
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 20,
+        "duration": 0.83333
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/dafd7ad7eb783d4a0253b21914327c3d638d38f38fafe28b20318bf1e9871b72.png"
+  },
+  "par_pea_snow": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_snow.json",
+    "default_clip": "Play",
+    "bounds": [
+      -78.55972,
+      -45.00732,
+      120.53674,
+      81.2796
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 7,
+        "duration": 0.23333
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/actor_library/textures/dafd7ad7eb783d4a0253b21914327c3d638d38f38fafe28b20318bf1e9871b72.png"
+  },
+  "prj_pea_primal": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_primal.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -52,
+      -46,
+      104,
+      92
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/9f8ffd831aa780876154da1c6f8bf866801266ab872d515099bbd0c7f727742e.png"
+  },
+  "par_pea_primal": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_primal.json",
+    "default_clip": "Play",
+    "bounds": [
+      -166.72507,
+      -85.51567,
+      180.70641,
+      168.27277
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 16,
+        "duration": 0.53333
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/actor_library/textures/9f8ffd831aa780876154da1c6f8bf866801266ab872d515099bbd0c7f727742e.png"
+  },
+  "prj_pea_primal_fire": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_primal_fire.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -182.73426,
+      -137.79522,
+      331.25858,
+      275.59044
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 20,
+        "duration": 0.83333
+      }
+    },
+    "armature": "prj0_yellow",
+    "texture": "res://assets/actor_library/textures/9f8ffd831aa780876154da1c6f8bf866801266ab872d515099bbd0c7f727742e.png"
+  },
+  "prj_pea_goo": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_goo.json",
+    "default_clip": "i",
+    "bounds": [
+      -110.11186,
+      -36.12177,
+      143.97586,
+      70.97177
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 12,
+        "duration": 0.4
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/2751b180922487cee00c4ccbba567425ed3845873e4aed71625d2e2248d30dbd.png"
+  },
+  "par_pea_goo": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_goo.json",
+    "default_clip": "Play",
+    "bounds": [
+      -210.73284,
+      -93.09776,
+      241.03157,
+      172.40114
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 8,
+        "duration": 0.33333
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/2751b180922487cee00c4ccbba567425ed3845873e4aed71625d2e2248d30dbd.png"
+  },
+  "prj_pea_shadow": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_shadow.json",
+    "default_clip": "i",
+    "bounds": [
+      -91.4684,
+      -20.5,
+      111.9684,
+      41
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 7,
+        "duration": 0.23333
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/7d480b1760f2e62db3567d5c14076f4a99be40b6761f08cb1a95d78be16c0f95.png"
+  },
+  "par_pea_shadow": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_shadow.json",
+    "default_clip": "Play",
+    "bounds": [
+      -98.53489,
+      -100.3233,
+      165.358,
+      138.74943
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/7d480b1760f2e62db3567d5c14076f4a99be40b6761f08cb1a95d78be16c0f95.png"
+  },
+  "prj_pea_electric": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_electric.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -89.45153,
+      -69.59798,
+      172.5201,
+      146.3216
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 40,
+        "duration": 1.33333
+      }
+    },
+    "armature": "ProjectileBig",
+    "texture": "res://assets/actor_library/textures/9a8761bba66bdfc38e1399b3330b1672c82b1b2d9420f4f7b459840d3f427707.png"
+  },
+  "prj_pea_electric_small": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_electric_small.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -17.25856,
+      -16.42076,
+      34.40322,
+      32.84127
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 40,
+        "duration": 1.33333
+      }
+    },
+    "armature": "ProjectileSmall",
+    "texture": "res://assets/actor_library/textures/9a8761bba66bdfc38e1399b3330b1672c82b1b2d9420f4f7b459840d3f427707.png"
+  },
+  "par_pea_electric": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_electric.json",
+    "default_clip": "Play",
+    "bounds": [
+      -26.86,
+      -40.59,
+      203.33,
+      81.18
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 10,
+        "duration": 0.33333
+      }
+    },
+    "armature": "PointerParticle",
+    "texture": "res://assets/actor_library/textures/9a8761bba66bdfc38e1399b3330b1672c82b1b2d9420f4f7b459840d3f427707.png"
+  },
+  "prj_pea_sea": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_sea.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -81.10047,
+      -30.53,
+      118.11047,
+      64.4
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 12,
+        "duration": 0.4
+      }
+    },
+    "armature": "pea0",
+    "texture": "res://assets/actor_library/textures/36da3b24744eb1212b9b7aa52b8f5a89cff166cbad80ae17f3b529a04c534a81.png"
+  },
+  "par_pea_sea": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_sea.json",
+    "default_clip": "Play",
+    "bounds": [
+      -210.88191,
+      -93.66185,
+      245.94299,
+      174.06222
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/actor_library/textures/36da3b24744eb1212b9b7aa52b8f5a89cff166cbad80ae17f3b529a04c534a81.png"
+  },
+  "prj_pea_sky": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_sky.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -61.75831,
+      -53.28872,
+      102.26647,
+      87.22932
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/0bd5676044148ddc100b86a226ba31937ac65c2beb9099da95ff12d549aa5f65.png"
+  },
+  "par_pea_sky": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_sky.json",
+    "default_clip": "Play",
+    "bounds": [
+      -243.53455,
+      -109.32421,
+      484.16598,
+      205.5848
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 10,
+        "duration": 0.33333
+      }
+    },
+    "armature": "par0_yellow",
+    "texture": "res://assets/actor_library/textures/0bd5676044148ddc100b86a226ba31937ac65c2beb9099da95ff12d549aa5f65.png"
+  },
+  "prj_pea_sling": {
+    "actor": "res://assets/plant_vfx/actors/prj_pea_sling.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -21.29635,
+      -19.3968,
+      41.60226,
+      37.82376
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/0d7578a78e6c64eba8d9114d749527a11dc10774f8fd093748e627560a7056a9.png"
+  },
+  "par_pea_sling": {
+    "actor": "res://assets/plant_vfx/actors/par_pea_sling.json",
+    "default_clip": "Play",
+    "bounds": [
+      -156.25996,
+      -73.15063,
+      185.12537,
+      131.85754
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 8,
+        "duration": 0.26667
+      },
+      "Play1": {
+        "frames": 8,
+        "duration": 0.26667
+      },
+      "Play2": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/actor_library/textures/0d7578a78e6c64eba8d9114d749527a11dc10774f8fd093748e627560a7056a9.png"
+  },
+  "prj_cactus_thorn": {
+    "actor": "res://assets/plant_vfx/actors/prj_cactus_thorn.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -21.22,
+      -20.5,
+      63,
+      41
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/8a53b9051e09a2472b24c1cfdb712b7f4ee9b8f50d73dffbd6f50c8cac767095.png"
+  },
+  "par_cactus_thorn": {
+    "actor": "res://assets/plant_vfx/actors/par_cactus_thorn.json",
+    "default_clip": "Play",
+    "bounds": [
+      -54.1765,
+      -57.8466,
+      81.8296,
+      119.34796
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/8a53b9051e09a2472b24c1cfdb712b7f4ee9b8f50d73dffbd6f50c8cac767095.png"
+  },
+  "prj_citron": {
+    "actor": "res://assets/plant_vfx/actors/prj_citron.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -120.0579,
+      -95.21845,
+      213.79754,
+      195.5493
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 12,
+        "duration": 0.4
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/b8569e9287c15887ac854810d926e7727dcc791bb30021e324c207fe75473094.png"
+  },
+  "par_citron": {
+    "actor": "res://assets/plant_vfx/actors/par_citron.json",
+    "default_clip": "Play",
+    "bounds": [
+      -219.59764,
+      -145.49332,
+      374.24585,
+      271.71392
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 40,
+        "duration": 1.33333
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/b8569e9287c15887ac854810d926e7727dcc791bb30021e324c207fe75473094.png"
+  },
+  "prj_coconut": {
+    "actor": "res://assets/plant_vfx/actors/prj_coconut.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -58.61069,
+      -87.11761,
+      147.77479,
+      175.9264
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 10,
+        "duration": 0.33333
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/27562c7e68f76b3cd6e3ca5822b84aa282d99a87b6487b9c3d2217a3e180e679.png"
+  },
+  "par_coconut": {
+    "actor": "res://assets/plant_vfx/actors/par_coconut.json",
+    "default_clip": "Play",
+    "bounds": [
+      -436.89544,
+      -706.17103,
+      873.79128,
+      967.9579
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 20,
+        "duration": 0.66667
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/27562c7e68f76b3cd6e3ca5822b84aa282d99a87b6487b9c3d2217a3e180e679.png"
+  },
+  "prj_redstinger": {
+    "actor": "res://assets/plant_vfx/actors/prj_redstinger.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -109.08447,
+      -19.55377,
+      140.81614,
+      39.10748
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 4,
+        "duration": 0.13333
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/d401a9672dc21e882f8ad0caa04e6f732bf2f80b5565b9942a726e7f256e683b.png"
+  },
+  "par_redstinger": {
+    "actor": "res://assets/plant_vfx/actors/par_redstinger.json",
+    "default_clip": "Play",
+    "bounds": [
+      -137.55397,
+      -82.98322,
+      179.18804,
+      133.99819
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 7,
+        "duration": 0.23333
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/d401a9672dc21e882f8ad0caa04e6f732bf2f80b5565b9942a726e7f256e683b.png"
+  },
+  "prj_puff_spore": {
+    "actor": "res://assets/plant_vfx/actors/prj_puff_spore.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -15.6,
+      -14.4,
+      31.2,
+      28.8
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/e77837197911d9626fd6474863b14892e879ce8611a5b001f98b0bda27f17384.png"
+  },
+  "prj_scaredy_spore": {
+    "actor": "res://assets/plant_vfx/actors/prj_scaredy_spore.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -35.57874,
+      -26.58241,
+      61.14623,
+      49.82534
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 5,
+        "duration": 0.16667
+      },
+      "Fade": {
+        "frames": 1,
+        "duration": 0.03333
+      }
+    },
+    "armature": "Spore0",
+    "texture": "res://assets/actor_library/textures/0493d0161875838ae95663fde63537ca25f8060b0aa13f48761153a3bc82ddfc.png"
+  },
+  "prj_sea_spore": {
+    "actor": "res://assets/plant_vfx/actors/prj_sea_spore.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -15.6,
+      -14.4,
+      31.2,
+      28.8
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/ef5d09ded6f0ccf3d18656d742ceb4bd50eec3ae824e3e242b4a40e7ca136111.png"
+  },
+  "prj_spore_shroom": {
+    "actor": "res://assets/plant_vfx/actors/prj_spore_shroom.json",
+    "default_clip": "i",
+    "bounds": [
+      -38.68491,
+      -38.78929,
+      77.36982,
+      77.57858
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 60,
+        "duration": 2
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/a2f0025ea44440567195e05853cce77801ba95fef08f4c7543103319adf7c5e1.png"
+  },
+  "par_spore_shroom": {
+    "actor": "res://assets/plant_vfx/actors/par_spore_shroom.json",
+    "default_clip": "Play",
+    "bounds": [
+      -230.27409,
+      -224.74454,
+      477.34922,
+      467.9005
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 20,
+        "duration": 0.66667
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/a2f0025ea44440567195e05853cce77801ba95fef08f4c7543103319adf7c5e1.png"
+  },
+  "prj_mag_grass": {
+    "actor": "res://assets/plant_vfx/actors/prj_mag_grass.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -180.5,
+      -34,
+      363,
+      69
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 4,
+        "duration": 0.16667
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/8f77d9f24f8ffada4fd033e4a8d5bf5d4bb41347ada0592013170b0aed5c8b4e.png"
+  },
+  "par_mag_grass": {
+    "actor": "res://assets/plant_vfx/actors/par_mag_grass.json",
+    "default_clip": "Play",
+    "bounds": [
+      -193.98874,
+      -67.69828,
+      310.5544,
+      125.48546
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 7,
+        "duration": 0.29167
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/actor_library/textures/8f77d9f24f8ffada4fd033e4a8d5bf5d4bb41347ada0592013170b0aed5c8b4e.png"
+  },
+  "prj_darkmatter": {
+    "actor": "res://assets/plant_vfx/actors/prj_darkmatter.json",
+    "default_clip": "idle",
+    "bounds": [
+      -262.276,
+      -74.6245,
+      379.62008,
+      188.11468
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "idle": {
+        "frames": 4,
+        "duration": 0.13333
+      }
+    },
+    "armature": "Prj",
+    "texture": "res://assets/actor_library/textures/52499a0b2a7f31f4fe3095a1625c7746199e1de59a0b9934999446701cbd0108.png"
+  },
+  "par_darkmatter": {
+    "actor": "res://assets/plant_vfx/actors/par_darkmatter.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -614.69845,
+      -603.33108,
+      1226.45848,
+      1248.53416
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 20,
+        "duration": 0.66667
+      },
+      "Die": {
+        "frames": 20,
+        "duration": 0.66667
+      }
+    },
+    "armature": "RayHit",
+    "texture": "res://assets/actor_library/textures/52499a0b2a7f31f4fe3095a1625c7746199e1de59a0b9934999446701cbd0108.png"
+  },
+  "prj_dragonbruit": {
+    "actor": "res://assets/plant_vfx/actors/prj_dragonbruit.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -121.20542,
+      -46.32614,
+      153.17014,
+      118.7153
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 8,
+        "duration": 0.33333
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/56005e7d343958f52eed8703577e4779be407393e1413af00d16a4393fa540bc.png"
+  },
+  "par_dragonbruit": {
+    "actor": "res://assets/plant_vfx/actors/par_dragonbruit.json",
+    "default_clip": "Play",
+    "bounds": [
+      -83.56832,
+      -77.59537,
+      151.57952,
+      176.35818
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 17,
+        "duration": 0.70833
+      }
+    },
+    "armature": "Particle0",
+    "texture": "res://assets/actor_library/textures/56005e7d343958f52eed8703577e4779be407393e1413af00d16a4393fa540bc.png"
+  },
+  "prj_anthurium": {
+    "actor": "res://assets/plant_vfx/actors/prj_anthurium.json",
+    "default_clip": "i",
+    "bounds": [
+      -75.91567,
+      -77.7317,
+      153.64736,
+      153.64613
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 32,
+        "duration": 1.06667
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/12baf22be5c21e3e568a9c85d88edf49067dc4e47be68d5de75628d1a210ce22.png"
+  },
+  "par_anthurium": {
+    "actor": "res://assets/plant_vfx/actors/par_anthurium.json",
+    "default_clip": "Play",
+    "bounds": [
+      -101.36013,
+      -109.92806,
+      202.72001,
+      219.85603
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 14,
+        "duration": 0.46667
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/12baf22be5c21e3e568a9c85d88edf49067dc4e47be68d5de75628d1a210ce22.png"
+  },
+  "prj_lotorpedo": {
+    "actor": "res://assets/plant_vfx/actors/prj_lotorpedo.json",
+    "default_clip": "i",
+    "bounds": [
+      -16,
+      -15.5,
+      32,
+      31
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/abb5d682edc6e721ed4cfa6f509c17ff4e870147eede75a0acfb84c2869a484c.png"
+  },
+  "par_lotorpedo": {
+    "actor": "res://assets/plant_vfx/actors/par_lotorpedo.json",
+    "default_clip": "Play",
+    "bounds": [
+      -149.29607,
+      -123.76732,
+      200.44486,
+      183.89848
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 8,
+        "duration": 0.26667
+      },
+      "Play1": {
+        "frames": 8,
+        "duration": 0.26667
+      },
+      "Play2": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/actor_library/textures/abb5d682edc6e721ed4cfa6f509c17ff4e870147eede75a0acfb84c2869a484c.png"
+  },
+  "prj_guacodile": {
+    "actor": "res://assets/plant_vfx/actors/prj_guacodile.json",
+    "default_clip": "idle",
+    "bounds": [
+      -29.5,
+      -20.5,
+      59,
+      41
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/25db1457c338ee6d307d62655d5db11b14dff89da77f990b39c650877317cb31.png"
+  },
+  "par_guacodile": {
+    "actor": "res://assets/plant_vfx/actors/par_guacodile.json",
+    "default_clip": "Play",
+    "bounds": [
+      -210.88191,
+      -93.66185,
+      245.94299,
+      174.06222
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 8,
+        "duration": 0.26667
+      },
+      "Play1": {
+        "frames": 8,
+        "duration": 0.26667
+      },
+      "Play2": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/actor_library/textures/25db1457c338ee6d307d62655d5db11b14dff89da77f990b39c650877317cb31.png"
+  },
+  "prj_nightshade": {
+    "actor": "res://assets/plant_vfx/actors/prj_nightshade.json",
+    "default_clip": "i",
+    "bounds": [
+      -80.21,
+      -51.26,
+      168.53,
+      106.07238
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 4,
+        "duration": 0.13333
+      }
+    },
+    "armature": "Prj_S",
+    "texture": "res://assets/actor_library/textures/48a2726542e1d7c083d425337cba3493c1143ca57dd07ad5f91509659964afea.png"
+  },
+  "prj_dandelion": {
+    "actor": "res://assets/plant_vfx/actors/prj_dandelion.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -67.23466,
+      -87.66723,
+      135.91069,
+      110.77143
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 60,
+        "duration": 2
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/0e0bac071708d68753395572f1391beb4203baa5735ab4dcd101ccc288c10888.png"
+  },
+  "par_dandelion": {
+    "actor": "res://assets/plant_vfx/actors/par_dandelion.json",
+    "default_clip": "Play",
+    "bounds": [
+      -172.23518,
+      -246.4372,
+      344.46985,
+      360.37765
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 20,
+        "duration": 0.66667
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/0e0bac071708d68753395572f1391beb4203baa5735ab4dcd101ccc288c10888.png"
+  },
+  "prj_inferno": {
+    "actor": "res://assets/plant_vfx/actors/prj_inferno.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -229.21078,
+      -239.09139,
+      467.07636,
+      315.44099
+    ],
+    "origin": [
+      4.3274,
+      76.3496
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 10,
+        "duration": 0.33333
+      },
+      "Death": {
+        "frames": 20,
+        "duration": 0.66667
+      }
+    },
+    "armature": "PrjFront",
+    "texture": "res://assets/actor_library/textures/ea1b5f18d6374c5e306996275af20f7d47548efd1717f0cf650dd3e7e99a8206.png"
+  },
+  "par_inferno": {
+    "actor": "res://assets/plant_vfx/actors/par_inferno.json",
+    "default_clip": "Play",
+    "bounds": [
+      -120.95537,
+      -146.94089,
+      238.01532,
+      215.55239
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 10,
+        "duration": 0.33333
+      }
+    },
+    "armature": "Par",
+    "texture": "res://assets/actor_library/textures/ea1b5f18d6374c5e306996275af20f7d47548efd1717f0cf650dd3e7e99a8206.png"
+  },
+  "prj_cranjelly": {
+    "actor": "res://assets/plant_vfx/actors/prj_cranjelly.json",
+    "default_clip": "Start",
+    "bounds": [
+      -223.70349,
+      -287.45157,
+      382.81922,
+      361.81827
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Start": {
+        "frames": 39,
+        "duration": 1.3
+      },
+      "Idle0": {
+        "frames": 10,
+        "duration": 0.33333
+      },
+      "Idle1": {
+        "frames": 8,
+        "duration": 0.26667
+      },
+      "Idle2": {
+        "frames": 64,
+        "duration": 2.13333
+      }
+    },
+    "armature": "Cranjelly_Projectile",
+    "texture": "res://assets/actor_library/textures/940ebd242efcfb16f40be3c990fccd811bcbc8be827ad26ed7974b625c087a86.png"
+  },
+  "prj_boomerang": {
+    "actor": "res://assets/plant_vfx/actors/prj_boomerang.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -55.46336,
+      -33.27787,
+      110.92672,
+      66.55576
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/2bd0a0430b4994a8832f8bc04d3cb89fd45d1a84511532578e3d8ba8f8dfea2e.png"
+  },
+  "par_boomerang": {
+    "actor": "res://assets/plant_vfx/actors/par_boomerang.json",
+    "default_clip": "Hit",
+    "bounds": [
+      -116.49074,
+      -54.22116,
+      168.52634,
+      108.4422
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Hit": {
+        "frames": 9,
+        "duration": 0.375
+      },
+      "Hit1": {
+        "frames": 11,
+        "duration": 0.45833
+      }
+    },
+    "armature": "Particle0",
+    "texture": "res://assets/actor_library/textures/2bd0a0430b4994a8832f8bc04d3cb89fd45d1a84511532578e3d8ba8f8dfea2e.png"
+  },
+  "prj_thistle": {
+    "actor": "res://assets/plant_vfx/actors/prj_thistle.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -61.76,
+      -15.6,
+      99,
+      33
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/e6d05f631ddb02a82c8f36b3e3500deab6302efe876c8931e50ef2f0ed444f4b.png"
+  },
+  "par_thistle": {
+    "actor": "res://assets/plant_vfx/actors/par_thistle.json",
+    "default_clip": "Play",
+    "bounds": [
+      -46.93681,
+      -47.28972,
+      93.16824,
+      94.57988
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 6,
+        "duration": 0.2
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/actor_library/textures/e6d05f631ddb02a82c8f36b3e3500deab6302efe876c8931e50ef2f0ed444f4b.png"
+  },
+  "prj_star": {
+    "actor": "res://assets/plant_vfx/actors/prj_star.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -65.11724,
+      -44.6814,
+      129.17406,
+      90.02847
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 50,
+        "duration": 1.66667
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/887bb287a513fee75d308376bbf88a42973caf29566daf93875e3bed188a2c7b.png"
+  },
+  "par_star": {
+    "actor": "res://assets/plant_vfx/actors/par_star.json",
+    "default_clip": "Play",
+    "bounds": [
+      -278.48044,
+      -115.60801,
+      400.36675,
+      222.91306
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 19,
+        "duration": 0.63333
+      }
+    },
+    "armature": "Particle0",
+    "texture": "res://assets/actor_library/textures/887bb287a513fee75d308376bbf88a42973caf29566daf93875e3bed188a2c7b.png"
+  },
+  "prj_pinkstar": {
+    "actor": "res://assets/plant_vfx/actors/prj_pinkstar.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -65.11724,
+      -44.6814,
+      129.17406,
+      90.02847
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 50,
+        "duration": 1.66667
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/12af9dc4cb252b060d489350bd6d002219af3a021a9b110de18fa87975370e9e.png"
+  },
+  "prj_shootingstar": {
+    "actor": "res://assets/plant_vfx/actors/prj_shootingstar.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -65.11724,
+      -63.82983,
+      129.17406,
+      128.61135
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 50,
+        "duration": 1.66667
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/b58036fe03adfdfec3f6adec5024939d4e716d9dc34da63cf13eeb1efffaec80.png"
+  },
+  "prj_rotobaga": {
+    "actor": "res://assets/plant_vfx/actors/prj_rotobaga.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -245.23046,
+      -15.3629,
+      263.43744,
+      31.0658
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 6,
+        "duration": 0.2
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/7caa8a753f1f4015f843926ae78a49425f3e215ca4a4579fc70b777a24973ad0.png"
+  },
+  "par_rotobaga": {
+    "actor": "res://assets/plant_vfx/actors/par_rotobaga.json",
+    "default_clip": "Play",
+    "bounds": [
+      -60.6637,
+      -56.02454,
+      81.23068,
+      79.94939
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "prj0Par",
+    "texture": "res://assets/actor_library/textures/7caa8a753f1f4015f843926ae78a49425f3e215ca4a4579fc70b777a24973ad0.png"
+  },
+  "prj_bowling0": {
+    "actor": "res://assets/plant_vfx/actors/prj_bowling0.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -57.29156,
+      -61.13925,
+      111.4321,
+      122.27874
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 3,
+        "duration": 0.125
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/e2eceb90b0ce682093955e4e1e9b95477335272d5d45a19556cfba28146f294c.png"
+  },
+  "prj_bowling1": {
+    "actor": "res://assets/plant_vfx/actors/prj_bowling1.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -70.65057,
+      -74.03865,
+      136.4416,
+      148.60286
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 3,
+        "duration": 0.125
+      }
+    },
+    "armature": "Prj1",
+    "texture": "res://assets/actor_library/textures/e2eceb90b0ce682093955e4e1e9b95477335272d5d45a19556cfba28146f294c.png"
+  },
+  "prj_bowling2": {
+    "actor": "res://assets/plant_vfx/actors/prj_bowling2.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -84.09032,
+      -89.81739,
+      161.79123,
+      179.63477
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 3,
+        "duration": 0.125
+      }
+    },
+    "armature": "Prj2",
+    "texture": "res://assets/actor_library/textures/e2eceb90b0ce682093955e4e1e9b95477335272d5d45a19556cfba28146f294c.png"
+  },
+  "prj_bowling_wallnut": {
+    "actor": "res://assets/plant_vfx/actors/prj_bowling_wallnut.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -114.12895,
+      -161.40661,
+      220.66003,
+      212.38589
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 119,
+        "duration": 3.96667
+      }
+    },
+    "armature": "Bowling",
+    "texture": "res://assets/actor_library/textures/6bc5f66ec75b85154704b9bc8ff8b5b4d59a11c8236f02d514027326128257c0.png"
+  },
+  "prj_bowling_explodeonut": {
+    "actor": "res://assets/plant_vfx/actors/prj_bowling_explodeonut.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -78.53,
+      -139.66555,
+      157.06,
+      159.5011
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 90,
+        "duration": 3
+      }
+    },
+    "armature": "Bowling",
+    "texture": "res://assets/actor_library/textures/02918fa5659c474459cdd1d82e6a128115f1c8b8ec8d7da057fcf1a6d5e0f1ef.png"
+  },
+  "prj_bowling_iceberg": {
+    "actor": "res://assets/plant_vfx/actors/prj_bowling_iceberg.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -71.12454,
+      -75.90217,
+      140.23763,
+      151.80404
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 3,
+        "duration": 0.1
+      }
+    },
+    "armature": "Bowling",
+    "texture": "res://assets/actor_library/textures/eaa2025d82e1f5a967bdecfa6352b84ce25d49a49f70a7d3d715db2ff8795061.png"
+  },
+  "prj_grapeshot": {
+    "actor": "res://assets/plant_vfx/actors/prj_grapeshot.json",
+    "default_clip": "WalkR",
+    "bounds": [
+      -49.32454,
+      -52.38387,
+      95.2412,
+      105.20839
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "WalkR": {
+        "frames": 3,
+        "duration": 0.125
+      },
+      "WalkL": {
+        "frames": 3,
+        "duration": 0.125
+      },
+      "WalkU": {
+        "frames": 3,
+        "duration": 0.125
+      },
+      "WalkD": {
+        "frames": 3,
+        "duration": 0.125
+      }
+    },
+    "armature": "Projectile",
+    "texture": "res://assets/actor_library/textures/29813e4f140a33cecf5632c26cb2c1224d0241253973df50158bfef5b56682ef.png"
+  },
+  "prj_cabbage": {
+    "actor": "res://assets/plant_vfx/actors/prj_cabbage.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -53.07614,
+      -53.07614,
+      104.81624,
+      106.1526
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 20,
+        "duration": 0.83333
+      }
+    },
+    "armature": "Projectile1",
+    "texture": "res://assets/actor_library/textures/883c3d4d4bc3f1bb6926079368f951c4ddba3a578d7bd758069b9f466ae49bfc.png"
+  },
+  "par_cabbage": {
+    "actor": "res://assets/plant_vfx/actors/par_cabbage.json",
+    "default_clip": "Pop",
+    "bounds": [
+      -104.32679,
+      -113.99206,
+      206.13176,
+      239.05217
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Pop": {
+        "frames": 17,
+        "duration": 0.70833
+      }
+    },
+    "armature": "Particle1",
+    "texture": "res://assets/actor_library/textures/883c3d4d4bc3f1bb6926079368f951c4ddba3a578d7bd758069b9f466ae49bfc.png"
+  },
+  "prj_kernel": {
+    "actor": "res://assets/plant_vfx/actors/prj_kernel.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -30.81771,
+      -29.89538,
+      61.98426,
+      60.66385
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 50,
+        "duration": 1.66667
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/0ba121e35b156f8ee63e000be6e7a7eb2c48552a6c50017c666e7eed4923bc51.png"
+  },
+  "par_kernel": {
+    "actor": "res://assets/plant_vfx/actors/par_kernel.json",
+    "default_clip": "Play",
+    "bounds": [
+      -60.77196,
+      -63.49777,
+      77.82626,
+      71.40918
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 16,
+        "duration": 0.53333
+      }
+    },
+    "armature": "Particle0",
+    "texture": "res://assets/actor_library/textures/0ba121e35b156f8ee63e000be6e7a7eb2c48552a6c50017c666e7eed4923bc51.png"
+  },
+  "prj_butter": {
+    "actor": "res://assets/plant_vfx/actors/prj_butter.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -60.02567,
+      -57.50846,
+      120.51864,
+      116.91517
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 50,
+        "duration": 1.66667
+      }
+    },
+    "armature": "ProjectileButter0",
+    "texture": "res://assets/actor_library/textures/0ba121e35b156f8ee63e000be6e7a7eb2c48552a6c50017c666e7eed4923bc51.png"
+  },
+  "par_butter": {
+    "actor": "res://assets/plant_vfx/actors/par_butter.json",
+    "default_clip": "Play",
+    "bounds": [
+      -78.7661,
+      -126.29892,
+      130.47955,
+      171.43365
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 16,
+        "duration": 0.53333
+      }
+    },
+    "armature": "ParticleButter0",
+    "texture": "res://assets/actor_library/textures/0ba121e35b156f8ee63e000be6e7a7eb2c48552a6c50017c666e7eed4923bc51.png"
+  },
+  "prj_melon": {
+    "actor": "res://assets/plant_vfx/actors/prj_melon.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -82.16778,
+      -91.31863,
+      164.33555,
+      182.63726
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 60,
+        "duration": 2
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/e6b170f98049fc4e3c5da62edff3094959abb4d471103f236e4dd1948b3b3765.png"
+  },
+  "par_melon": {
+    "actor": "res://assets/plant_vfx/actors/par_melon.json",
+    "default_clip": "Play",
+    "bounds": [
+      -144.36419,
+      -147.48693,
+      387.37716,
+      346.02607
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 15,
+        "duration": 0.5
+      }
+    },
+    "armature": "Particle0",
+    "texture": "res://assets/actor_library/textures/e6b170f98049fc4e3c5da62edff3094959abb4d471103f236e4dd1948b3b3765.png"
+  },
+  "prj_wintermelon": {
+    "actor": "res://assets/plant_vfx/actors/prj_wintermelon.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -83.53332,
+      -92.68396,
+      167.06664,
+      185.36792
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 60,
+        "duration": 2
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/05f99a291c3742ca5a786be11bbf5a9299ecc7635927982bdd20ad59ec1835fb.png"
+  },
+  "par_wintermelon": {
+    "actor": "res://assets/plant_vfx/actors/par_wintermelon.json",
+    "default_clip": "Play",
+    "bounds": [
+      -144.36419,
+      -147.48693,
+      387.37716,
+      346.02607
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 15,
+        "duration": 0.5
+      }
+    },
+    "armature": "Particle0",
+    "texture": "res://assets/actor_library/textures/05f99a291c3742ca5a786be11bbf5a9299ecc7635927982bdd20ad59ec1835fb.png"
+  },
+  "prj_cantaloupe": {
+    "actor": "res://assets/plant_vfx/actors/prj_cantaloupe.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -84.21683,
+      -93.36768,
+      168.43365,
+      186.73536
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 60,
+        "duration": 2
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/d1ba23ec231f217ddf32807bf2e279a3366747b66cc29c603a756e95aeb2e583.png"
+  },
+  "par_cantaloupe": {
+    "actor": "res://assets/plant_vfx/actors/par_cantaloupe.json",
+    "default_clip": "Play",
+    "bounds": [
+      -144.36419,
+      -147.48693,
+      387.37716,
+      346.02607
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 15,
+        "duration": 0.5
+      }
+    },
+    "armature": "Particle0",
+    "texture": "res://assets/actor_library/textures/d1ba23ec231f217ddf32807bf2e279a3366747b66cc29c603a756e95aeb2e583.png"
+  },
+  "prj_pepper": {
+    "actor": "res://assets/plant_vfx/actors/prj_pepper.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -133.5544,
+      -132.82236,
+      267.10879,
+      265.64478
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 30,
+        "duration": 1
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/c20f858b1524f681b776483fef57654e2f744d972e2860fd3455eabd02388898.png"
+  },
+  "par_pepper": {
+    "actor": "res://assets/plant_vfx/actors/par_pepper.json",
+    "default_clip": "Play",
+    "bounds": [
+      -286.83273,
+      -284.65304,
+      573.666,
+      484.85913
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 15,
+        "duration": 0.5
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/c20f858b1524f681b776483fef57654e2f744d972e2860fd3455eabd02388898.png"
+  },
+  "prj_dusk": {
+    "actor": "res://assets/plant_vfx/actors/prj_dusk.json",
+    "default_clip": "idle",
+    "bounds": [
+      -42.55222,
+      -40.36793,
+      85.3174,
+      82.19102
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "idle": {
+        "frames": 50,
+        "duration": 1.66667
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/f0fe08cf9bd5fb858f46ed544d84b5b48a4b52171096f3b305c7ff7f97f5940c.png"
+  },
+  "par_dusk": {
+    "actor": "res://assets/plant_vfx/actors/par_dusk.json",
+    "default_clip": "Play",
+    "bounds": [
+      -149.06088,
+      -249.78012,
+      291.68107,
+      377.28467
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 34,
+        "duration": 1.13333
+      },
+      "Play2": {
+        "frames": 34,
+        "duration": 1.13333
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/f0fe08cf9bd5fb858f46ed544d84b5b48a4b52171096f3b305c7ff7f97f5940c.png"
+  },
+  "prj_apple": {
+    "actor": "res://assets/plant_vfx/actors/prj_apple.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -76.0461,
+      -34.5,
+      158.86,
+      69
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/ebf9a00e7b61a6f37c33f1e58050f455c28c311202800428c10c3b0ce02bcb9f.png"
+  },
+  "par_apple": {
+    "actor": "res://assets/plant_vfx/actors/par_apple.json",
+    "default_clip": "Play",
+    "bounds": [
+      -148.9466,
+      -275.86148,
+      363.53193,
+      351.12729
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 36,
+        "duration": 1.2
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/ebf9a00e7b61a6f37c33f1e58050f455c28c311202800428c10c3b0ce02bcb9f.png"
+  },
+  "prj_akee": {
+    "actor": "res://assets/plant_vfx/actors/prj_akee.json",
+    "default_clip": "idle",
+    "bounds": [
+      -36,
+      -17.8,
+      72,
+      35
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "Prj",
+    "texture": "res://assets/actor_library/textures/c09dd5565f0226e62fccadf5449bafafbf17da46e9fb3a30ff7ebcaba9799e85.png"
+  },
+  "par_akee": {
+    "actor": "res://assets/plant_vfx/actors/par_akee.json",
+    "default_clip": "Play1",
+    "bounds": [
+      -64.33736,
+      -81.23893,
+      143.73684,
+      114.48061
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play0": {
+        "frames": 7,
+        "duration": 0.23333
+      },
+      "Play1": {
+        "frames": 7,
+        "duration": 0.23333
+      },
+      "Play2": {
+        "frames": 7,
+        "duration": 0.23333
+      }
+    },
+    "armature": "Par",
+    "texture": "res://assets/actor_library/textures/c09dd5565f0226e62fccadf5449bafafbf17da46e9fb3a30ff7ebcaba9799e85.png"
+  },
+  "prj_banana": {
+    "actor": "res://assets/plant_vfx/actors/prj_banana.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -251.05362,
+      -41.817,
+      349.11448,
+      83.634
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 4,
+        "duration": 0.16667
+      }
+    },
+    "armature": "Projectile0",
+    "texture": "res://assets/actor_library/textures/4397ac14f713a30f13fe733085287bcdd94431fd6f81083a81bf00ce7696a206.png"
+  },
+  "par_banana": {
+    "actor": "res://assets/plant_vfx/actors/par_banana.json",
+    "default_clip": "Play",
+    "bounds": [
+      -468.06588,
+      -512.90024,
+      936.25632,
+      718.44266
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 30,
+        "duration": 1
+      }
+    },
+    "armature": "Particle0",
+    "texture": "res://assets/actor_library/textures/4397ac14f713a30f13fe733085287bcdd94431fd6f81083a81bf00ce7696a206.png"
+  },
+  "prj_missiletoe": {
+    "actor": "res://assets/plant_vfx/actors/prj_missiletoe.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -126.82155,
+      -49.14431,
+      153.16608,
+      96.476
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 4,
+        "duration": 0.16667
+      }
+    },
+    "armature": "prj0",
+    "texture": "res://assets/actor_library/textures/e9262264dbcfa82d206daeb4a8d3151d063dff424037a95ab05ffd9dc72ac7f2.png"
+  },
+  "par_missiletoe": {
+    "actor": "res://assets/plant_vfx/actors/par_missiletoe.json",
+    "default_clip": "Play",
+    "bounds": [
+      -463.64705,
+      -428.8724,
+      927.2941,
+      638.11136
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 23,
+        "duration": 0.76667
+      }
+    },
+    "armature": "par0",
+    "texture": "res://assets/actor_library/textures/e9262264dbcfa82d206daeb4a8d3151d063dff424037a95ab05ffd9dc72ac7f2.png"
+  },
+  "prj_snowdrop": {
+    "actor": "res://assets/plant_vfx/actors/prj_snowdrop.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -66.79148,
+      -60.06233,
+      120.95733,
+      109.78463
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 4,
+        "duration": 0.13333
+      }
+    },
+    "armature": "Prj",
+    "texture": "res://assets/actor_library/textures/7e95bb9d18b8df4e0048a736f073a9aa16cf3c0d8e6ec38269981f83816e3ee0.png"
+  },
+  "par_snowdrop": {
+    "actor": "res://assets/plant_vfx/actors/par_snowdrop.json",
+    "default_clip": "Play",
+    "bounds": [
+      -132.62179,
+      -136.1711,
+      271.15145,
+      280.8949
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 15,
+        "duration": 0.5
+      }
+    },
+    "armature": "Par",
+    "texture": "res://assets/actor_library/textures/7e95bb9d18b8df4e0048a736f073a9aa16cf3c0d8e6ec38269981f83816e3ee0.png"
+  },
+  "prj_bloomingheart": {
+    "actor": "res://assets/plant_vfx/actors/prj_bloomingheart.json",
+    "default_clip": "idle",
+    "bounds": [
+      -57.02643,
+      -56.83259,
+      114.05321,
+      113.66545
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "idle": {
+        "frames": 40,
+        "duration": 1.33333
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/fae18503b520af666f98801aa183a00686d839d38f28711657160a7e9e1fd904.png"
+  },
+  "par_bloomingheart": {
+    "actor": "res://assets/plant_vfx/actors/par_bloomingheart.json",
+    "default_clip": "Play1",
+    "bounds": [
+      -153.64392,
+      -236.588,
+      310.32394,
+      287.3593
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play2": {
+        "frames": 35,
+        "duration": 1.16667
+      },
+      "Play1": {
+        "frames": 35,
+        "duration": 1.16667
+      },
+      "Play0": {
+        "frames": 35,
+        "duration": 1.16667
+      }
+    },
+    "armature": "Hit",
+    "texture": "res://assets/actor_library/textures/fae18503b520af666f98801aa183a00686d839d38f28711657160a7e9e1fd904.png"
+  },
+  "prj_sapfling": {
+    "actor": "res://assets/plant_vfx/actors/prj_sapfling.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -61.21748,
+      -53.24207,
+      122.43496,
+      106.48414
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 60,
+        "duration": 2.5
+      }
+    },
+    "armature": "Projectile",
+    "texture": "res://assets/actor_library/textures/875adda47cdfc53c6734a0c1b66e5ca0f40d9368aa1bf29b3bfe1d537e4c68a5.png"
+  },
+  "par_sapfling": {
+    "actor": "res://assets/plant_vfx/actors/par_sapfling.json",
+    "default_clip": "Play",
+    "bounds": [
+      -76.28529,
+      -123.76273,
+      127.99874,
+      168.89746
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 16,
+        "duration": 0.53333
+      }
+    },
+    "armature": "Particle",
+    "texture": "res://assets/actor_library/textures/875adda47cdfc53c6734a0c1b66e5ca0f40d9368aa1bf29b3bfe1d537e4c68a5.png"
+  },
+  "prj_blastberry": {
+    "actor": "res://assets/plant_vfx/actors/prj_blastberry.json",
+    "default_clip": "i",
+    "bounds": [
+      -50.70469,
+      -50.42252,
+      101.40937,
+      100.84503
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 60,
+        "duration": 2
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/19a962e42b7714f0b65a72625884bcbdbdb408c387c1c0332b995f4799e332f4.png"
+  },
+  "prj_blastberry_small": {
+    "actor": "res://assets/plant_vfx/actors/prj_blastberry_small.json",
+    "default_clip": "i",
+    "bounds": [
+      -11.5,
+      -11.5,
+      23,
+      23
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 1,
+        "duration": 0.03333
+      }
+    },
+    "armature": "PrjSmall0",
+    "texture": "res://assets/actor_library/textures/19a962e42b7714f0b65a72625884bcbdbdb408c387c1c0332b995f4799e332f4.png"
+  },
+  "par_blastberry": {
+    "actor": "res://assets/plant_vfx/actors/par_blastberry.json",
+    "default_clip": "Play1",
+    "bounds": [
+      -197.06522,
+      -253.35978,
+      402.78549,
+      488.27807
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play0": {
+        "frames": 30,
+        "duration": 1
+      },
+      "Play1": {
+        "frames": 30,
+        "duration": 1
+      },
+      "Play2": {
+        "frames": 30,
+        "duration": 1
+      },
+      "Play3": {
+        "frames": 30,
+        "duration": 1
+      }
+    },
+    "armature": "Par",
+    "texture": "res://assets/actor_library/textures/19a962e42b7714f0b65a72625884bcbdbdb408c387c1c0332b995f4799e332f4.png"
+  },
+  "prj_stickybomb": {
+    "actor": "res://assets/plant_vfx/actors/prj_stickybomb.json",
+    "default_clip": "i",
+    "bounds": [
+      -28.05,
+      -20.88,
+      58,
+      36
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 1,
+        "duration": 0.03333
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/2e508bc6fa9f72c1a5266f0e903af17e9e7d5d61e9fe270792cb589ad11c8951.png"
+  },
+  "par_stickybomb": {
+    "actor": "res://assets/plant_vfx/actors/par_stickybomb.json",
+    "default_clip": "Play",
+    "bounds": [
+      -72.70662,
+      -77.33234,
+      136.20887,
+      133.25617
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 32,
+        "duration": 1.03333
+      }
+    },
+    "armature": "Par",
+    "texture": "res://assets/actor_library/textures/2e508bc6fa9f72c1a5266f0e903af17e9e7d5d61e9fe270792cb589ad11c8951.png"
+  },
+  "prj_strawburst": {
+    "actor": "res://assets/plant_vfx/actors/prj_strawburst.json",
+    "default_clip": "i",
+    "bounds": [
+      -64.8226,
+      -32.7,
+      100.5115,
+      66
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "i": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "Prj0",
+    "texture": "res://assets/actor_library/textures/400b0a4047e86e3861807fdc893ac3f13930c01cad7fa5d0800a8d1807bb424d.png"
+  },
+  "par_strawburst": {
+    "actor": "res://assets/plant_vfx/actors/par_strawburst.json",
+    "default_clip": "Play",
+    "bounds": [
+      -197.28073,
+      -294.74323,
+      394.56146,
+      478.32806
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 40,
+        "duration": 1.33333
+      }
+    },
+    "armature": "Par0",
+    "texture": "res://assets/actor_library/textures/400b0a4047e86e3861807fdc893ac3f13930c01cad7fa5d0800a8d1807bb424d.png"
+  },
+  "prj_meteor": {
+    "actor": "res://assets/plant_vfx/actors/prj_meteor.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -458.52661,
+      -124.75877,
+      695.57328,
+      216.61512
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 6,
+        "duration": 0.2
+      },
+      "Break": {
+        "frames": 9,
+        "duration": 0.3
+      }
+    },
+    "armature": "Meteor",
+    "texture": "res://assets/actor_library/textures/85e288c88b64d89bab6cbf19481ef7835305b787b1c6bdb0c80c6e8c879e1a15.png"
+  },
+  "par_meteor": {
+    "actor": "res://assets/plant_vfx/actors/par_meteor.json",
+    "default_clip": "Play",
+    "bounds": [
+      -259.04001,
+      -596.16958,
+      518.08128,
+      703.06498
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 10,
+        "duration": 0.33333
+      }
+    },
+    "armature": "BlastParticle",
+    "texture": "res://assets/actor_library/textures/85e288c88b64d89bab6cbf19481ef7835305b787b1c6bdb0c80c6e8c879e1a15.png"
+  },
+  "prj_turkey": {
+    "actor": "res://assets/plant_vfx/actors/prj_turkey.json",
+    "default_clip": "idle",
+    "bounds": [
+      -83.92229,
+      -101.86925,
+      130.29884,
+      124.90985
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "idle": {
+        "frames": 30,
+        "duration": 1
+      }
+    },
+    "armature": "_chicken",
+    "texture": "res://assets/actor_library/textures/c1c5740e4660f92559e2a5080267ff39ac6e930790910b5267c6b78ff8ae26b3.png"
+  },
+  "par_turkey": {
+    "actor": "res://assets/plant_vfx/actors/par_turkey.json",
+    "default_clip": "Pop",
+    "bounds": [
+      -104.32679,
+      -113.99206,
+      206.13176,
+      239.05217
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Pop": {
+        "frames": 17,
+        "duration": 0.70833
+      }
+    },
+    "armature": "Par",
+    "texture": "res://assets/actor_library/textures/c1c5740e4660f92559e2a5080267ff39ac6e930790910b5267c6b78ff8ae26b3.png"
+  },
+  "prj_holly": {
+    "actor": "res://assets/plant_vfx/actors/prj_holly.json",
+    "default_clip": "idle",
+    "bounds": [
+      -255.9545,
+      -52.73963,
+      294.5454,
+      105.47872
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "idle": {
+        "frames": 12,
+        "duration": 0.5
+      }
+    },
+    "armature": "Prj",
+    "texture": "res://assets/actor_library/textures/0ae835919a262f1d54726b12ae79680618458c3b038de9b3c753737520435b0f.png"
+  },
+  "prj_bamboozle": {
+    "actor": "res://assets/plant_vfx/actors/prj_bamboozle.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -234.79,
+      -14.5,
+      236,
+      29
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 1,
+        "duration": 0.04167
+      }
+    },
+    "armature": "Prj",
+    "texture": "res://assets/actor_library/textures/8819b7586595616f8bedfb7a4e085fd3e97a73a535ddb928a94426cbc555e460.png"
+  },
+  "par_bamboozle": {
+    "actor": "res://assets/plant_vfx/actors/par_bamboozle.json",
+    "default_clip": "Play",
+    "bounds": [
+      -236.80716,
+      -165.24128,
+      303.79233,
+      324.75976
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 12,
+        "duration": 0.4
+      }
+    },
+    "armature": "Par",
+    "texture": "res://assets/actor_library/textures/8819b7586595616f8bedfb7a4e085fd3e97a73a535ddb928a94426cbc555e460.png"
+  },
+  "prj_caulipower": {
+    "actor": "res://assets/plant_vfx/actors/prj_caulipower.json",
+    "default_clip": "idle",
+    "bounds": [
+      -74.02356,
+      -87.57706,
+      145.49006,
+      175.1536
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "idle": {
+        "frames": 19,
+        "duration": 0.63333
+      }
+    },
+    "armature": "Prj",
+    "texture": "res://assets/actor_library/textures/945599ea1701b20cd7e0057355383e0e225835bba2069a2b9d5a6de3f49b4c46.png"
+  },
+  "prj_atombomb": {
+    "actor": "res://assets/plant_vfx/actors/prj_atombomb.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -121.20542,
+      -46.32614,
+      153.15733,
+      118.7153
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 8,
+        "duration": 0.26667
+      }
+    },
+    "armature": "Prj",
+    "texture": "res://assets/actor_library/textures/9396b7fe6aff8e59762874c69619d69131a3afc4467d08928c7b6e55fc583746.png"
+  },
+  "vfx_snapdragon_fire": {
+    "actor": "res://assets/plant_vfx/actors/vfx_snapdragon_fire.json",
+    "default_clip": "Play1",
+    "bounds": [
+      -616.527,
+      -192.36433,
+      665.21304,
+      381.55124
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play1": {
+        "frames": 25,
+        "duration": 0.83333
+      },
+      "Play2": {
+        "frames": 25,
+        "duration": 0.83333
+      }
+    },
+    "armature": "AttackFire",
+    "texture": "res://assets/actor_library/textures/95a23ebcf04d60fa58a900a32bf64f38dbbb5c91b3c5c175b55b064256d96bc2.png"
+  },
+  "vfx_snapdragon_ground": {
+    "actor": "res://assets/plant_vfx/actors/vfx_snapdragon_ground.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -194.86819,
+      -466.81853,
+      440.97438,
+      544.74839
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 20,
+        "duration": 0.66667
+      }
+    },
+    "armature": "groundFire",
+    "texture": "res://assets/actor_library/textures/95a23ebcf04d60fa58a900a32bf64f38dbbb5c91b3c5c175b55b064256d96bc2.png"
+  },
+  "vfx_coldsnap_ice": {
+    "actor": "res://assets/plant_vfx/actors/vfx_coldsnap_ice.json",
+    "default_clip": "Play1",
+    "bounds": [
+      -842.18605,
+      -188.31572,
+      932.36808,
+      368.8938
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play1": {
+        "frames": 33,
+        "duration": 1.1
+      },
+      "Play2": {
+        "frames": 40,
+        "duration": 1.33333
+      }
+    },
+    "armature": "AttackPar",
+    "texture": "res://assets/actor_library/textures/e02bf6d2c11b397641e87551429355bf13b2cce357cc466a72788b7a12e902e0.png"
+  },
+  "vfx_fume_attack": {
+    "actor": "res://assets/plant_vfx/actors/vfx_fume_attack.json",
+    "default_clip": "Play",
+    "bounds": [
+      -44.74967,
+      -137.72708,
+      715.92607,
+      211.0103
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 18,
+        "duration": 0.6
+      }
+    },
+    "armature": "AttackParticle",
+    "texture": "res://assets/actor_library/textures/69db397842885bd09ca5a404cb6e958113fad952fc2e485054875ed5d3204d2e.png"
+  },
+  "vfx_fume_hurt": {
+    "actor": "res://assets/plant_vfx/actors/vfx_fume_hurt.json",
+    "default_clip": "Play",
+    "bounds": [
+      -105.18635,
+      -86.45384,
+      149.36824,
+      153.83852
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 6,
+        "duration": 0.2
+      }
+    },
+    "armature": "HurtParticle",
+    "texture": "res://assets/actor_library/textures/69db397842885bd09ca5a404cb6e958113fad952fc2e485054875ed5d3204d2e.png"
+  },
+  "vfx_gloom_attack": {
+    "actor": "res://assets/plant_vfx/actors/vfx_gloom_attack.json",
+    "default_clip": "Play",
+    "bounds": [
+      -50.98613,
+      -60.48767,
+      230.98327,
+      120.9754
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 18,
+        "duration": 1
+      },
+      "PlayDark": {
+        "frames": 18,
+        "duration": 1
+      }
+    },
+    "armature": "AttackParticle",
+    "texture": "res://assets/actor_library/textures/b2e7295ca8c74224e680626f394ba6e891b8c8a2113ea12f1ea349653ac2a68a.png"
+  },
+  "vfx_gloom_here": {
+    "actor": "res://assets/plant_vfx/actors/vfx_gloom_here.json",
+    "default_clip": "Play",
+    "bounds": [
+      -123.47866,
+      -21.92892,
+      249.912,
+      122.25146
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 18,
+        "duration": 1
+      },
+      "PlayDark": {
+        "frames": 18,
+        "duration": 1
+      }
+    },
+    "armature": "AttParHere",
+    "texture": "res://assets/actor_library/textures/b2e7295ca8c74224e680626f394ba6e891b8c8a2113ea12f1ea349653ac2a68a.png"
+  },
+  "vfx_gloom_vine": {
+    "actor": "res://assets/plant_vfx/actors/vfx_gloom_vine.json",
+    "default_clip": "Play",
+    "bounds": [
+      -127.53031,
+      -80.15748,
+      253.86719,
+      111.06126
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 32,
+        "duration": 1.06667
+      }
+    },
+    "armature": "attackParticles",
+    "texture": "res://assets/actor_library/textures/a9e2bbe4f1826bee938f003d6a99a83ce5c22a73670bfdcf9030353a06c1d7de.png"
+  },
+  "vfx_laser_muzzle": {
+    "actor": "res://assets/plant_vfx/actors/vfx_laser_muzzle.json",
+    "default_clip": "Play",
+    "bounds": [
+      -519.70588,
+      -50.24372,
+      5841.92419,
+      97.75943
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 20,
+        "duration": 0.66667
+      }
+    },
+    "armature": "shoot",
+    "texture": "res://assets/actor_library/textures/8a4090a14d2a2fcff1ca3958c72d077d7e27dd4b1ad642256bef9bffbfc81628.png"
+  },
+  "vfx_lightning_shoot": {
+    "actor": "res://assets/plant_vfx/actors/vfx_lightning_shoot.json",
+    "default_clip": "Play1",
+    "bounds": [
+      -1.05,
+      -55.33,
+      2318.63,
+      110.66
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play1": {
+        "frames": 14,
+        "duration": 0.46667
+      },
+      "Play2": {
+        "frames": 14,
+        "duration": 0.46667
+      },
+      "Play0": {
+        "frames": 14,
+        "duration": 0.46667
+      },
+      "Play3": {
+        "frames": 14,
+        "duration": 0.46667
+      },
+      "Play4": {
+        "frames": 14,
+        "duration": 0.46667
+      },
+      "Play5": {
+        "frames": 14,
+        "duration": 0.46667
+      }
+    },
+    "armature": "AttackShoot",
+    "texture": "res://assets/actor_library/textures/b1d016b4a8049400374723df8f7e93a7c0a7c030546e6059591e4b095ee093d9.png"
+  },
+  "vfx_lightning_hit": {
+    "actor": "res://assets/plant_vfx/actors/vfx_lightning_hit.json",
+    "default_clip": "Play",
+    "bounds": [
+      -88.44156,
+      -89.98525,
+      170.3094,
+      187.90512
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 14,
+        "duration": 0.58333
+      }
+    },
+    "armature": "Particle",
+    "texture": "res://assets/actor_library/textures/b1d016b4a8049400374723df8f7e93a7c0a7c030546e6059591e4b095ee093d9.png"
+  },
+  "vfx_blueberry_cloud": {
+    "actor": "res://assets/plant_vfx/actors/vfx_blueberry_cloud.json",
+    "default_clip": "Spawn",
+    "bounds": [
+      -204.66099,
+      -289.02501,
+      349.64233,
+      152.57071
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Spawn": {
+        "frames": 40,
+        "duration": 1.33333
+      },
+      "Idle0": {
+        "frames": 40,
+        "duration": 1.33333
+      },
+      "Death": {
+        "frames": 30,
+        "duration": 1
+      },
+      "Idle1": {
+        "frames": 40,
+        "duration": 1.33333
+      },
+      "Attack": {
+        "frames": 40,
+        "duration": 1.33333
+      }
+    },
+    "armature": "Cloud",
+    "texture": "res://assets/actor_library/textures/5a1f2c4c5c43f514820acc5e3b41cbd6811476e8c5d708d0f6641a4cacf4652f.png"
+  },
+  "vfx_currant_ground": {
+    "actor": "res://assets/plant_vfx/actors/vfx_currant_ground.json",
+    "default_clip": "food0",
+    "bounds": [
+      -56.80386,
+      -103.3833,
+      129.14756,
+      207.52606
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "food0": {
+        "frames": 32,
+        "duration": 1.06667
+      },
+      "food1": {
+        "frames": 32,
+        "duration": 1.06667
+      },
+      "food2": {
+        "frames": 32,
+        "duration": 1.06667
+      },
+      "normal0": {
+        "frames": 32,
+        "duration": 1.06667
+      },
+      "normal1": {
+        "frames": 32,
+        "duration": 1.06667
+      },
+      "normal2": {
+        "frames": 33,
+        "duration": 1.1
+      }
+    },
+    "armature": "GroundEffect",
+    "texture": "res://assets/actor_library/textures/6d2a51445a750284ef89f496dab219e25fec0927af17676a6439a86832e80dd0.png"
+  },
+  "vfx_phatbeet_wave": {
+    "actor": "res://assets/plant_vfx/actors/vfx_phatbeet_wave.json",
+    "default_clip": "Play",
+    "bounds": [
+      -238.15921,
+      -238.15921,
+      473.59668,
+      473.59668
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 12,
+        "duration": 0.4
+      },
+      "Play_Heavy": {
+        "frames": 12,
+        "duration": 0.4
+      },
+      "Play_PF": {
+        "frames": 13,
+        "duration": 0.43333
+      }
+    },
+    "armature": "Wave",
+    "texture": "res://assets/actor_library/textures/4bf1d9800c8925346c2fedb1ce0243fd59169e1f722dbc8970de1afce70b894f.png"
+  },
+  "vfx_phatbeet_hit": {
+    "actor": "res://assets/plant_vfx/actors/vfx_phatbeet_hit.json",
+    "default_clip": "Play",
+    "bounds": [
+      -51.28705,
+      -22.90032,
+      102.57464,
+      49.01551
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 25,
+        "duration": 0.83333
+      }
+    },
+    "armature": "Hit",
+    "texture": "res://assets/actor_library/textures/4bf1d9800c8925346c2fedb1ce0243fd59169e1f722dbc8970de1afce70b894f.png"
+  },
+  "vfx_cherry_explode": {
+    "actor": "res://assets/plant_vfx/actors/vfx_cherry_explode.json",
+    "default_clip": "Play",
+    "bounds": [
+      -379.10405,
+      -496.16816,
+      700.6558,
+      784.6491
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 25,
+        "duration": 0.83333
+      }
+    },
+    "armature": "Explosion",
+    "texture": "res://assets/actor_library/textures/e97f6be7509187067232d53e62d2c0884fc783a265434606641596f7eb4b836c.png"
+  },
+  "vfx_grapeshot_explode": {
+    "actor": "res://assets/plant_vfx/actors/vfx_grapeshot_explode.json",
+    "default_clip": "Play",
+    "bounds": [
+      -386.30069,
+      -542.78542,
+      768.4395,
+      730.40652
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 23,
+        "duration": 0.76667
+      }
+    },
+    "armature": "Explosion",
+    "texture": "res://assets/actor_library/textures/29813e4f140a33cecf5632c26cb2c1224d0241253973df50158bfef5b56682ef.png"
+  },
+  "vfx_potato_spudow": {
+    "actor": "res://assets/plant_vfx/actors/vfx_potato_spudow.json",
+    "default_clip": "Explode",
+    "bounds": [
+      -189.17995,
+      -297.52863,
+      379.456,
+      378.98583
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Explode": {
+        "frames": 30,
+        "duration": 1
+      }
+    },
+    "armature": "ExplosionSpudow",
+    "texture": "res://assets/actor_library/textures/bb83ad1197a6e71a06a0842b45eae1dbf88f83d3960a7d0e52f64454b321d9a6.png"
+  },
+  "vfx_primal_potato_spudow": {
+    "actor": "res://assets/plant_vfx/actors/vfx_primal_potato_spudow.json",
+    "default_clip": "Explode",
+    "bounds": [
+      -454.8269,
+      -452.38531,
+      948.1554,
+      616.66791
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Explode": {
+        "frames": 32,
+        "duration": 1.03333
+      }
+    },
+    "armature": "ExplosionSpudow",
+    "texture": "res://assets/actor_library/textures/a5c52117c004799c044b8887e118e09ed3a4ce714652a63cecb51bb7ebc21e26.png"
+  },
+  "vfx_doom_explode": {
+    "actor": "res://assets/plant_vfx/actors/vfx_doom_explode.json",
+    "default_clip": "Play",
+    "bounds": [
+      -804.07402,
+      -1824.36207,
+      1556.80269,
+      2108.08149
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 150,
+        "duration": 5
+      }
+    },
+    "armature": "Particle",
+    "texture": "res://assets/actor_library/textures/048e57426978cca38dcb4cf5dbd57010b8badf58a0b14fb612d7f572be957b71.png"
+  },
+  "vfx_atombomb_explode": {
+    "actor": "res://assets/plant_vfx/actors/vfx_atombomb_explode.json",
+    "default_clip": "Play",
+    "bounds": [
+      -775.30709,
+      -1274.45835,
+      1491.62407,
+      1717.01982
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 34,
+        "duration": 1.13333
+      },
+      "Play2": {
+        "frames": 34,
+        "duration": 1.13333
+      }
+    },
+    "armature": "Explode2",
+    "texture": "res://assets/actor_library/textures/9396b7fe6aff8e59762874c69619d69131a3afc4467d08928c7b6e55fc583746.png"
+  },
+  "vfx_chilly_strong": {
+    "actor": "res://assets/plant_vfx/actors/vfx_chilly_strong.json",
+    "default_clip": "Play",
+    "bounds": [
+      -310.40662,
+      -186.34557,
+      961.99997,
+      366.2586
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 50,
+        "duration": 1.66667
+      }
+    },
+    "armature": "StrongPar",
+    "texture": "res://assets/actor_library/textures/21dcfe0fff30b15b1e6f6c162a4adb11309e48cb422bf2a97d4072524894c829.png"
+  },
+  "vfx_ice_glitter": {
+    "actor": "res://assets/plant_vfx/actors/vfx_ice_glitter.json",
+    "default_clip": "Glittering",
+    "bounds": [
+      -68.33,
+      -80.28,
+      125.74,
+      108.28
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Glittering": {
+        "frames": 30,
+        "duration": 1
+      }
+    },
+    "armature": "ParticleGlitter",
+    "texture": "res://assets/actor_library/textures/eaa2025d82e1f5a967bdecfa6352b84ce25d49a49f70a7d3d715db2ff8795061.png"
+  },
+  "vfx_icebloom_burst": {
+    "actor": "res://assets/plant_vfx/actors/vfx_icebloom_burst.json",
+    "default_clip": "Play",
+    "bounds": [
+      -59.52854,
+      -84.75584,
+      132.19627,
+      189.0469
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 180,
+        "duration": 7.33333
+      }
+    },
+    "armature": "bursting_snow",
+    "texture": "res://assets/actor_library/textures/cc8d78099c96ea32c60b0aa7d501e829ee7a4fe8525ec1c941af801da5447c2e.png"
+  },
+  "vfx_glacier_splat": {
+    "actor": "res://assets/plant_vfx/actors/vfx_glacier_splat.json",
+    "default_clip": "Play",
+    "bounds": [
+      -125.34172,
+      -107.14731,
+      249.89135,
+      188.10121
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 32,
+        "duration": 1.06667
+      }
+    },
+    "armature": "t_splat",
+    "texture": "res://assets/actor_library/textures/a21ed4b885fdc64df7cc9ae75beeecab520c3c62b83446df2c693b2f6388c6a9.png"
+  },
+  "vfx_stunion_gas": {
+    "actor": "res://assets/plant_vfx/actors/vfx_stunion_gas.json",
+    "default_clip": "Play",
+    "bounds": [
+      -344.53947,
+      -351.47639,
+      690.38713,
+      402.24045
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 50,
+        "duration": 1.66667
+      }
+    },
+    "armature": "GasExpl",
+    "texture": "res://assets/actor_library/textures/5bb72343411122f3f2ae55a757c67df661f8dad027eedc0a1dcfa9016238078f.png"
+  },
+  "vfx_stallia_slow": {
+    "actor": "res://assets/plant_vfx/actors/vfx_stallia_slow.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -157.7679,
+      -311.71706,
+      318.88415,
+      355.1567
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 60,
+        "duration": 2
+      },
+      "Die": {
+        "frames": 60,
+        "duration": 2
+      }
+    },
+    "armature": "ZombieParticle",
+    "texture": "res://assets/actor_library/textures/8695bdefffcb8ea1c95fa518efcb47776bcad77fd0c17e3dc10781b0c5ec27ae.png"
+  },
+  "vfx_hurrikale_wind": {
+    "actor": "res://assets/plant_vfx/actors/vfx_hurrikale_wind.json",
+    "default_clip": "Play",
+    "bounds": [
+      -1084.25191,
+      -283.90454,
+      2352.45191,
+      311.21715
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 40,
+        "duration": 1.11111
+      }
+    },
+    "armature": "WindUpper",
+    "texture": "res://assets/actor_library/textures/337ab87f382f42a1093659548cbd0eb46bf125df17d5cba3fed5c4af7d58f38d.png"
+  },
+  "vfx_blover_wind": {
+    "actor": "res://assets/plant_vfx/actors/vfx_blover_wind.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -85.9308,
+      -41.37,
+      362.67445,
+      93.7278
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 16,
+        "duration": 0.53333
+      }
+    },
+    "armature": "wind",
+    "texture": "res://assets/actor_library/textures/76a87ff87e6724ae6c4b47248d661bc38a329f88a76828f36b0c3b62d7ed6285.png"
+  },
+  "vfx_shrink_par": {
+    "actor": "res://assets/plant_vfx/actors/vfx_shrink_par.json",
+    "default_clip": "Play",
+    "bounds": [
+      -242.50591,
+      -588.31082,
+      492.60544,
+      651.21872
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 55,
+        "duration": 1.83333
+      },
+      "Play2": {
+        "frames": 55,
+        "duration": 1.83333
+      }
+    },
+    "armature": "Par",
+    "texture": "res://assets/actor_library/textures/e22b5670146fcd81a1360fa71a59f610593e5da02f9216e909d945ecc306f90a.png"
+  },
+  "vfx_chilibean_fart": {
+    "actor": "res://assets/plant_vfx/actors/vfx_chilibean_fart.json",
+    "default_clip": "Play",
+    "bounds": [
+      -96.53965,
+      -255.67785,
+      2162.5009,
+      387.7241
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 121,
+        "duration": 4.03333
+      }
+    },
+    "armature": "FartParticle",
+    "texture": "res://assets/actor_library/textures/86efd88132b257299ded217d6be9c78f50e0bf9e69e26403af522cb1e7355ff0.png"
+  },
+  "vfx_shadowshroom_par": {
+    "actor": "res://assets/plant_vfx/actors/vfx_shadowshroom_par.json",
+    "default_clip": "Play",
+    "bounds": [
+      -336.52878,
+      -289.29654,
+      673.05756,
+      390.54196
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 38,
+        "duration": 1.26667
+      },
+      "Food": {
+        "frames": 38,
+        "duration": 1.26667
+      }
+    },
+    "armature": "particle",
+    "texture": "res://assets/actor_library/textures/9b6d453daff93efb0c4e79b9993a1261d2fd9c8e765d094451e300071a1a8480.png"
+  },
+  "vfx_solartomato_splat": {
+    "actor": "res://assets/plant_vfx/actors/vfx_solartomato_splat.json",
+    "default_clip": "Play",
+    "bounds": [
+      -101.38919,
+      -348.69003,
+      194.82596,
+      349.85982
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 24,
+        "duration": 0.8
+      }
+    },
+    "armature": "splat",
+    "texture": "res://assets/actor_library/textures/9813a2e5f1922b63a3de226baca108dedd45a9b91a9c4e809b8091bd9fc7d885.png"
+  },
+  "vfx_thymewarp_par": {
+    "actor": "res://assets/plant_vfx/actors/vfx_thymewarp_par.json",
+    "default_clip": "Play",
+    "bounds": [
+      -116,
+      -299.77885,
+      230,
+      369.27885
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 30,
+        "duration": 1
+      }
+    },
+    "armature": "Par",
+    "texture": "res://assets/actor_library/textures/1241bb1f26b55aece294763727562154ac996a5bb5d8a52bf4bcfbbb446955bf.png"
+  },
+  "vfx_grimrose_beam": {
+    "actor": "res://assets/plant_vfx/actors/vfx_grimrose_beam.json",
+    "default_clip": "Idle",
+    "bounds": [
+      0.0001,
+      -15,
+      199.9998,
+      30
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Die": {
+        "frames": 10,
+        "duration": 0.33333
+      },
+      "Idle": {
+        "frames": 5,
+        "duration": 0.16667
+      },
+      "Spawn": {
+        "frames": 22,
+        "duration": 0.73333
+      }
+    },
+    "armature": "BeamPar",
+    "texture": "res://assets/actor_library/textures/5dae5481ff27b4b3305ec875e72b593d60c30adff76ac28afe343a76a7c96041.png"
+  },
+  "vfx_witchhazel_hit": {
+    "actor": "res://assets/plant_vfx/actors/vfx_witchhazel_hit.json",
+    "default_clip": "Play",
+    "bounds": [
+      -88.44156,
+      -89.98525,
+      170.3094,
+      187.90512
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play": {
+        "frames": 14,
+        "duration": 0.46667
+      }
+    },
+    "armature": "HitPar",
+    "texture": "res://assets/actor_library/textures/94d700bdaee0c13ce63f12490cca326d492c4e4f427b5099dfe05b05e82cc26d.png"
+  },
+  "vfx_aloe_heal": {
+    "actor": "res://assets/plant_vfx/actors/vfx_aloe_heal.json",
+    "default_clip": "Start",
+    "bounds": [
+      -134.9702,
+      -278.82001,
+      262.37388,
+      342.7896
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Throw": {
+        "frames": 60,
+        "duration": 2
+      },
+      "Loop": {
+        "frames": 60,
+        "duration": 2
+      },
+      "End": {
+        "frames": 40,
+        "duration": 1.33333
+      },
+      "Start": {
+        "frames": 60,
+        "duration": 2
+      }
+    },
+    "armature": "HealPar",
+    "texture": "res://assets/actor_library/textures/a0ff1bed005832d6a6775627f58524c70272c575de29fde067125e1434230495.png"
+  },
+  "vfx_iceweed_hit": {
+    "actor": "res://assets/plant_vfx/actors/vfx_iceweed_hit.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -130.40712,
+      -91.21377,
+      179.568,
+      136.2662
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 24,
+        "duration": 0.8
+      }
+    },
+    "armature": "Hit",
+    "texture": "res://assets/actor_library/textures/9ffc3d1d0441a31b689f6c76863a51de19732e45321374d4144e2e5b9cabad0d.png"
+  },
+  "vfx_iceweed_saw": {
+    "actor": "res://assets/plant_vfx/actors/vfx_iceweed_saw.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -225.83011,
+      -121.7246,
+      375.58092,
+      192.27292
+    ],
+    "origin": [
+      -38.03965,
+      -25.58814
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 6,
+        "duration": 0.2
+      }
+    },
+    "armature": "Saw",
+    "texture": "res://assets/actor_library/textures/9ffc3d1d0441a31b689f6c76863a51de19732e45321374d4144e2e5b9cabad0d.png"
+  },
+  "vfx_firegourd_fire": {
+    "actor": "res://assets/plant_vfx/actors/vfx_firegourd_fire.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -12.04469,
+      -152.36645,
+      334.36093,
+      266.73016
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 20,
+        "duration": 0.66667
+      },
+      "Start": {
+        "frames": 12,
+        "duration": 0.4
+      },
+      "Die": {
+        "frames": 7,
+        "duration": 0.23333
+      }
+    },
+    "armature": "Fire",
+    "texture": "res://assets/actor_library/textures/3db9d740169b6851f3c57b8bfe09eab9b7a60d71862b73f85bcf494d9b368bb8.png"
+  },
+  "vfx_jackolantern_fire": {
+    "actor": "res://assets/plant_vfx/actors/vfx_jackolantern_fire.json",
+    "default_clip": "Start0",
+    "bounds": [
+      -103.92405,
+      -264.62872,
+      230.29392,
+      330.77095
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Start0": {
+        "frames": 70,
+        "duration": 2.33333
+      },
+      "Start1": {
+        "frames": 70,
+        "duration": 2.33333
+      },
+      "Idle0": {
+        "frames": 40,
+        "duration": 1.33333
+      },
+      "Idle1": {
+        "frames": 40,
+        "duration": 1.33333
+      },
+      "Fade": {
+        "frames": 40,
+        "duration": 1.33333
+      }
+    },
+    "armature": "foodFire",
+    "texture": "res://assets/actor_library/textures/395184b6f356c9b5a46d01492a3564465e75c7153a98ffd8889320b621ee25ca.png"
+  },
+  "vfx_ghostpepper_fog": {
+    "actor": "res://assets/plant_vfx/actors/vfx_ghostpepper_fog.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -382.20544,
+      -64.52356,
+      758.12201,
+      138.50469
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Spawn": {
+        "frames": 60,
+        "duration": 2
+      },
+      "Fade": {
+        "frames": 60,
+        "duration": 2
+      },
+      "Idle": {
+        "frames": 60,
+        "duration": 2
+      }
+    },
+    "armature": "Fog",
+    "texture": "res://assets/actor_library/textures/a4351c311258f8fb97be0b637febc240d06caa8fb16ba7df54b193ecf7431442.png"
+  },
+  "vfx_vamporcini_bats": {
+    "actor": "res://assets/plant_vfx/actors/vfx_vamporcini_bats.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -298.97008,
+      -246.94172,
+      591.52016,
+      470.88345
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 30,
+        "duration": 1.25
+      },
+      "Death": {
+        "frames": 30,
+        "duration": 1.25
+      },
+      "Start": {
+        "frames": 30,
+        "duration": 1.25
+      }
+    },
+    "armature": "bats",
+    "texture": "res://assets/actor_library/textures/5ceb6c61054bbbb08f053b4f3e182d43c2f4e11e028fc030500504b27677b7b2.png"
+  },
+  "vfx_bambooshoot_prj": {
+    "actor": "res://assets/plant_vfx/actors/vfx_bambooshoot_prj.json",
+    "default_clip": "Spawn",
+    "bounds": [
+      -147.95618,
+      -124.39761,
+      224.93208,
+      155.73556
+    ],
+    "origin": [
+      -35.49014,
+      31.33795
+    ],
+    "clips": {
+      "IdleL": {
+        "frames": 10,
+        "duration": 0.33333
+      },
+      "IdleR": {
+        "frames": 10,
+        "duration": 0.33333
+      },
+      "DieR": {
+        "frames": 30,
+        "duration": 1
+      },
+      "DieL": {
+        "frames": 30,
+        "duration": 1
+      },
+      "Turn": {
+        "frames": 13,
+        "duration": 0.43333
+      },
+      "Spawn": {
+        "frames": 10,
+        "duration": 0.33333
+      }
+    },
+    "armature": "Prj",
+    "texture": "res://assets/actor_library/textures/f35cd287e3f5576e6ae4b37c5ea85a51cbeb560d5b71e84174f4710bfc4a3ab9.png"
+  },
+  "vfx_asparagus_hit": {
+    "actor": "res://assets/plant_vfx/actors/vfx_asparagus_hit.json",
+    "default_clip": "Play1",
+    "bounds": [
+      -94.32287,
+      -78.56737,
+      163.58551,
+      183.18971
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Play0": {
+        "frames": 7,
+        "duration": 0.23333
+      },
+      "Play1": {
+        "frames": 7,
+        "duration": 0.23333
+      }
+    },
+    "armature": "HitY",
+    "texture": "res://assets/actor_library/textures/db9cf9043261671f58da7fc3fb53313cb3e926529e8b63ba3452c13ad6eaf84a.png"
+  },
+  "vfx_buttercup_attack": {
+    "actor": "res://assets/plant_vfx/actors/vfx_buttercup_attack.json",
+    "default_clip": "PlayFood",
+    "bounds": [
+      -196.20586,
+      -235.47915,
+      531.02645,
+      277.49435
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "PlayFood": {
+        "frames": 12,
+        "duration": 0.4
+      }
+    },
+    "armature": "_attackParticle",
+    "texture": "res://assets/actor_library/textures/3a2e40ccf0061acc1911b83374a0177433c543272e7525f9c6bab0b56eb7306e.png"
+  },
+  "vfx_tanglekelp_hands": {
+    "actor": "res://assets/plant_vfx/actors/vfx_tanglekelp_hands.json",
+    "default_clip": "Play",
+    "bounds": [
+      -268.70194,
+      -429.05663,
+      504.17769,
+      503.50943
+    ],
+    "origin": [
+      -16.61309,
+      74.4528
+    ],
+    "clips": {
+      "Play": {
+        "frames": 95,
+        "duration": 3.16667
+      }
+    },
+    "armature": "TanglingHands",
+    "texture": "res://assets/actor_library/textures/f2ffa64a433f8d2fd437e307eaef89ae9d44b28b6a398a23f3f8eeb387f52008.png"
+  },
+  "vfx_torchwood_yellow": {
+    "actor": "res://assets/plant_vfx/actors/vfx_torchwood_yellow.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -133.81886,
+      -161.316,
+      268.66408,
+      225.85221
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 10,
+        "duration": 0.41667
+      }
+    },
+    "armature": "YellowFire",
+    "texture": "res://assets/actor_library/textures/4d94afdb3be63a91a47e3e766725c3eacc50005484ad38b837e8b4ab29ec8029.png"
+  },
+  "tile_lava": {
+    "actor": "res://assets/plant_vfx/actors/tile_lava.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -80,
+      -94,
+      219.96462,
+      188
+    ],
+    "origin": [
+      29.98231,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 60,
+        "duration": 2
+      },
+      "Spawn": {
+        "frames": 16,
+        "duration": 0.53333
+      },
+      "Fade": {
+        "frames": 70,
+        "duration": 2.33333
+      }
+    },
+    "armature": "Lava",
+    "texture": "res://assets/actor_library/textures/8b7243ab91c57a8e38369c33e267fe1e0cbb11cde789be5e866da49cdaccb01d.png"
+  },
+  "tile_sap": {
+    "actor": "res://assets/plant_vfx/actors/tile_sap.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -131,
+      -152.67,
+      262,
+      278
+    ],
+    "origin": [
+      0,
+      -13.67
+    ],
+    "clips": {
+      "Spawn": {
+        "frames": 6,
+        "duration": 0.2
+      },
+      "Idle": {
+        "frames": 1,
+        "duration": 0.03333
+      },
+      "Fade": {
+        "frames": 20,
+        "duration": 0.66667
+      }
+    },
+    "armature": "sapflingTile",
+    "texture": "res://assets/actor_library/textures/875adda47cdfc53c6734a0c1b66e5ca0f40d9368aa1bf29b3bfe1d537e4c68a5.png"
+  },
+  "tile_butter": {
+    "actor": "res://assets/plant_vfx/actors/tile_butter.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -131,
+      -152.67,
+      262,
+      278
+    ],
+    "origin": [
+      0,
+      -13.67
+    ],
+    "clips": {
+      "Spawn": {
+        "frames": 7,
+        "duration": 0.23333
+      },
+      "Idle": {
+        "frames": 10,
+        "duration": 0.33333
+      },
+      "Fade": {
+        "frames": 20,
+        "duration": 0.66667
+      }
+    },
+    "armature": "butterTile",
+    "texture": "res://assets/actor_library/textures/3a2e40ccf0061acc1911b83374a0177433c543272e7525f9c6bab0b56eb7306e.png"
+  },
+  "tile_goo": {
+    "actor": "res://assets/plant_vfx/actors/tile_goo.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -83,
+      -97.5,
+      166,
+      195
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "clips": {
+      "Idle": {
+        "frames": 5,
+        "duration": 0.20833
+      },
+      "Fade": {
+        "frames": 30,
+        "duration": 1.25
+      },
+      "Spawn": {
+        "frames": 10,
+        "duration": 0.41667
+      }
+    },
+    "armature": "Tile",
+    "texture": "res://assets/actor_library/textures/2751b180922487cee00c4ccbba567425ed3845873e4aed71625d2e2248d30dbd.png"
+  },
+  "tile_cranjelly": {
+    "actor": "res://assets/plant_vfx/actors/tile_cranjelly.json",
+    "default_clip": "Idle",
+    "bounds": [
+      -130.5,
+      -152.17,
+      261,
+      278
+    ],
+    "origin": [
+      0,
+      -13.17
+    ],
+    "clips": {
+      "Fade": {
+        "frames": 20,
+        "duration": 0.83333
+      },
+      "Idle": {
+        "frames": 10,
+        "duration": 0.41667
+      },
+      "Spawn": {
+        "frames": 7,
+        "duration": 0.29167
+      }
+    },
+    "armature": "JellyTile",
+    "texture": "res://assets/actor_library/textures/940ebd242efcfb16f40be3c990fccd811bcbc8be827ad26ed7974b625c087a86.png"
+  }
+}

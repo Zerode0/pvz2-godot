@@ -2,6 +2,7 @@
   "plants": {
     "sunflower": {
       "title": "向日葵",
+      "mint_family": "enlighten",
       "cost": 50,
       "recharge": 4.0,
       "health": 160,
@@ -18,6 +19,7 @@
     },
     "peashooter": {
       "title": "豌豆射手",
+      "mint_family": "appease",
       "cost": 100,
       "recharge": 4.0,
       "health": 160,
@@ -42,6 +44,7 @@
     },
     "wallnut": {
       "title": "坚果",
+      "mint_family": "reinforce",
       "cost": 50,
       "recharge": 12.0,
       "health": 1000,
@@ -57,7 +60,7 @@
   },
   "zombies": {
     "snowpea_test": {
-      "health": 150,
+      "health": 300,
       "speed": 20.0,
       "bite_damage": 30,
       "bite_interval": 0.8,
@@ -68,7 +71,59 @@
       "bite_clip": "eat",
       "death_clip": "die",
       "death_fade_duration": 0.3,
-      "title": "雪豌豆僵尸"
+      "title": "雪豌豆僵尸",
+      "death_responses": {
+        "fire": {
+          "mode": "replace",
+          "animation": "res://assets/death_effects/actors/ash_normal.json",
+          "clips": [
+            "PlayFloor"
+          ],
+          "advance_commands": {
+            "PlayFloor": "die"
+          },
+          "scale_to_unit_height": true,
+          "fade_duration": 0.3
+        },
+        "explosion": {
+          "mode": "replace",
+          "animation": "res://assets/death_effects/actors/ash_normal.json",
+          "clips": [
+            "PlayFloor"
+          ],
+          "advance_commands": {
+            "PlayFloor": "die"
+          },
+          "scale_to_unit_height": true,
+          "fade_duration": 0.3
+        },
+        "ash": {
+          "mode": "replace",
+          "animation": "res://assets/death_effects/actors/ash_normal.json",
+          "clips": [
+            "PlayFloor"
+          ],
+          "advance_commands": {
+            "PlayFloor": "die"
+          },
+          "scale_to_unit_height": true,
+          "fade_duration": 0.3
+        },
+        "electric": {
+          "mode": "replace",
+          "animation": "res://assets/death_effects/actors/ash_normal.json",
+          "clips": [
+            "Shock",
+            "PlayFloor"
+          ],
+          "advance_commands": {
+            "Shock": "ash",
+            "PlayFloor": "die"
+          },
+          "scale_to_unit_height": true,
+          "fade_duration": 0.3
+        }
+      }
     }
   },
   "schema_version": 1

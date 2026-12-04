@@ -39,7 +39,7 @@ func _load_actor_part(actor_path: String, ancestors: Array[String]) -> void:
 				errors.append("Duplicate actor: " + kind)
 			else:
 				destination[kind] = actors[group_name][kind]
-	for override_field in ["reaction_catalog", "visual_catalog", "death_catalog"]:
+	for override_field in ["reaction_catalog", "visual_catalog", "combat_catalog", "death_catalog"]:
 		if actors.has(override_field):
 			_apply_actor_overrides(str(actors[override_field]))
 
@@ -126,28 +126,74 @@ func _validate_actors() -> void:
 		for key in ["title", "cost", "recharge", "behavior", "icon"]:
 			if not definition.has(key):
 				errors.append("Missing plant field: %s.%s" % [kind, key])
-		if str(definition.get("behavior", "")) not in ["sun", "shoot", "block", "display"]:
+		var beh := str(definition.get("behavior", ""))
+		if beh not in ["sun", "shoot", "block", "instant", "display"]:
 			errors.append("Unsupported plant behavior: " + kind)
 		if float(definition.get("recharge", 0)) <= 0:
 			errors.append("Plant recharge must be positive: " + kind)
-		if str(definition.get("behavior", "")) in ["sun", "shoot"]:
-			for key in ["interval", "action_clip", "action_command"]:
-				if not definition.has(key):
-					errors.append("Missing action field: %s.%s" % [kind, key])
-		if str(definition.get("behavior", "")) == "shoot":
-			for key in ["projectile", "projectile_damage"]:
-				if not definition.has(key):
-					errors.append("Missing projectile field: %s.%s" % [kind, key])
-			var projectile: Dictionary = definition.get("projectile", {})
-			_validate_damage_context(kind + ".projectile", projectile)
-			for key in ["texture", "speed", "scale", "hit_radius", "despawn_x"]:
-				if not projectile.has(key):
-					errors.append("Missing projectile parameter: %s.%s" % [kind, key])
+		if beh in ["sun", "shoot"]:
+			if not definition.has("interval") or float(definition.get("interval", 0)) <= 0:
+				errors.append("Missing or nonpositive interval: " + kind)
+			if not definition.has("action_clip") and not bool(definition.get("allow_direct_action", false)):
+				errors.append("Missing action field: %s.action_clip" % kind)
+			if not definition.has("action_command") and not definition.has("action_commands") and not bool(definition.get("allow_fallback_fire", false)) and not bool(definition.get("allow_direct_action", false)):
+				errors.append("Missing action field: %s.action_command" % kind)
+		if beh == "shoot" or (beh == "block" and bool(definition.get("also_shoot", false))):
+			var style := str(definition.get("attack_style", "projectile"))
+			if style not in ["projectile", "beam", "cone_aoe", "radial_aoe", "chain_lightning", "melee", "chomp", "squash", "knockback", "spike", "charm_bolt", "drag_swallow", "heal_ally"]:
+				errors.append("Unsupported plant attack_style: %s (%s)" % [kind, style])
+			if style == "projectile":
+				for key in ["projectile", "projectile_damage"]:
+					if not definition.has(key):
+						errors.append("Missing projectile field: %s.%s" % [kind, key])
+				var projectile: Dictionary = definition.get("projectile", {})
+				_validate_damage_context(kind + ".projectile", projectile)
+				var has_visual := projectile.has("texture") or projectile.has("vfx_actor")
+				if not has_visual:
+					errors.append("Missing projectile visual (texture or vfx_actor): " + kind)
+				if projectile.has("vfx_actor"):
+					_validate_vfx_actor(kind + ".projectile.vfx_actor", str(projectile.vfx_actor))
+				if projectile.has("impact_vfx"):
+					_validate_vfx_actor(kind + ".projectile.impact_vfx", str(projectile.impact_vfx))
+				if str(projectile.get("motion", "straight")) in ["straight", "boomerang", "homing", "bowling"]:
+					for key in ["speed", "hit_radius", "despawn_x"]:
+						if not projectile.has(key):
+							errors.append("Missing projectile parameter: %s.%s" % [kind, key])
+		for vfx_key in ["attack_vfx", "muzzle_vfx", "hit_vfx", "instant_vfx", "tile_liquid_vfx"]:
+			if definition.has(vfx_key):
+				var vval: Variant = definition[vfx_key]
+				if vval is String:
+					_validate_vfx_actor("%s.%s" % [kind, vfx_key], vval)
+				elif vval is Dictionary and vval.has("vfx_actor"):
+					_validate_vfx_actor("%s.%s.vfx_actor" % [kind, vfx_key], str(vval.vfx_actor))
+		if definition.has("ambient_vfx") and definition.ambient_vfx is Dictionary and definition.ambient_vfx.has("vfx_actor"):
+			_validate_vfx_actor(kind + ".ambient_vfx.vfx_actor", str(definition.ambient_vfx.vfx_actor))
 	for kind: String in zombies:
-		_validate_damage_context(kind + ".bite_context", zombies[kind].get("bite_context", {}))
+		var zdef: Dictionary = zombies[kind]
+		_validate_damage_context(kind + ".bite_context", zdef.get("bite_context", {}))
+		_validate_damage_context(kind + ".attack_context", zdef.get("attack_context", {}))
 		for key in ["speed", "bite_damage", "bite_interval", "walk_clip", "bite_clip"]:
-			if not zombies[kind].has(key):
+			if not zdef.has(key):
 				errors.append("Missing zombie field: %s.%s" % [kind, key])
+		if zdef.has("attack_mode") and str(zdef.attack_mode) not in ["bite", "action"]:
+			errors.append("Unsupported zombie attack_mode: " + kind)
+		if zdef.has("attack_range") and float(zdef.attack_range) <= 0.0:
+			errors.append("Zombie attack_range must be positive: " + kind)
+		if zdef.has("attack_commands"):
+			var cmds: Variant = zdef.attack_commands
+			if not cmds is Array:
+				errors.append("Zombie attack_commands must be an array: " + kind)
+			else:
+				for cmd: Variant in cmds:
+					if not cmd is String or str(cmd).is_empty():
+						errors.append("Zombie attack command must be a nonempty string: " + kind)
+
+func _validate_vfx_actor(owner: String, path: String) -> void:
+	if path.is_empty():
+		return
+	var ok := FileAccess.file_exists(path) if path.get_extension() == "json" else ResourceLoader.exists(path)
+	if not ok:
+		errors.append("Missing VFX asset for %s: %s" % [owner, path])
 
 func _validate_damage_context(owner: String, context: Variant) -> void:
 	if not context is Dictionary:
