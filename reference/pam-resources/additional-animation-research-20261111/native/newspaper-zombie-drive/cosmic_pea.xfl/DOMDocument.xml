@@ -1,0 +1,126 @@
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" width="1" height="1" frameRate="30" currentTimeline="1" xflVersion="2.981" creatorInfo="Adobe Animate" platform="Windows" versionInfo="Saved by Animate Windows 21.0 build 42677" majorVersion="21" buildNumber="42677" viewAngle3D="1" vanishingPoint3DX="0.5" vanishingPoint3DY="0.5" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false" autoSaveHasPrompted="true" filetypeGUID="DD0DDBBF-5BEF-45B2-9F24-A3048D2A676F" fileGUID="B5E3B407C6B3D947ACF05D33CCC72F2E">
+     <media>
+          <DOMBitmapItem name="cosmic_pea_10x5" itemID="67a5d8a9-00003086" sourceExternalFilepath="Bitmap 28.png" sourceLastImported="1738922057" externalFileCRC32="3676378367" externalFileSize="216" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_10x5.png" bitmapDataHRef="M 82 1729353299.dat" frameRight="260" frameBottom="140"/>
+          <DOMBitmapItem name="cosmic_pea_112x36" itemID="67a5d8a9-00003087" sourceExternalFilepath="Bitmap 48.png" sourceLastImported="1738922057" externalFileCRC32="1127350182" externalFileSize="1134" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_112x36.png" bitmapDataHRef="M 102 1729353301.dat" frameRight="2880" frameBottom="940"/>
+          <DOMBitmapItem name="cosmic_pea_122x255" itemID="67a5d8a9-00003088" sourceExternalFilepath="Bitmap 50.png" sourceLastImported="1738922057" externalFileCRC32="2990740418" externalFileSize="31127" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_122x255.png" bitmapDataHRef="M 104 1729353301.dat" frameRight="3140" frameBottom="6540"/>
+          <DOMBitmapItem name="cosmic_pea_122x255_2" itemID="67a5d8a9-00003089" sourceExternalFilepath="Bitmap 52.png" sourceLastImported="1738922057" externalFileCRC32="3828953020" externalFileSize="16547" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_122x255_2.png" bitmapDataHRef="M 106 1729353301.dat" frameRight="3140" frameBottom="6540"/>
+          <DOMBitmapItem name="cosmic_pea_122x255_3" itemID="67a5d8a9-0000308a" sourceExternalFilepath="Bitmap 54.png" sourceLastImported="1738922057" externalFileCRC32="786583360" externalFileSize="32221" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_122x255_3.png" bitmapDataHRef="M 108 1729353301.dat" frameRight="3140" frameBottom="6540"/>
+          <DOMBitmapItem name="cosmic_pea_13x10" itemID="67a5d8a9-0000308b" sourceExternalFilepath="Bitmap 23.png" sourceLastImported="1738922057" externalFileCRC32="2318745147" externalFileSize="552" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_13x10.png" bitmapDataHRef="M 77 1729353299.dat" frameRight="340" frameBottom="260"/>
+          <DOMBitmapItem name="cosmic_pea_13x17" itemID="67a5d8a9-0000308c" sourceExternalFilepath="Bitmap 30.png" sourceLastImported="1738922057" externalFileCRC32="1293002203" externalFileSize="833" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_13x17.png" bitmapDataHRef="M 84 1729353299.dat" frameRight="340" frameBottom="460"/>
+          <DOMBitmapItem name="cosmic_pea_13x18" itemID="67a5d8a9-0000308d" sourceExternalFilepath="Bitmap 34.png" sourceLastImported="1738922057" externalFileCRC32="248432323" externalFileSize="1373" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_13x18.png" bitmapDataHRef="M 88 1729353300.dat" frameRight="340" frameBottom="480"/>
+          <DOMBitmapItem name="cosmic_pea_13x22" itemID="67a5d8a9-0000308e" sourceExternalFilepath="Bitmap 53.png" sourceLastImported="1738922057" externalFileCRC32="3426191326" externalFileSize="560" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_13x22.png" bitmapDataHRef="M 107 1729353301.dat" frameRight="340" frameBottom="580"/>
+          <DOMBitmapItem name="cosmic_pea_14x18" itemID="67a5d8a9-0000308f" sourceExternalFilepath="Bitmap 32.png" sourceLastImported="1738922057" externalFileCRC32="750271913" externalFileSize="1392" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_14x18.png" bitmapDataHRef="M 86 1729353299.dat" frameRight="360" frameBottom="480"/>
+          <DOMBitmapItem name="cosmic_pea_14x18_2" itemID="67a5d8a9-00003090" sourceExternalFilepath="Bitmap 36.png" sourceLastImported="1738922057" externalFileCRC32="3557815000" externalFileSize="1374" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_14x18_2.png" bitmapDataHRef="M 90 1729353300.dat" frameRight="360" frameBottom="480"/>
+          <DOMBitmapItem name="cosmic_pea_14x19" itemID="67a5d8a9-00003091" sourceExternalFilepath="Bitmap 35.png" sourceLastImported="1738922057" externalFileCRC32="955855208" externalFileSize="1509" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_14x19.png" bitmapDataHRef="M 89 1729353300.dat" frameRight="380" frameBottom="500"/>
+          <DOMBitmapItem name="cosmic_pea_15x11" itemID="67a5d8a9-00003092" sourceExternalFilepath="Bitmap 21.png" sourceLastImported="1738922057" externalFileCRC32="3384662447" externalFileSize="711" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_15x11.png" bitmapDataHRef="M 75 1729353299.dat" frameRight="400" frameBottom="300"/>
+          <DOMBitmapItem name="cosmic_pea_15x23" itemID="67a5d8a9-00003093" sourceExternalFilepath="Bitmap 29.png" sourceLastImported="1738922057" externalFileCRC32="3430793682" externalFileSize="664" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_15x23.png" bitmapDataHRef="M 83 1729353299.dat" frameRight="400" frameBottom="600"/>
+          <DOMBitmapItem name="cosmic_pea_16x72" itemID="67a5d8a9-00003094" sourceExternalFilepath="Bitmap 8.png" sourceLastImported="1738922057" externalFileCRC32="3228300427" externalFileSize="2041" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_16x72.png" bitmapDataHRef="M 62 1729353298.dat" frameRight="420" frameBottom="1860"/>
+          <DOMBitmapItem name="cosmic_pea_17x19" itemID="67a5d8a9-00003095" sourceExternalFilepath="Bitmap 25.png" sourceLastImported="1738922057" externalFileCRC32="2717748181" externalFileSize="918" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_17x19.png" bitmapDataHRef="M 79 1729353299.dat" frameRight="440" frameBottom="500"/>
+          <DOMBitmapItem name="cosmic_pea_17x23" itemID="67a5d8a9-00003096" sourceExternalFilepath="Bitmap 31.png" sourceLastImported="1738922057" externalFileCRC32="1534723017" externalFileSize="1292" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_17x23.png" bitmapDataHRef="M 85 1729353299.dat" frameRight="440" frameBottom="600"/>
+          <DOMBitmapItem name="cosmic_pea_21x36" itemID="67a5d8a9-00003097" sourceExternalFilepath="Bitmap 20.png" sourceLastImported="1738922057" externalFileCRC32="414722434" externalFileSize="2087" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_21x36.png" bitmapDataHRef="M 74 1729353299.dat" frameRight="540" frameBottom="940"/>
+          <DOMBitmapItem name="cosmic_pea_25x25" itemID="67a5d8a9-00003098" sourceExternalFilepath="Bitmap 1.png" sourceLastImported="1738922057" externalFileSize="1191" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_25x25.png" bitmapDataHRef="M 27 1729353382.dat" frameRight="660" frameBottom="660"/>
+          <DOMBitmapItem name="cosmic_pea_25x32" itemID="67a5d8a9-00003099" sourceExternalFilepath="Bitmap 22.png" sourceLastImported="1738922057" externalFileCRC32="3010876489" externalFileSize="2358" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_25x32.png" bitmapDataHRef="M 76 1729353299.dat" frameRight="640" frameBottom="820"/>
+          <DOMBitmapItem name="cosmic_pea_30x38" itemID="67a5d8a9-0000309a" sourceExternalFilepath="Bitmap 27.png" sourceLastImported="1738922057" externalFileCRC32="1888393539" externalFileSize="3426" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_30x38.png" bitmapDataHRef="M 81 1729353299.dat" frameRight="780" frameBottom="980"/>
+          <DOMBitmapItem name="cosmic_pea_31x20" itemID="67a5d8a9-0000309b" sourceExternalFilepath="Bitmap 19.png" sourceLastImported="1738922057" externalFileCRC32="439405289" externalFileSize="2489" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_31x20.png" bitmapDataHRef="M 73 1729353299.dat" frameRight="800" frameBottom="520"/>
+          <DOMBitmapItem name="cosmic_pea_32x43" itemID="67a5d8a9-0000309c" sourceExternalFilepath="Bitmap 49.png" sourceLastImported="1738922057" externalFileCRC32="119963267" externalFileSize="1111" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_32x43.png" bitmapDataHRef="M 103 1729353301.dat" frameRight="840" frameBottom="1120"/>
+          <DOMBitmapItem name="cosmic_pea_57x52" itemID="67a5d8a9-0000309d" sourceExternalFilepath="Bitmap 24.png" sourceLastImported="1738922057" externalFileCRC32="1558371809" externalFileSize="8926" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_57x52.png" bitmapDataHRef="M 78 1729353299.dat" frameRight="1460" frameBottom="1340"/>
+          <DOMBitmapItem name="cosmic_pea_61x27" itemID="67a5d8a9-0000309e" sourceExternalFilepath="Bitmap 1.png" sourceLastImported="1738922082" externalFileSize="4421" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_61x27.png" bitmapDataHRef="M 27 1738922087.dat" frameRight="1580" frameBottom="700"/>
+          <DOMBitmapItem name="cosmic_pea_6x6" itemID="67a5d8a9-0000309f" sourceExternalFilepath="Bitmap 51.png" sourceLastImported="1738922057" externalFileCRC32="2757724942" externalFileSize="284" allowSmoothing="true" useImportedJPEGData="false" compressionType="lossless" originalCompressionType="lossless" quality="50" href="cosmic_pea_6x6.png" bitmapDataHRef="M 105 1729353301.dat" frameRight="160" frameBottom="160"/>
+     </media>
+     <symbols>
+          <Include href="A_Main.xml" loadImmediate="false" itemID="67a59c62-00000d61" lastModified="1738906722"/>
+          <Include href="Symbol 23.xml" itemIcon="1" loadImmediate="false" itemID="6713d64b-000025f8" lastModified="1729353298"/>
+          <Include href="Symbol 54.xml" loadImmediate="false" itemID="6713d64b-00002604" lastModified="1729353299"/>
+          <Include href="Symbol 57.xml" loadImmediate="false" itemID="6713d64b-00002605" lastModified="1729353299"/>
+          <Include href="Symbol 60.xml" itemID="6713d64b-00002606" lastModified="1729353299"/>
+          <Include href="Symbol 62.xml" itemIcon="1" loadImmediate="false" itemID="6713d64b-00002607" lastModified="1729353299"/>
+          <Include href="Symbol 63.xml" itemID="6713d64b-00002608" lastModified="1729352982"/>
+          <Include href="Symbol 66.xml" itemID="6713d64b-00002609" lastModified="1729353299"/>
+          <Include href="Symbol 69.xml" loadImmediate="false" itemID="6713d64b-0000260a" lastModified="1729353299"/>
+          <Include href="Symbol 70.xml" itemID="6713d64b-0000260b" lastModified="1729352982"/>
+          <Include href="Symbol 73.xml" loadImmediate="false" itemID="6713d64b-0000260c" lastModified="1729353299"/>
+          <Include href="Symbol 76.xml" loadImmediate="false" itemID="6713d64b-0000260d" lastModified="1738922128"/>
+          <Include href="Symbol 77.xml" itemID="6713d64b-0000260e" lastModified="1729352982"/>
+          <Include href="Symbol 80.xml" loadImmediate="false" itemID="6713d64b-0000260f" lastModified="1729353299"/>
+          <Include href="Symbol 85.xml" itemIcon="1" loadImmediate="false" itemID="6713d64b-00002610" lastModified="1729353299"/>
+          <Include href="Symbol 88.xml" loadImmediate="false" itemID="6713d64b-00002611" lastModified="1729353299"/>
+          <Include href="Symbol 92.xml" itemID="6713d64b-00002613" lastModified="1729353382"/>
+          <Include href="Symbol 93.xml" itemID="6713d64b-00002614" lastModified="1729352982"/>
+          <Include href="Symbol 96.xml" loadImmediate="false" itemID="6713d64b-00002615" lastModified="1729353300"/>
+          <Include href="Symbol 99.xml" loadImmediate="false" itemID="6713d64b-00002616" lastModified="1729353300"/>
+          <Include href="Symbol 102.xml" loadImmediate="false" itemID="6713d64b-00002617" lastModified="1729353300"/>
+          <Include href="Symbol 136.xml" itemID="6713d64b-00002627" lastModified="1729353301"/>
+          <Include href="Symbol 139.xml" loadImmediate="false" itemID="6713d64b-00002628" lastModified="1729353301"/>
+          <Include href="Symbol 141.xml" itemIcon="1" loadImmediate="false" itemID="6713d64b-00002629" lastModified="1729353301"/>
+          <Include href="Symbol 143.xml" itemIcon="1" loadImmediate="false" itemID="6713d64b-0000262a" lastModified="1729353301"/>
+          <Include href="Symbol 145.xml" itemIcon="1" loadImmediate="false" itemID="6713d64b-0000262b" lastModified="1729353301"/>
+          <Include href="Symbol 147.xml" itemIcon="1" loadImmediate="false" itemID="6713d64b-0000262c" lastModified="1729353301"/>
+          <Include href="Symbol 149.xml" itemIcon="1" loadImmediate="false" itemID="6713d64b-0000262d" lastModified="1729353301"/>
+     </symbols>
+     <timelines>
+          <DOMTimeline name="Scene 1">
+               <layers>
+                    <DOMLayer name="labels" color="#9933CC" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="31" name="idle" labelType="name" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="31" duration="71" name="conjure" labelType="name" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="actions" color="#4FFF4F" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="30" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="30" keyMode="9728">
+                                   <Actionscript>
+                                        <script><![CDATA[stop();]]></script>
+                                   </Actionscript>
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="31" duration="30" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="61" keyMode="9728">
+                                   <Actionscript>
+                                        <script><![CDATA[fscommand("use_action");]]></script>
+                                   </Actionscript>
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="62" duration="39" keyMode="9728">
+                                   <elements/>
+                              </DOMFrame>
+                              <DOMFrame index="101" keyMode="9728">
+                                   <Actionscript>
+                                        <script><![CDATA[stop();]]></script>
+                                   </Actionscript>
+                                   <elements/>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+                    <DOMLayer name="art" color="#00FFFF" current="true" isSelected="true" autoNamed="false">
+                         <frames>
+                              <DOMFrame index="0" duration="102" keyMode="9728">
+                                   <elements>
+                                        <DOMSymbolInstance libraryItemName="A_Main" symbolType="graphic" loop="loop">
+                                             <matrix>
+                                                  <Matrix tx="-35.05" ty="-328.2"/>
+                                             </matrix>
+                                             <transformationPoint>
+                                                  <Point x="224.9" y="298.05"/>
+                                             </transformationPoint>
+                                        </DOMSymbolInstance>
+                                   </elements>
+                              </DOMFrame>
+                         </frames>
+                    </DOMLayer>
+               </layers>
+          </DOMTimeline>
+     </timelines>
+     <scripts/>
+     <PrinterSettings/>
+     <publishHistory/>
+</DOMDocument>

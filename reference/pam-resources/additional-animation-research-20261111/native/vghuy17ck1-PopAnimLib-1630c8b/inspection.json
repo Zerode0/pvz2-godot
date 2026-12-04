@@ -1,0 +1,470 @@
+{
+  "tool": "LambdaEd1th/pam-viewer",
+  "version": "v0.1.1",
+  "total": 1,
+  "decoded": 1,
+  "entries": [
+    {
+      "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/SUNFLOWER.PAM",
+      "status": "decoded",
+      "sha256": "52dbdbe468b5d0241144fd78d2017593c29ca42267116d8c0ffdf6c8d62798b8",
+      "bytes": 118784,
+      "version": 6,
+      "frame_rate": 30,
+      "images": [
+        {
+          "name": "sunflower_34x19|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_34X19",
+          "size": [
+            34,
+            19
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2,
+            -2
+          ]
+        },
+        {
+          "name": "sunflower_19x47|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_19X47",
+          "size": [
+            19,
+            47
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.5,
+            -2.55
+          ]
+        },
+        {
+          "name": "sunflower_17x15|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_17X15",
+          "size": [
+            17,
+            15
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.35,
+            -2.4
+          ]
+        },
+        {
+          "name": "sunflower_37x21|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_37X21",
+          "size": [
+            37,
+            21
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2,
+            -1.95
+          ]
+        },
+        {
+          "name": "sunflower_107x90|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_107X90",
+          "size": [
+            107,
+            90
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.55,
+            -2.55
+          ]
+        },
+        {
+          "name": "sunflower_74x61|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_74X61",
+          "size": [
+            74,
+            61
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.45,
+            -2.6
+          ]
+        },
+        {
+          "name": "sunflower_55x15|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_55X15",
+          "size": [
+            55,
+            15
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -3.15,
+            -3.35
+          ]
+        },
+        {
+          "name": "sunflower_13x22|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_13X22",
+          "size": [
+            13,
+            22
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -1.1,
+            -1.65
+          ]
+        },
+        {
+          "name": "sunflower_81x33|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_81X33",
+          "size": [
+            81,
+            33
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.5,
+            -2.5
+          ]
+        },
+        {
+          "name": "sunflower_55x41|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_55X41",
+          "size": [
+            55,
+            41
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -7.2,
+            -8.35
+          ]
+        },
+        {
+          "name": "sunflower_11x10|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_11X10",
+          "size": [
+            11,
+            10
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            36.8,
+            5.3
+          ]
+        },
+        {
+          "name": "sunflower_10x9|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_10X9",
+          "size": [
+            10,
+            9
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2,
+            -2
+          ]
+        },
+        {
+          "name": "sunflower_12x16|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_12X16",
+          "size": [
+            12,
+            16
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.5,
+            -2.5
+          ]
+        },
+        {
+          "name": "sunflower_39x35|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_39X35",
+          "size": [
+            39,
+            35
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.5,
+            -2.5
+          ]
+        },
+        {
+          "name": "sunflower_26x12|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_26X12",
+          "size": [
+            26,
+            12
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2,
+            -2
+          ]
+        },
+        {
+          "name": "sunflower_14x10|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_14X10",
+          "size": [
+            14,
+            10
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -4.75,
+            -1.5
+          ]
+        },
+        {
+          "name": "sunflower_40x35|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_40X35",
+          "size": [
+            40,
+            35
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -4.55,
+            -1.25
+          ]
+        },
+        {
+          "name": "sunflower_28x15|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_28X15",
+          "size": [
+            28,
+            15
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.95,
+            -3.8
+          ]
+        },
+        {
+          "name": "sunflower_85x36|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_85X36",
+          "size": [
+            85,
+            36
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -6.35,
+            -3.8
+          ]
+        },
+        {
+          "name": "sunflower_94x64|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_94X64",
+          "size": [
+            94,
+            64
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -29.75,
+            -16.8
+          ]
+        },
+        {
+          "name": "sunflower_70x72|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_70X72",
+          "size": [
+            70,
+            72
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -34.95,
+            -35.5
+          ]
+        },
+        {
+          "name": "sunflower_71x34|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_71X34",
+          "size": [
+            71,
+            34
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.65,
+            -2.5
+          ]
+        },
+        {
+          "name": "sunflower_132x115|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_132X115",
+          "size": [
+            132,
+            115
+          ],
+          "transform": [
+            1.0924118041992188,
+            0,
+            0,
+            1.0924118041992188,
+            -15.7,
+            -15.7
+          ]
+        },
+        {
+          "name": "sunflower_55x19|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_55X19",
+          "size": [
+            55,
+            19
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.95,
+            -3.6
+          ]
+        },
+        {
+          "name": "sunflower_74x61_2|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_74X61_2",
+          "size": [
+            74,
+            61
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2.45,
+            -2.6
+          ]
+        },
+        {
+          "name": "sunflower_20x11|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_20X11",
+          "size": [
+            20,
+            11
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2,
+            -1.5
+          ]
+        },
+        {
+          "name": "sunflower_20x17|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_20X17",
+          "size": [
+            20,
+            17
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2,
+            -1.9
+          ]
+        },
+        {
+          "name": "sunflower_20x16|IMAGE_PLANT_SUNFLOWER_SUNFLOWER_20X16",
+          "size": [
+            20,
+            16
+          ],
+          "transform": [
+            1,
+            0,
+            0,
+            1,
+            -2,
+            -2.35
+          ]
+        }
+      ],
+      "sprites": 30,
+      "main_frames": 230,
+      "labels": [
+        {
+          "label": "idle",
+          "frame": 0
+        },
+        {
+          "label": "special",
+          "frame": 60
+        },
+        {
+          "label": "plantfood_on",
+          "frame": 120
+        },
+        {
+          "label": "plantfood",
+          "frame": 135
+        },
+        {
+          "label": "plantfood_off",
+          "frame": 150
+        },
+        {
+          "label": "water",
+          "frame": 165
+        }
+      ],
+      "commands": [
+        "use_action",
+        "use_special"
+      ]
+    }
+  ]
+}

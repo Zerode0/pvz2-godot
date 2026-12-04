@@ -1,0 +1,2303 @@
+{
+  "schema": "pvz2-additional-animation-index-v1",
+  "survey_date": "2026-11-11",
+  "entries": [
+    {
+      "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl",
+      "format": "xfl-directory",
+      "source_url": "https://drive.google.com/drive/folders/1Yr-GLkeQKPzCW2lbZh6F2RHJ1UTIiSEe",
+      "revision": "Google Drive folder 1Yr-GLkeQKPzCW2lbZh6F2RHJ1UTIiSEe; observed 2026-11-11",
+      "sha256": "2d53907966af5ff775e1c7a6e59f7907ef9e86749e036dba4ec9e2ecc93f93e5",
+      "sha256_scope": "DOMDocument.xml",
+      "character": "Cosmic Pea",
+      "group": "plant",
+      "source_item_id": "1Yr-GLkeQKPzCW2lbZh6F2RHJ1UTIiSEe",
+      "companion_files": [
+        {
+          "sha256": "29ac2e403620428ee4130686b456aefb0cc6d45e3be6e9c3191af906c1301f38",
+          "drive_item_id": "1rmnuyi2O2Gc5AlWt6UGeDTVtXrSXyyRA",
+          "source_path": "anim.xfl",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/anim.xfl",
+          "source_url": "https://drive.google.com/file/d/1rmnuyi2O2Gc5AlWt6UGeDTVtXrSXyyRA/view"
+        },
+        {
+          "sha256": "c807b257d32936d46a237f9d1a2e807f710a12cd36dac346614542407e8a7477",
+          "drive_item_id": "1v5oGYKnnNWFjuOnBf7CILXcfeKi09eHQ",
+          "source_path": "LIBRARY\\A_Main.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/A_Main.xml",
+          "source_url": "https://drive.google.com/file/d/1v5oGYKnnNWFjuOnBf7CILXcfeKi09eHQ/view"
+        },
+        {
+          "sha256": "990e1fe17af76561a4af9855b7b09b84085341e1e2f0b6a924aa1ec178ab3f55",
+          "drive_item_id": "15UoguvR4wowKEdGTbSiEF-lduWqxYo6w",
+          "source_path": "LIBRARY\\cosmic_pea_10x5.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_10x5.png",
+          "source_url": "https://drive.google.com/file/d/15UoguvR4wowKEdGTbSiEF-lduWqxYo6w/view"
+        },
+        {
+          "sha256": "3a0d5bd15c8108b535b03fd10b0507f52806d0073c683cf7a28b3665f0fe80e0",
+          "drive_item_id": "1_xvBImAuLUkiPlOqw8chm-QeD-zV1l2G",
+          "source_path": "LIBRARY\\cosmic_pea_112x36.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_112x36.png",
+          "source_url": "https://drive.google.com/file/d/1_xvBImAuLUkiPlOqw8chm-QeD-zV1l2G/view"
+        },
+        {
+          "sha256": "9a19caae940571ec9fe29795ba5652402b283a7cc617b42368c0a1541670153b",
+          "drive_item_id": "15TRFmLcsDeHmi1pqYkOF6dbpL1JGHOeG",
+          "source_path": "LIBRARY\\cosmic_pea_122x255.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_122x255.png",
+          "source_url": "https://drive.google.com/file/d/15TRFmLcsDeHmi1pqYkOF6dbpL1JGHOeG/view"
+        },
+        {
+          "sha256": "0af9a00955ab528feb42c4c436a738f81627095d5c971ce0278b16b0886e9d22",
+          "drive_item_id": "1pzlbrloKcBzwEvOU5z6sb7uGCDybVJWP",
+          "source_path": "LIBRARY\\cosmic_pea_122x255_2.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_122x255_2.png",
+          "source_url": "https://drive.google.com/file/d/1pzlbrloKcBzwEvOU5z6sb7uGCDybVJWP/view"
+        },
+        {
+          "sha256": "67c8f97a06a16e6f64a9cdd040096c2e0d775471866687b34bb95d7d2e4b749a",
+          "drive_item_id": "171UHmnEnK3pofPi2Z2Fl09X6dnOCYd6h",
+          "source_path": "LIBRARY\\cosmic_pea_122x255_3.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_122x255_3.png",
+          "source_url": "https://drive.google.com/file/d/171UHmnEnK3pofPi2Z2Fl09X6dnOCYd6h/view"
+        },
+        {
+          "sha256": "3e56d0bb3ba5038092a282abe2f533ab57bb204298edf4bfbe338d34c12590a2",
+          "drive_item_id": "16xFiy_bXu1AsWTy04YAIFcIPyXYomKzP",
+          "source_path": "LIBRARY\\cosmic_pea_13x10.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_13x10.png",
+          "source_url": "https://drive.google.com/file/d/16xFiy_bXu1AsWTy04YAIFcIPyXYomKzP/view"
+        },
+        {
+          "sha256": "6cab1d2305a0dc8274fe60090af96043a9340467d65f086c44d87a40619b347e",
+          "drive_item_id": "1jSw4_5g9KKoA_ugRR34R60BOBMOVnBJ1",
+          "source_path": "LIBRARY\\cosmic_pea_13x17.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_13x17.png",
+          "source_url": "https://drive.google.com/file/d/1jSw4_5g9KKoA_ugRR34R60BOBMOVnBJ1/view"
+        },
+        {
+          "sha256": "0d371ece9e508f1a0551866e88f95531c687c11eb2da14d994d1bac6ad605c09",
+          "drive_item_id": "1rB2ljCw_8vmb_nl92d3dWkDA4FLqV4Mi",
+          "source_path": "LIBRARY\\cosmic_pea_13x18.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_13x18.png",
+          "source_url": "https://drive.google.com/file/d/1rB2ljCw_8vmb_nl92d3dWkDA4FLqV4Mi/view"
+        },
+        {
+          "sha256": "41125de72e3c6305baa273a8db43faa5089ed326e77575ceb4eb933f9fc49eac",
+          "drive_item_id": "1WDkjWTBd0vrwY019UwkdnJHrGvdsHAw1",
+          "source_path": "LIBRARY\\cosmic_pea_13x22.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_13x22.png",
+          "source_url": "https://drive.google.com/file/d/1WDkjWTBd0vrwY019UwkdnJHrGvdsHAw1/view"
+        },
+        {
+          "sha256": "8903cb824c9723e3827a26513bf1298cb9b3b4abeebccbf8b5f2e28e783e1e8f",
+          "drive_item_id": "11C7ruwgRDW-u5dZyPYTnEzur_qm7DRab",
+          "source_path": "LIBRARY\\cosmic_pea_14x18.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_14x18.png",
+          "source_url": "https://drive.google.com/file/d/11C7ruwgRDW-u5dZyPYTnEzur_qm7DRab/view"
+        },
+        {
+          "sha256": "985cc249440629b13b3508fb25c03af94c083b3ca9b107d7328c261815861f1e",
+          "drive_item_id": "1MDwM3Aw8cxx28DvgjLtEvm9NL8C-f4Ab",
+          "source_path": "LIBRARY\\cosmic_pea_14x18_2.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_14x18_2.png",
+          "source_url": "https://drive.google.com/file/d/1MDwM3Aw8cxx28DvgjLtEvm9NL8C-f4Ab/view"
+        },
+        {
+          "sha256": "20a34dd71fc913bbc0534111d869bf07b903a9ea38787f16056377738d5e273c",
+          "drive_item_id": "1Z1AuKUIdNIvQuft-dyOIFQjYnRbJN32e",
+          "source_path": "LIBRARY\\cosmic_pea_14x19.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_14x19.png",
+          "source_url": "https://drive.google.com/file/d/1Z1AuKUIdNIvQuft-dyOIFQjYnRbJN32e/view"
+        },
+        {
+          "sha256": "4447b0b7e6cb4f16903a7ad8c6b4ad030a274146372066bb6ba3ccc658d2f084",
+          "drive_item_id": "1HquXcdjIPKGrQst4laluGGyBR4Wc8U4Z",
+          "source_path": "LIBRARY\\cosmic_pea_15x11.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_15x11.png",
+          "source_url": "https://drive.google.com/file/d/1HquXcdjIPKGrQst4laluGGyBR4Wc8U4Z/view"
+        },
+        {
+          "sha256": "020465e4affc16748186eb5cf653af346e779f59d6f8a72e48c7e3f04d021941",
+          "drive_item_id": "1LN-X3hX3cIl-WT0Im77ATwPAiHPOzpjo",
+          "source_path": "LIBRARY\\cosmic_pea_15x23.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_15x23.png",
+          "source_url": "https://drive.google.com/file/d/1LN-X3hX3cIl-WT0Im77ATwPAiHPOzpjo/view"
+        },
+        {
+          "sha256": "bef9773dd6ba745e49750b1f921898286cc24c702c681e0bc08330f73f9e5b46",
+          "drive_item_id": "1Ltf-5WO5s2LLYpIcGfTS1PeOPjpEwVMT",
+          "source_path": "LIBRARY\\cosmic_pea_16x72.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_16x72.png",
+          "source_url": "https://drive.google.com/file/d/1Ltf-5WO5s2LLYpIcGfTS1PeOPjpEwVMT/view"
+        },
+        {
+          "sha256": "4b7c377010ce5badb720db50fb1386dae0ffad1f2b5011e29e87db442542e0af",
+          "drive_item_id": "1uPXtdrmD-9NGDNzogq78-teVh-7TwLi_",
+          "source_path": "LIBRARY\\cosmic_pea_17x19.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_17x19.png",
+          "source_url": "https://drive.google.com/file/d/1uPXtdrmD-9NGDNzogq78-teVh-7TwLi_/view"
+        },
+        {
+          "sha256": "3eeac34384b3e9d29c98a5926b0fdfbbcf274ecadd169027dd8270f3cc4596e4",
+          "drive_item_id": "1cCS_stBaJRkoewaRgVpEgg_oY_0v3i9F",
+          "source_path": "LIBRARY\\cosmic_pea_17x23.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_17x23.png",
+          "source_url": "https://drive.google.com/file/d/1cCS_stBaJRkoewaRgVpEgg_oY_0v3i9F/view"
+        },
+        {
+          "sha256": "5f879ad259bc6124d865bfec6550e7c7b6ef2226cd4b561fb7f8ede4f2d341d3",
+          "drive_item_id": "1oojSOVX96dgXNvz4fp50pDizMRVm0gDS",
+          "source_path": "LIBRARY\\cosmic_pea_21x36.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_21x36.png",
+          "source_url": "https://drive.google.com/file/d/1oojSOVX96dgXNvz4fp50pDizMRVm0gDS/view"
+        },
+        {
+          "sha256": "20c33e892718efda74507b210a536286e05c33d3e8929dcd13837e7e5efb2521",
+          "drive_item_id": "1WfKmZQIxb3sFHDMvGHOD4UkvD3bo-4li",
+          "source_path": "LIBRARY\\cosmic_pea_25x25.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_25x25.png",
+          "source_url": "https://drive.google.com/file/d/1WfKmZQIxb3sFHDMvGHOD4UkvD3bo-4li/view"
+        },
+        {
+          "sha256": "5fa97043186106aa2ea9ef2ac1773e69b49f5ddd02443df1565c8e04776c1703",
+          "drive_item_id": "1yWC2NcPUZ2wT4LfOL6y2RI4oEIk8mWJQ",
+          "source_path": "LIBRARY\\cosmic_pea_25x32.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_25x32.png",
+          "source_url": "https://drive.google.com/file/d/1yWC2NcPUZ2wT4LfOL6y2RI4oEIk8mWJQ/view"
+        },
+        {
+          "sha256": "170b3630f992b96a3136ee5d23f23a704b89208b615471a51667bf2a1d26410b",
+          "drive_item_id": "10TuwPRk_F1CBS-Aw2L9MxxjMFnVOeavy",
+          "source_path": "LIBRARY\\cosmic_pea_30x38.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_30x38.png",
+          "source_url": "https://drive.google.com/file/d/10TuwPRk_F1CBS-Aw2L9MxxjMFnVOeavy/view"
+        },
+        {
+          "sha256": "68b454456a495d6f9dd23a927a6357e6409b03e37fe750f3b2b2cddc15aea177",
+          "drive_item_id": "15QZKny8J81vuwbLM1mz_L-QeroAkYqGZ",
+          "source_path": "LIBRARY\\cosmic_pea_31x20.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_31x20.png",
+          "source_url": "https://drive.google.com/file/d/15QZKny8J81vuwbLM1mz_L-QeroAkYqGZ/view"
+        },
+        {
+          "sha256": "981682d346b9215c176dd973746f79739106455f5edf67fcaf91f3718e3fe9ee",
+          "drive_item_id": "1Xsp37yFOIUUuKgMjF3QNanQ5GziICt8n",
+          "source_path": "LIBRARY\\cosmic_pea_32x43.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_32x43.png",
+          "source_url": "https://drive.google.com/file/d/1Xsp37yFOIUUuKgMjF3QNanQ5GziICt8n/view"
+        },
+        {
+          "sha256": "bf83a8870825cd99eab25f73dfc160a68e15e5075bc8a4b5bf2e81fc731a47e5",
+          "drive_item_id": "1C_KDly11cyNfEhzK4OFZE8aV8OyhDGgh",
+          "source_path": "LIBRARY\\cosmic_pea_57x52.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_57x52.png",
+          "source_url": "https://drive.google.com/file/d/1C_KDly11cyNfEhzK4OFZE8aV8OyhDGgh/view"
+        },
+        {
+          "sha256": "6dbc296204e5b5b1f6b966cf497e9e04cf50b940efceb68d2e3580397f34a58a",
+          "drive_item_id": "1PHpk6D6Xhw0544KIZ7NnE36mmjjaa1ap",
+          "source_path": "LIBRARY\\cosmic_pea_61x27.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_61x27.png",
+          "source_url": "https://drive.google.com/file/d/1PHpk6D6Xhw0544KIZ7NnE36mmjjaa1ap/view"
+        },
+        {
+          "sha256": "ec96533834b7cb560fed2108901119e342cac97da5d0e52b4401497f92369341",
+          "drive_item_id": "17OQZohGvSyCSF_-ZD1-7_DYeaqBAw35T",
+          "source_path": "LIBRARY\\cosmic_pea_6x6.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/cosmic_pea_6x6.png",
+          "source_url": "https://drive.google.com/file/d/17OQZohGvSyCSF_-ZD1-7_DYeaqBAw35T/view"
+        },
+        {
+          "sha256": "0765556307d06870acdd384e62e69990991abd181b8f705457f9482275b98767",
+          "drive_item_id": "1Y5UggvOMx_BqzJwdltEwmdx2VBq8b44M",
+          "source_path": "LIBRARY\\Symbol 102.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 102.xml",
+          "source_url": "https://drive.google.com/file/d/1Y5UggvOMx_BqzJwdltEwmdx2VBq8b44M/view"
+        },
+        {
+          "sha256": "6ff9f954468c09e17208a004b4048a484e6eed21a8469492966ad9a4b89fca25",
+          "drive_item_id": "1qlqZf_wge7n3a6FW16i_OPn-Nnc4-JWG",
+          "source_path": "LIBRARY\\Symbol 136.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 136.xml",
+          "source_url": "https://drive.google.com/file/d/1qlqZf_wge7n3a6FW16i_OPn-Nnc4-JWG/view"
+        },
+        {
+          "sha256": "df05575c8e689044d1504c38708c536934b41fc07a61d4328aa9cee23192645c",
+          "drive_item_id": "1p_z_hdGMfqu31B3ASIAZINepV4pTafhC",
+          "source_path": "LIBRARY\\Symbol 139.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 139.xml",
+          "source_url": "https://drive.google.com/file/d/1p_z_hdGMfqu31B3ASIAZINepV4pTafhC/view"
+        },
+        {
+          "sha256": "386719ff7690b4998f74d59b016f8f40281b45de6e08b67dc7a7d9df674b72fa",
+          "drive_item_id": "1RAfNDPzFtR-vfhl-LepG8QJKCIFBnMqA",
+          "source_path": "LIBRARY\\Symbol 141.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 141.xml",
+          "source_url": "https://drive.google.com/file/d/1RAfNDPzFtR-vfhl-LepG8QJKCIFBnMqA/view"
+        },
+        {
+          "sha256": "8c7910c386c3120b440bb92be62acf9a735189c94673e87d9ff2245e6dd178ba",
+          "drive_item_id": "1ChXp9kSHbB1xhah05dCnJDxxN5zdh2Qc",
+          "source_path": "LIBRARY\\Symbol 143.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 143.xml",
+          "source_url": "https://drive.google.com/file/d/1ChXp9kSHbB1xhah05dCnJDxxN5zdh2Qc/view"
+        },
+        {
+          "sha256": "9842f79e2913587adf3be3d7df4c3c3795bf73a1d6472b37543ddcec646bf56f",
+          "drive_item_id": "1ByxoegLkAv1B9DhgWDZX3jvTR3WY9-DF",
+          "source_path": "LIBRARY\\Symbol 145.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 145.xml",
+          "source_url": "https://drive.google.com/file/d/1ByxoegLkAv1B9DhgWDZX3jvTR3WY9-DF/view"
+        },
+        {
+          "sha256": "7e0ef6c9c27d1907209492e22d6af1922ff1782585dce7478fa8c1da8141638c",
+          "drive_item_id": "1134pvHT8fkI3RMXd4CDP_3ZoBEz9I_1L",
+          "source_path": "LIBRARY\\Symbol 147.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 147.xml",
+          "source_url": "https://drive.google.com/file/d/1134pvHT8fkI3RMXd4CDP_3ZoBEz9I_1L/view"
+        },
+        {
+          "sha256": "1fb6d2815bf56c6ac617df25ecae069241298d15e5ba9bce4a5d8f13f8a0506e",
+          "drive_item_id": "1FsEXpEx6UVLJPJ2g0szeSveDWgxq7dMD",
+          "source_path": "LIBRARY\\Symbol 149.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 149.xml",
+          "source_url": "https://drive.google.com/file/d/1FsEXpEx6UVLJPJ2g0szeSveDWgxq7dMD/view"
+        },
+        {
+          "sha256": "27fb05e093cc733d5483ccce3c8df86bac8c80534180479565ceeac3a89c4371",
+          "drive_item_id": "1wagK0c01zzNHN9zzbKmNIOrT8OBtx9ph",
+          "source_path": "LIBRARY\\Symbol 23.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 23.xml",
+          "source_url": "https://drive.google.com/file/d/1wagK0c01zzNHN9zzbKmNIOrT8OBtx9ph/view"
+        },
+        {
+          "sha256": "bbc3c7c6f9dac5877166669cc5bc3fed31e94bfb9fcc2f88d38db1787288e314",
+          "drive_item_id": "1gw9_cUcTLnqa2P-BYgrdMzXphkbZ7VsO",
+          "source_path": "LIBRARY\\Symbol 54.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 54.xml",
+          "source_url": "https://drive.google.com/file/d/1gw9_cUcTLnqa2P-BYgrdMzXphkbZ7VsO/view"
+        },
+        {
+          "sha256": "624271cfd21978460e706c1f55612e32a0e579d2bc06b31ba3543688219f487a",
+          "drive_item_id": "1YhlH69k-iB6y3LPEdZcXQ1kZpeUz6ztP",
+          "source_path": "LIBRARY\\Symbol 57.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 57.xml",
+          "source_url": "https://drive.google.com/file/d/1YhlH69k-iB6y3LPEdZcXQ1kZpeUz6ztP/view"
+        },
+        {
+          "sha256": "5c60c849d9fe3f2eefae3cfdc1c71e17bc12947bcfc20a0b6ba3bf62b7b6a18b",
+          "drive_item_id": "1_v2jUAW9Ib9BBD-J2yb6He58j8pRUJN8",
+          "source_path": "LIBRARY\\Symbol 60.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 60.xml",
+          "source_url": "https://drive.google.com/file/d/1_v2jUAW9Ib9BBD-J2yb6He58j8pRUJN8/view"
+        },
+        {
+          "sha256": "5f20602e463270810f0a1ecdc569c93ba57d2b9d0107d1f8c7af1c2dd34cc4ab",
+          "drive_item_id": "1BWod1w9Cj7K1MIyJkZufZvPyhTs2dBLD",
+          "source_path": "LIBRARY\\Symbol 62.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 62.xml",
+          "source_url": "https://drive.google.com/file/d/1BWod1w9Cj7K1MIyJkZufZvPyhTs2dBLD/view"
+        },
+        {
+          "sha256": "1c63802af6c608df3e15ac0f89aa43976e37f43633c5357a102bbcd61bcb3aa4",
+          "drive_item_id": "1ODRSXH0PKLFJZxY2PAXWC12QshAE3wab",
+          "source_path": "LIBRARY\\Symbol 63.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 63.xml",
+          "source_url": "https://drive.google.com/file/d/1ODRSXH0PKLFJZxY2PAXWC12QshAE3wab/view"
+        },
+        {
+          "sha256": "60bab8aa210b96026485a5ae7a9eaf089dfcde87b57fead5ab88b4f682cb8ae5",
+          "drive_item_id": "1RpG4H729qchxfIyS_NabwAt-AswjbNOC",
+          "source_path": "LIBRARY\\Symbol 66.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 66.xml",
+          "source_url": "https://drive.google.com/file/d/1RpG4H729qchxfIyS_NabwAt-AswjbNOC/view"
+        },
+        {
+          "sha256": "7d69491411df5f07dbff833fb382d6164a903c48ff4e8ded95a98c52607668ad",
+          "drive_item_id": "1Mexb6nHIOfeDMMbC4evgRfgOkc2c8omq",
+          "source_path": "LIBRARY\\Symbol 69.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 69.xml",
+          "source_url": "https://drive.google.com/file/d/1Mexb6nHIOfeDMMbC4evgRfgOkc2c8omq/view"
+        },
+        {
+          "sha256": "afdafeb7a9ee4e446c3c5a4c1145630e0cabd6d598f7e36d75cbe8f82670209b",
+          "drive_item_id": "1RT8-zxVxiBosr2aPzygNlHAeeZE6sM_m",
+          "source_path": "LIBRARY\\Symbol 70.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 70.xml",
+          "source_url": "https://drive.google.com/file/d/1RT8-zxVxiBosr2aPzygNlHAeeZE6sM_m/view"
+        },
+        {
+          "sha256": "aa437f16204df119a1b18828c2d5bfdf7d97a4b5faecc5c5cf3b22d51daaccc3",
+          "drive_item_id": "1QQ-m4Ja9tIUrRaQ2gN_ZBjBrjfhqHMJ7",
+          "source_path": "LIBRARY\\Symbol 73.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 73.xml",
+          "source_url": "https://drive.google.com/file/d/1QQ-m4Ja9tIUrRaQ2gN_ZBjBrjfhqHMJ7/view"
+        },
+        {
+          "sha256": "07e4f45a3ca9a2938ed6bed83110534079c6d5cad01e9adb3f60b16da0186393",
+          "drive_item_id": "1lyeZ6WYeZvRC3PzbdSj_GKB0ll_JnSm3",
+          "source_path": "LIBRARY\\Symbol 76.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 76.xml",
+          "source_url": "https://drive.google.com/file/d/1lyeZ6WYeZvRC3PzbdSj_GKB0ll_JnSm3/view"
+        },
+        {
+          "sha256": "06168161914a1f41de2d18b40faa318eff00f0b987d79dacc62ab66979df01a4",
+          "drive_item_id": "1AdWsRLZAnw2RMw0H-p_o3s17vg6MALKP",
+          "source_path": "LIBRARY\\Symbol 77.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 77.xml",
+          "source_url": "https://drive.google.com/file/d/1AdWsRLZAnw2RMw0H-p_o3s17vg6MALKP/view"
+        },
+        {
+          "sha256": "6f0eca01df4a466c5bcee266f2026bbce72bfb809e2238552656b96e35de14ba",
+          "drive_item_id": "1RJM9AAZuYCGs-gqtgbg7AW_9vopytDiF",
+          "source_path": "LIBRARY\\Symbol 80.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 80.xml",
+          "source_url": "https://drive.google.com/file/d/1RJM9AAZuYCGs-gqtgbg7AW_9vopytDiF/view"
+        },
+        {
+          "sha256": "cde188d05e50576efef3eac676357a3923fe854e73fbadfa9353c16e4e9a0e20",
+          "drive_item_id": "1PsyZGP0liGPzxr9KNw4DhPVHoqriFR1G",
+          "source_path": "LIBRARY\\Symbol 85.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 85.xml",
+          "source_url": "https://drive.google.com/file/d/1PsyZGP0liGPzxr9KNw4DhPVHoqriFR1G/view"
+        },
+        {
+          "sha256": "24c97395416ead587661c1be0002bd9fc4257e131b714447cd553ca8304563d4",
+          "drive_item_id": "1iQv2GODO823N4xCm1hHztaq6RBBi1Y6O",
+          "source_path": "LIBRARY\\Symbol 88.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 88.xml",
+          "source_url": "https://drive.google.com/file/d/1iQv2GODO823N4xCm1hHztaq6RBBi1Y6O/view"
+        },
+        {
+          "sha256": "6b29d9a82b079c58d5d0bbb92d320011d0cdbaaa4894bc3f897cb3e64778f692",
+          "drive_item_id": "1Ki4t8Dnl4hCtksWVzJb7rh7hG7KT6Son",
+          "source_path": "LIBRARY\\Symbol 92.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 92.xml",
+          "source_url": "https://drive.google.com/file/d/1Ki4t8Dnl4hCtksWVzJb7rh7hG7KT6Son/view"
+        },
+        {
+          "sha256": "0dd525d2491aec679f056039d41b0c02bb14670f0aa6f407f88ef92712de1b5f",
+          "drive_item_id": "1Gq4LT2yAtjQha2jJMRFE-fzaE5RU9lEC",
+          "source_path": "LIBRARY\\Symbol 93.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 93.xml",
+          "source_url": "https://drive.google.com/file/d/1Gq4LT2yAtjQha2jJMRFE-fzaE5RU9lEC/view"
+        },
+        {
+          "sha256": "12657d9dd29bbaf803dbf6a851402d1c02c133bfcab228d229826fd5c8c0805e",
+          "drive_item_id": "1rrKlY4Azc3puG5T0ARtFtR4FIGCtLPRS",
+          "source_path": "LIBRARY\\Symbol 96.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 96.xml",
+          "source_url": "https://drive.google.com/file/d/1rrKlY4Azc3puG5T0ARtFtR4FIGCtLPRS/view"
+        },
+        {
+          "sha256": "a4aa4e51b243b4f5c6e700b816052f4598b8716db02caa3899d26f105a8d236a",
+          "drive_item_id": "1AjlcsjiubAqkti6VSet73yP9xbkM1vot",
+          "source_path": "LIBRARY\\Symbol 99.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/cosmic_pea.xfl/LIBRARY/Symbol 99.xml",
+          "source_url": "https://drive.google.com/file/d/1AjlcsjiubAqkti6VSet73yP9xbkM1vot/view"
+        }
+      ]
+    },
+    {
+      "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower",
+      "format": "xfl-directory",
+      "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+      "revision": "Google Drive file 1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u; observed 2026-11-11",
+      "sha256": "916be0b9dbc84317992bc611bc95c9152f28732635bbf165ea882b991705d1a6",
+      "sha256_scope": "DOMDocument.xml",
+      "character": "Pirate Bombthrower",
+      "group": "zombie",
+      "source_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+      "archive_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower.zip",
+      "archive_sha256": "f33a4d924d16b57336a3941e408db05b94f411c6befef259aa7190178848852c",
+      "companion_files": [
+        {
+          "archive_path": "zombie_pirate_bombthrower/anim.xfl",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/anim.xfl",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/anim.xfl",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "29ac2e403620428ee4130686b456aefb0cc6d45e3be6e9c3191af906c1301f38"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 100.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 100.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 100.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "1f4c74517fb5f899493920bc5a0ed2df6a7ed838b78fb4803e4cda98e772dccb"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 103.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 103.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 103.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "b7b8226fc3d2f7f547a5cd56a62f2c9d7f077017fd3b792ed96d97f50356a100"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 106.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 106.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 106.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "96d558599e1acaee309dee62c93f37e4a4639ee0833ccb295a90f43020fd10d3"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 109.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 109.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 109.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "e7b0d6876da4ed16a9b29f16e2ff9d7b626a404e8ac00e518a50196881ac17ac"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 112.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 112.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 112.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "f135cd8b58c14504a78d947c385a789bb6de83db6d4e65e65a5940a0184fb750"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 116.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 116.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 116.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "14a29e7ee0f29dae4acabe75fc033ce3c154ec1223d70bfe063852f6785ea726"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 119.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 119.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 119.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "a315ac5d5ec2a4f707fc5c190acba7991fa00acf3443f1c74246802beac5c34f"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 122.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 122.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 122.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "9730c767fe4e7f342c1da9bf9e555281c56e27d383152f3dfa5ed082f07d81d3"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 125.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 125.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 125.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "80ab963fb89ac7b647205506ec0b726fe67b877b298167ff77482580712b9bce"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 128.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 128.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 128.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "d6871657811da64eeb3beb9734042a560df6d34f776fe1e62b88e9b63a4e987f"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 131.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 131.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 131.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "f7465f10cda563c298cc2024bdde8e8f7b9d3d38cd5a7c49eafe9963ad9724f0"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 134.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 134.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 134.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "6a2866df6f4e492ff9b9219fec2b37b2350ea8ce220a1096dffa873966638e4d"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 137.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 137.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 137.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "fdb5bd9d31eb54dbeb70d2a221f8be68a448de0311ea310318a5cf437b4ddcc6"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 140.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 140.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 140.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "197420cfb5f0b06c578f6b45dae8cb416df310603b42cf8d1a1961b5b42a8c97"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 143.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 143.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 143.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "9bc0eed33202c69fbce83c4f64a11d6ed14f5d6cfd32a052cc339ffad3cf53b9"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 146.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 146.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 146.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "e188355955e35aaf69b3d2914d7cbd71c04ca5f1ba29d61883df64d1215116f1"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 148.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 148.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 148.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c97d9bc5c7d86beba4177bf593e565588fa52e8966e430dc4bda7b6157ce5bad"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 150.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 150.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 150.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "7116457c6c562cd743a628acabb1d31de6a1693f7ef69b1f714126098056999b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 153.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 153.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 153.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "54e8559d83c57633a7cc0dc9d80357d19eef32725450779f0e9940b88593747e"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 155.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 155.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 155.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "166e62e4e86eeeaa91e027f44baaccf7bfa5a1b8147912b5961964966d462ac5"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 156.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 156.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 156.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "4abbb2f2e03a7070a656308ac9d3528f672a6e2b749239124a17c0b304bd43ed"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 159.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 159.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 159.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "8232ff304e92f6bb4353e25ffd7865f5fc4f628f74b8129faf105b020ed03171"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 162.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 162.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 162.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3e23616c2c4aedce4f33d76808c9ffc386056e2d7e07996c7a33e117a5d73c1e"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 163.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 163.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 163.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "4f95fea31a38c9edd9b93af600ad51ac865f3440bf3a6eedbf4a618c0dfc7120"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 166.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 166.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 166.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "ca4a9f208db9961f0a4fd122b9abb625c460512202e756251442ced78ac80169"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 169.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 169.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 169.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "054a80081127548d7d886b803f14ee5a5426f3457820390d40d775979de52d5c"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 172.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 172.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 172.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "539920bd6b8fd75b5be91b7eecbf6afd209c83d234c41bb5f3b3d2f8436430fd"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 174.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 174.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 174.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "81c2d334e367d64a911ba255607921408b05b68fd8af7abfde7ea1d312755505"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 176.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 176.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 176.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "2a9cc6b867858218fbc604290a5a7edd5844d784137c8237d73b92a6febd070b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 178.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 178.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 178.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "a8e5a9c41820c05c0558eb671bab4c3f334948b6dba7d1a801bf740bd0d34fbe"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 180.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 180.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 180.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "650aa6711c2c9729444d099b7892cc40f7b3ff7538292d1c87c2f625beff6f49"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 182.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 182.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 182.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "d01dfb174c1f7118b4a998111eefcb09378feb6c761371305c773db694eb2568"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 184.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 184.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 184.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "bbbab92213c675d1ab3cf10ee522bbcdab7861e1ff7cd2c09802bf9766413d32"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 186.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 186.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 186.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "f19bdc64e7c876e028dadd3c5b09ecd210e8f1526415a187b626598db0b03bdc"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 188.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 188.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 188.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "808f8f4203cf400e70ac9d1715713e46041723cdde98921d6813961e6836d2ca"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 190.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 190.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 190.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "cf0600117406aefffdea8a26dc8a24c9f70af3a77f30adc551b926ddd07cb6a5"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 192.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 192.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 192.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "97a3e9e3f6ff7b09ba300ca4d317784cccc5f0615e793d0e3b63e4e9ab709cfd"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 194.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 194.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 194.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "cf1da8bcef7c97745e51851198ab9d3f8e52112cb3e03b64cef85c63fe8a3270"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 196.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 196.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 196.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "dabfde6536ceee54beeedf77d55727025880b3bd3c0f8d2aaa93a8ac03b7aea1"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 198.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 198.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 198.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "fd176812caf9368c350cc90ec706b1c88cc2d2a159c015f12ebb8252700527a9"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 200.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 200.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 200.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "8e3911fef76f4a0885243a423b41212dc46b2540508e29129f8894f85cc0f88c"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 202.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 202.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 202.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "65897db5d01fe1af0d73ec46c372570042d82fc87f252f6a9eeb20427a560262"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 205.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 205.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 205.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "1f91b51930146723cf0612535f9530a035eb7d5c9a531b27e8f3b611e2e03eff"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 207.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 207.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 207.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "88147e23675eb018bb78dafa4586b977c3a56ff21f26edddce63581724653d08"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 210.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 210.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 210.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "412f9d8c7df2eb4e0aeee895b4596ba9c91aa6c3734e36ea807a85dbc1ae2985"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 213.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 213.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 213.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "0162fb8d984aeb50df89d99cf3671a62e1eab80e9c9efda33f4aed0dedc2b85c"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 215.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 215.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 215.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "6f2377a314acf07af8cd09c19a38b1a4818b29687849f8a1a760749dc35c002b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 216.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 216.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 216.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "62f3d16b2b1876ffa1c3f3e7dd1db2564eed0ef6fd760e5090fe74263dcfc6f2"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 219.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 219.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 219.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c386eb247c0f103b2f44da4e75953a5af0fd1d30200f6c57b13621c84998c63b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 222.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 222.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 222.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3fdf8997ef934e47f4821e9ef0dba92ac78d625cda855e8cac9dd0f779c109be"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 224.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 224.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 224.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "7649ff239867615c3a478cfd1a42c06634d23dcd72aa46cb22a04e620d03f245"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 227.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 227.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 227.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "2e0738fc3366355e976cee1e50539f7a654069905fe8a52dffeae497a10d8487"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 229.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 229.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 229.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "d5948314a6fa6e542a1a438c490c39564b99390f150c7e76e1af027e3a4daa1e"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 231.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 231.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 231.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "bd6923dde996a5fc7a27a46db8371b0ce1d8e382e7a5df515a6af1d875845a35"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 232.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 232.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 232.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "051946af6e1a0df03f71bda5703496d11b99ad0da740984f7bb361eee41f3368"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 233.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 233.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 233.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "8bb6fb143b69c7b0372e6e23c17bd0fb8a0ef4da64651316e5b2b0e49f17ef4c"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 234.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 234.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 234.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3b8978a7f56af54ecab90f00e1e5cd358501159d737bb6532a818cc0a612af7e"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 236.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 236.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 236.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "85b9fb3073a47fed9b14d30f7e46f0ac4853c93d3dbdec6e55b0aec059ffe4dc"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 238.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 238.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 238.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "8c31b20f937045dac7fb742fd638953260c557d71f5aa5677a3f4a5029d56502"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 240.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 240.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 240.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "a34b7496ec392d01c1a9355698f6117ee0a037c2dd906e8cd3574dc51b38ec00"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 241.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 241.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 241.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "4811fb05f3bcb5ba6c76428580af54714eb462eb916a398b24e012b47081fe38"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 244.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 244.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 244.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "0f0aee6fdd35c6f7f63a772a6e32843c36b11febcb7ea58c8929536a3316b969"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 246.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 246.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 246.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "e449f5bcb36f26e3f1ae7fa0650917e6577b18d38eef8cc13f3fe42d22faf5ac"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 248.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 248.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 248.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "657b06cb251dcc2dada71911c1ec29fccfc4ba1c481df8da804e81a615e5f62b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 249.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 249.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 249.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "87eceb310654ed70f4414b86638b353b5230aaf87ae30909ef15b163857aa01a"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 251.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 251.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 251.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3db6826f5a9008e2b1e0903a37b04f62ac6e34ab147dd752b29d2c6c764219b4"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 253.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 253.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 253.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "fc0eec2a3f64fd62bf263024d66d8e8aac83b44e0d5db60a0ca5b1b4ebb91c02"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 255.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 255.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 255.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c96df1c6f5300802dfce78fa598f2acf6890d91e0ec3e72de1bf318900040cc8"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 258.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 258.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 258.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c52ca97ffd7cc430fda6ec06844570a25f79af78d0b6df85dfba318db850e2f6"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 260.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 260.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 260.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "f633f7bb537993b9e1ef9cdb49eba0ba12b80f9cac836930b3389d8c115da55e"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 263.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 263.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 263.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "e134e962dcdf9b56d5683ee28ad19a6d0d2c5533e042ef307e8747b573e1f543"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 267.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 267.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 267.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "6625704c46f844bcefe3eba5c4720e9be66ead38c430c70a93397fb86e0ecda7"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 270.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 270.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 270.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "bcb2d2a4d6df2eeb7dbb27e6a7b41bfb0b94fcbc9150fb70edf11e2f9b6e0107"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 274.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 274.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 274.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "fb4058bfb85e8b60301ade87a22ca6a1fde87dec84cf86ed295c51e76625e71b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 277.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 277.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 277.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "933286c5dccb6f22ef0865bb94dde99b0f937f6da5cb3e9609497b9bc984b8c0"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 280.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 280.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 280.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "a781e1858cbec0b88ea7d13f3b196151b9d1ca30e12e6685e3bf72242045176b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 283.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 283.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 283.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "59b168af969f678c596df2dd95d6ff75bed48bf825fb8021c83dc46a842797b1"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 286.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 286.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 286.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "103d5158895e98afac2e026177bc9d6f7d463886b1fcc473ed5494d9fe3e0e3b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 289.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 289.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 289.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "d74b0d8f0d343ab9a4d970a21e52ece3ebd40fc553ac3d00be92c4d400249fbb"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 292.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 292.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 292.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "cae088fe9517f076ebed1746d717fdca8c33f294882ab703bc132ae516dfc3cb"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 295.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 295.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 295.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "bce334d211c8b1b62a33d57328e37f08c7349685dbc092d3aa1e5efbab317630"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 298.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 298.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 298.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3c14771d40cdd7179a590840b95bb4cf8983165d82a7e2c8bbba496f94e32e96"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 301.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 301.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 301.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "f8aa2caa9997509cf678b4d724061f621a468a370111a70c5e116f5765cc8883"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 304.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 304.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 304.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "81dd054d90b49870f1df021b41f63b536eca9b206171bec5f2d90c66588d39e4"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 307.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 307.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 307.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "d66ed4ffb5dbf982673d0a3a90f6f0ed89e1f33e51dbd743402d2b894ac74e83"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 310.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 310.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 310.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "e1aa6e528a0490803ebb352e1bc8f4b07e7271da6334051cc587cdd13fbb19b5"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 313.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 313.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 313.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "bb23d5e7a0b3ca73081cbdb25b3e280bf7db2a1737f59f58ff9903e0295fa36c"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 314.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 314.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 314.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "4ee09eae77f3605a807e22fe5df85b403fa84ac1b9f96768cbddc3f9b2302b5b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 57.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 57.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 57.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "10bec3809c6d75064a929cd004c04bc241ddcfe2b15da10296406ee59f1dac22"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 94.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 94.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 94.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3a58e2ea8e72008f8be241d76208190da2f6318625ffb5ec6042cf3f82162631"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 97.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/Symbol 97.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/Symbol 97.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "d354456c0d1f55ab39920d0956c277e9b548173e391b4c1799a1c5c3216e448a"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_100x64.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_100x64.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_100x64.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "4986504b679621a76d1b83d2ecf3d11a34bfc2644951a91d132ff0dae1b0d5ab"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_101x101.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_101x101.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_101x101.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "103803ae911b4cb7e115e33e83d11bdd4caf3c173ba8350b5d9b459e093edd95"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_106x83.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_106x83.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_106x83.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "15c3fa42cdf38544ac3b7528e3b5f4d0d0cc2a48efd4b2d84d53db9d8f290450"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_10x7.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_10x7.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_10x7.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c02318aca3953d49f3fce1ca83a8420eee5443510670b011b13b753f8d07a34c"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_110x104.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_110x104.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_110x104.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "646e6dbcf5b4ae2e1b3af90b1b317b058ba576eabf7bf7440ac76d949fb97f7c"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_110x23.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_110x23.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_110x23.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "5e2eb05e02daccf1e57043eadbaa6572058c9218a6ab29cc2259f082cd650c8d"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_114x21.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_114x21.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_114x21.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c2976e125f8a292d33881a726d9b4ace9a34df928e6222940e24a2d78190bfe0"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_121x21_2.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_121x21_2.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_121x21_2.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "fe0ebfe260814b02be3aa5866c99f24ac27ee86ed48cc1625a8aa1459b03ac31"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_121x25.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_121x25.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_121x25.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "e2db4fe9d099d2af2e8030eb47443f4fce54d2cab2be87fda96b6622490c8fd7"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_12x12.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_12x12.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_12x12.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "a6307601b34b16cd1dc7e82f9fd9e42eb2e2b3f6ba5748c91e334e7a71abffda"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_13x13.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_13x13.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_13x13.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "28b0e163a03f75b6db5a650f9d70023d686b4a91990d5502d6dfe7110828daa1"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_148x50.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_148x50.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_148x50.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "54fdab9f3e791e198c1d2e4ca3ed7f36bdf0a70dcad38be34086476128028c68"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_14x13.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_14x13.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_14x13.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "dbfef4842f655f5ace3eb8d393b03201bd1f97cd384d0405f4d3141eb6523d4a"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_15x14.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_15x14.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_15x14.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "bebd53331ba0440db4327f0a41431832e8556c703d8f538c850fe7f4af35b4f5"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_16x16.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_16x16.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_16x16.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "4247af857fffbeb1e9e0a3f28d57b74e719628754622ba64c43962bcc704a817"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_16x187.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_16x187.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_16x187.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "495d831e80f984640d4ef0ac060e7d54f618df784ab506407ddca2baaa495b76"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_174x164.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_174x164.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_174x164.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "2fb81292422eb98f28b28a21a396cedd6bb1d2fb0d3576c1b3f38d068c5b8066"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_18x39.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_18x39.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_18x39.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3e9532003eb0b97e5c292ed32d6829d9d86702c795c69bf6ae3de14e3bb8f434"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_1x1.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_1x1.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_1x1.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3ab5dc47ab0227919b544e70de05514aadecd78836996b1ad308ccf0fe96cae4"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_21x139.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_21x139.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_21x139.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c01475bd69cab8c5992d22f110676aba1c171b51dd1ca5904d64349fbf44a0c6"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_22x35.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_22x35.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_22x35.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "02018547cc7d1c8ef87f59f28f0f45529ed36e58d97407c97c71bf5036360572"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_22x40.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_22x40.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_22x40.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "0041696c0dcd109aab1f592e6a2f56c7a18efa39bf2ba61238338cc4eee94a11"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_23x26.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_23x26.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_23x26.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "43a80ced1ba1f63683005e134518327bca350a9e0a830485d171ae1fcce5696c"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_23x36.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_23x36.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_23x36.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "097b63feb25e411418994432278b39c909ebcfe02eda1bd3cb12f2fff3848b7f"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_25x10.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_25x10.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_25x10.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "6109a5df9d45a9c346e53429b19dc0a7a71198f1379017a90c152e4d3a03b2ae"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_25x39.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_25x39.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_25x39.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "a818a944c62760367432b4d0a66a5ca6d3ded6e78ce1f85b2bcdb262af820141"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_27x18.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_27x18.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_27x18.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "e02574fea64810e6c7ecc8f57520a768f51b19ac65b070a862795c4b28e451ef"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x17.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x17.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x17.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "fd758a38a64386a1d740d61f761b1c4aefd94f5a263ea51e5b207c2ee9f4e66e"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x19.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x19.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x19.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "a88a787981da437d5ece2a238c380be19ccc3e691881db8bb28b809b0b5834be"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x20.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x20.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x20.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "cd9719cfad811bfd6c55d6b25e4fccfd6ee75b1282b09d26c964096d9c20d2e8"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x21.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x21.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x21.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "568bbe231132dd1f29025b9ba5ddd4413b74286920f6bfbbf4a296700cabe1db"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x31.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x31.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x31.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c64ba490326b0cd636db55c4e2601c4a431e82fe8893b461108de2b2cf6cf13b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x35_2.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x35_2.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x35_2.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "dfb27b4228255593b39ded54e36004e952c768eeddddb51f6b4a143c1bb4e254"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x35.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x35.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x35.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "66af34818b73af2ddbea6f0c7281e9890d68d4b9b762040e2a9db660093c8914"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x43.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x43.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x43.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "43f50305216cc6719e0fbca34e6d5becbb239c7b94894d0ae0558df43e1c40fd"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x46_2.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x46_2.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x46_2.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3feab17b97c86dd28bb076ad8c758c239601e0c93e6a0d069665e5f562a92066"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x46.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x46.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_28x46.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3feab17b97c86dd28bb076ad8c758c239601e0c93e6a0d069665e5f562a92066"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_304x162.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_304x162.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_304x162.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "4367429df8e6ba44d5dc47642c4e2b76689394ba4ba1469c2d5bea17f3ba7fb3"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_30x49.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_30x49.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_30x49.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "6c6fdeea7d6705b64ddd3ce77bc276de77e8304d409375c746b2f5253445ecf6"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_31x34.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_31x34.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_31x34.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "413ace110611bbd41e517ee889df1cb49000ddf4364dda87dcefcbff48dd3e48"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_32x30.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_32x30.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_32x30.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "13ab29576d2b17573360018d8f82ad60a6776f57d73c36e23c667581af489ced"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_32x35_2.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_32x35_2.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_32x35_2.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "51e251db5e1c43ddb3513bec4534e06a5506a6ad93b5753d737c5cececde80d0"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_32x35.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_32x35.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_32x35.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "832b337b0dbec8a05cb18b496e3a5ad5b7b046d4296b3dfae0def95a985f0c19"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_33x28.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_33x28.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_33x28.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "3be9bb092b84ac20f7f04ddc916e5ae6dde76a6ee1637196b4dd1a9dbfad2531"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_34x371.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_34x371.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_34x371.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "54e9d180201586f3d5525556f905391f8caa86b84c7e4f294cb3b9dcf2e5e603"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_35x34.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_35x34.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_35x34.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c9e51af51b05f79f3bc9bfa4f2ca17446e9ced2680e0bfeb2d3cd6f1918a781d"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_36x34.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_36x34.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_36x34.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "5d577f879f84bc4980a11a406d090f38d6de2b04f1f5112cb1437a2964a644d5"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_385x385.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_385x385.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_385x385.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "48905c5aea0e78d7650121b4d17cfdf2a9edeba6318a46edf39bb9770906d0cc"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x22.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x22.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x22.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "525933472edce2f9994c38de1c57aed4737a44f6ef39a92f5b3d86bb8f11e2a5"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x23.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x23.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x23.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "e812bdad39d355eb9afc69f7abf153ccb510848550330097b1e788de5db68594"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x46_2.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x46_2.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x46_2.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "38ac99f0e9214b9d7a8943ad35c5993b19935cd88fa1f9fb7e07529ca8880707"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x46_3.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x46_3.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x46_3.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "ae8fdc179bb08023aea74c725634a56845a31f3404177917d03803d7824fee95"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x46.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x46.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_38x46.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "f15e2de8351b2a94b09e2e08b52a8d9d0ab3a0496a6b0c89eef093357c9a4e5c"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x39.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x39.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x39.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "ef525fb17e2b2da9ca09e87ac0c576c3e7d2e04d84c76d3f3246f1578f57b827"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x48.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x48.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x48.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "a2c92cbb661681837e9c5c8cf3af00ce9902f6beeece8a76805c71061a16078b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x49.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x49.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x49.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "b70734906b832eaf4eea757dd38992b2a97fab0a834eb4b0de45291c9bf6860b"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x67.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x67.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_42x67.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c283b6edcce12a4adc23884e93d2d39fb103f9d779f79b436319223800e28ed1"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_46x20.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_46x20.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_46x20.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "96cdf62ae508a80b0ce434bb952f8a19a847e03632b39530e1efa95cd3f921dc"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_48x158.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_48x158.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_48x158.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "f30ede00959ff71d31e0f8c47c5f9c59750dba11b0d04f6c5b1e326e2f08a612"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_52x53.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_52x53.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_52x53.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "63f931f60faff16048a040b0eab027bec3c99816915e86120b98657943f6b53a"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_53x35.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_53x35.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_53x35.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "81956392f5577bb6856c00f7a15a278444cde55161400c5c8f71ee08b373f618"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_55x39.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_55x39.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_55x39.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "047036db12ed921cc666b3f00ef3b5a4ca5c689cd62dc7983ff96770e418acb8"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x55.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x55.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x55.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "9b654f7b2ae52657c2a1466e4b503beaeaf3653b4a0f5f75e8dc5b2801fdf0f4"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x56.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x56.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x56.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c9b80b79f6569ebaecc83e6e56f3c7ec893f4fbfb91ebbfeb92760fde3812e15"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x60.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x60.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x60.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "bdabba9e95168a19e493e00b3b0d61ee8954c85fd88030a632b25161beee6cbb"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x66.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x66.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_59x66.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c3fd3ec31840aadc2f4119837d943051fffff049863deef96029abf78c96be98"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_61x76_2.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_61x76_2.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_61x76_2.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "5d6fddd30b5c6b13c748ed3a680ebd9b0d55a9c46a54f08a87ae4111895d7ce3"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_61x76.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_61x76.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_61x76.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "72ba1ea75678b702672ddcd672d844a3f72148855b772755ec7299cb5cf8990e"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_67x57.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_67x57.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_67x57.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "bd3eaa2382af809dff77e2ec78c4c25f2b73d13a7a30782240c9dafc5f911835"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_70x57.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_70x57.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_70x57.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "18d0d461c8fe366655fe35db191a76211dc530d9ca504075183c706e5d7226b4"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_72x57.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_72x57.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_72x57.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c4b2c789924e17ba1bc58774297e59ab4fdd0acf3d832c436acb6ec11f6ba082"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_75x68.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_75x68.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_75x68.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "6351c71882e373e0eb1bc6eb0e41f868ceb2687296e307d424bc4944d11dde44"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x25.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x25.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x25.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "5887513cc91aa701871ff597cd67cd5717223625a88ac66614e807d12a1e0614"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x66.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x66.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x66.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "693035d57249f5d0a33ca4f7f41837680a22749179c3cd2b2adc3c324c63f6b3"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x85.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x85.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x85.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "acccaae48047130746984ff196ec4d84058bbfd7233d17fa7876f4d7c2bca782"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x93.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x93.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_78x93.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "fc861583ee853bb756917651fdf9dd0a7eb4dc8470836fc639d98b83c1fe9250"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_79x92.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_79x92.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_79x92.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "284f45b2f5c91647d726f9ee31502c0b0a8a8c81b37741c009e4c8f94d9333da"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_80x21.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_80x21.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_80x21.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c16770e5ebf41de7f48bef0d7628600e9132212aebc501498e1ff4cbf43281f2"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_82x15.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_82x15.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_82x15.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "a5609361ac53ea37420eeb41469156d4e042199ecffef02c4a70c04f775fdfca"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_85x13.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_85x13.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_85x13.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "c5b5bfe4a812bbee44d8b2c6096f86db3bd9b89e5591dae47ca018bfba93aed3"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_8x16.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_8x16.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_8x16.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "ac7892359e83e57afaf64a2c6c400025937945bd0fcad08e424136c2a026ffb6"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_94x17.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_94x17.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_94x17.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "9ca7d6e85b692c8147ae0f8d6ed6bc95419de61cbbd21cccccae7ebf80f18d43"
+        },
+        {
+          "archive_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_95x81.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_95x81.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/zombie_pirate_bombthrower/LIBRARY/zombie_pirate_bombthrower_95x81.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "aebb42435ee0cb67f9f1e9efde7054f52e9a1c2d0d92ba37dc507d5462366c8b"
+        },
+        {
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "sha256": "f33a4d924d16b57336a3941e408db05b94f411c6befef259aa7190178848852c",
+          "source_path": "zombie_pirate_bombthrower.zip",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower.zip",
+          "role": "original source archive"
+        }
+      ]
+    },
+    {
+      "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile",
+      "format": "xfl-directory",
+      "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+      "revision": "Google Drive file 1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u; observed 2026-11-11",
+      "sha256": "48ca9192a60367e0ebfb635612017d54f9583995a8dfefc5388682099f83c827",
+      "sha256_scope": "DOMDocument.xml",
+      "character": "Pirate Bombthrower Projectile",
+      "group": "projectile",
+      "source_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+      "archive_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower.zip",
+      "archive_sha256": "f33a4d924d16b57336a3941e408db05b94f411c6befef259aa7190178848852c",
+      "companion_files": [
+        {
+          "archive_path": "pirate_bombthrower_projectile/anim.xfl",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/anim.xfl",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/anim.xfl",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "29ac2e403620428ee4130686b456aefb0cc6d45e3be6e9c3191af906c1301f38"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_100x65.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_100x65.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_100x65.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "7effc681e419c818afea1b0c90db97201d8f065983f87e515916ab3d2fe071d2"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_110x103.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_110x103.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_110x103.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "1a80de75db74a4a7d16e5a88ae3c89fc763b9e68f293eb00d70f8994441e2cf7"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_175x164.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_175x164.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_175x164.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "f0616f8210c10887cf8b9661e73f8c3e3c7562a1e1d183b539c2e51c0287cdb3"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_42x50.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_42x50.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_42x50.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "5e8ffc725309f910ef41c619247cedf25d7ddccb4b30a7f71b6729b6016bed20"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_48x158.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_48x158.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_48x158.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "2a3ff486dbbb093fe510acc1c83acf26eea0045d875406d686d3ed831eb50c8e"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_59x60.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_59x60.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_59x60.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "deb6faddadc43c64fcac5a10943d3ef8c7e3599253b6a866a9ac7808d654d892"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_59x66.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_59x66.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_59x66.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "d83da460ca6f87d2390d562d699473a9b05ba9b5c1f98c30b1b50d6760ac3d35"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_60x57.png",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_60x57.png",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/pirate_bombthrower_projectile_60x57.png",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "fd1055a9c5235a677b131e2b4fddcd5a5404dc255f584ad8248404c9c4298996"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 15.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 15.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/Symbol 15.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "309554237cd983b5da2c21591b3586c4eeb8f7f44991c729b2bb1cecff47dc16"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 18.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 18.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/Symbol 18.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "4cfb4819ca637e11cd1c8e798c1f39764fc4758f2e3395b52313fe24ade8e663"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 21.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 21.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/Symbol 21.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "410b3f127db329068c4ae700e8e838301e03c6db934765edddcc6dccd8559d34"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 24.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 24.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/Symbol 24.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "798bbebb3fbffb60e002208aba18f8cad4bcb8fce0790520f1398646d7e7a815"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 27.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 27.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/Symbol 27.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "f2753ed115daa8ddc3f9222d174f4d8894e9d63b92b641ddd82a5af869f42e2e"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 30.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 30.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/Symbol 30.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "5f9490b66b4c69334c2648014dfd19114af4aa65131054ffb0face85a957fe9a"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 33.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 33.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/Symbol 33.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "e54b0a9bf9c146944b5396754de3dfda056ad068f38d87967d604074045dc156"
+        },
+        {
+          "archive_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 36.xml",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "source_path": "pirate_bombthrower_projectile/LIBRARY/Symbol 36.xml",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower-source/pirate_bombthrower_projectile/LIBRARY/Symbol 36.xml",
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "sha256": "4a016f0b64d2e7f33eb4603006128dccd9bed1a3cf058c82e121d22c3896e89f"
+        },
+        {
+          "drive_item_id": "1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u",
+          "source_url": "https://drive.google.com/file/d/1r_7LwiBJbvTqzlBR9c3k3FxkPgSeU60u/view",
+          "sha256": "f33a4d924d16b57336a3941e408db05b94f411c6befef259aa7190178848852c",
+          "source_path": "zombie_pirate_bombthrower.zip",
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/newspaper-zombie-drive/zombie_pirate_bombthrower.zip",
+          "role": "original source archive"
+        }
+      ]
+    },
+    {
+      "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/SUNFLOWER.PAM",
+      "format": "native-pam",
+      "source_url": "https://raw.githubusercontent.com/vghuy17ck1/PopAnimLib/1630c8b8bee4a58b873778e1a0f5bfedd725d8fa/Sample/SUNFLOWER.PAM",
+      "revision": "1630c8b8bee4a58b873778e1a0f5bfedd725d8fa",
+      "sha256": "52dbdbe468b5d0241144fd78d2017593c29ca42267116d8c0ffdf6c8d62798b8",
+      "character": "Sunflower",
+      "group": "plant",
+      "companion_files": [
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/decoded/SUNFLOWER.pam.json",
+          "sha256": "92e8d9743048eddc70579cdbad5bbb6b5c398e06cb15035a7808b1de57c10b29",
+          "role": "derived PAM data",
+          "source_path": "SUNFLOWER.pam.json",
+          "source_url": "https://raw.githubusercontent.com/vghuy17ck1/PopAnimLib/1630c8b8bee4a58b873778e1a0f5bfedd725d8fa/Sample/SUNFLOWER.PAM"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/decoded/SUNFLOWER.compiled.json",
+          "sha256": "daa96df8f12768c92180decaf342f99d779d46b75bbbc687425f1dccef2973ea",
+          "role": "derived PAM data",
+          "source_path": "SUNFLOWER.compiled.json",
+          "source_url": "https://raw.githubusercontent.com/vghuy17ck1/PopAnimLib/1630c8b8bee4a58b873778e1a0f5bfedd725d8fa/Sample/SUNFLOWER.PAM"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/decoded/SUNFLOWER.conversion.json",
+          "sha256": "a44417d2491d669489e6961161c5e3e2ce844abade191eaa12dde785c4995496",
+          "role": "derived PAM data",
+          "source_path": "SUNFLOWER.conversion.json",
+          "source_url": "https://raw.githubusercontent.com/vghuy17ck1/PopAnimLib/1630c8b8bee4a58b873778e1a0f5bfedd725d8fa/Sample/SUNFLOWER.PAM"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/inspection.json",
+          "sha256": "a2450907f9f393b09a32e5e20e358b2f2aba2931b287cc28c6f999753d3d9346",
+          "role": "WASM inspection result",
+          "source_path": "inspection.json",
+          "source_url": "https://raw.githubusercontent.com/vghuy17ck1/PopAnimLib/1630c8b8bee4a58b873778e1a0f5bfedd725d8fa/Sample/SUNFLOWER.PAM"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/inspection-input.json",
+          "sha256": "9af680f4980bbc7e139aca0133820112e256f7744a21658b2e66b135d17c37b2",
+          "role": "inspection tool input",
+          "source_path": "inspection-input.json",
+          "source_url": "https://raw.githubusercontent.com/vghuy17ck1/PopAnimLib/1630c8b8bee4a58b873778e1a0f5bfedd725d8fa/Sample/SUNFLOWER.PAM"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/image_map.json",
+          "sha256": "b6d8ba19f6f9cc3abee0f550ca7cf845f224ce06966bd14d62e1a791eeb28f9b",
+          "role": "texture mapping",
+          "source_path": "SourceAssets/pvz2/image_index.csv",
+          "origin_local_path": "SourceAssets/pvz2/image_index.csv"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_34x19.png",
+          "sha256": "86a36382c022d3cb64e83398a5db04a2653e3c8d03c151ddaec109496084e2d4",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_34x19",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037143_images_1536_initial_plant_sunflower_sunflower_34x19.png",
+          "origin_sha256": "86a36382c022d3cb64e83398a5db04a2653e3c8d03c151ddaec109496084e2d4"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_19x47.png",
+          "sha256": "f6511986e74d741ac71de7383550a9a988d3356e73e7a84171091fab3e86fe2e",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_19x47",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037137_images_1536_initial_plant_sunflower_sunflower_19x47.png",
+          "origin_sha256": "f6511986e74d741ac71de7383550a9a988d3356e73e7a84171091fab3e86fe2e"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_17x15.png",
+          "sha256": "db57a64409384329d2229281afd2390372e99fa018904dadcd10c4acce1a86b7",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_17x15",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037136_images_1536_initial_plant_sunflower_sunflower_17x15.png",
+          "origin_sha256": "db57a64409384329d2229281afd2390372e99fa018904dadcd10c4acce1a86b7"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_37x21.png",
+          "sha256": "beb0190fe65f658cb6d1413457f2cfecd545b9e93b1385ee68db328d6eda8d08",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_37x21",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037144_images_1536_initial_plant_sunflower_sunflower_37x21.png",
+          "origin_sha256": "beb0190fe65f658cb6d1413457f2cfecd545b9e93b1385ee68db328d6eda8d08"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_107x90.png",
+          "sha256": "d3725e2dcdcdb3a6952ce51f81903ff4634cdd2c5415b9ada9402efd4040072a",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_107x90",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037129_images_1536_initial_plant_sunflower_sunflower_107x90.png",
+          "origin_sha256": "d3725e2dcdcdb3a6952ce51f81903ff4634cdd2c5415b9ada9402efd4040072a"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_74x61.png",
+          "sha256": "d17dce19763b2cdcd20ee3fc3d2df5ede42ea9b27ab8497c01ac681ad23e68f8",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_74x61",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037152_images_1536_initial_plant_sunflower_sunflower_74x61.png",
+          "origin_sha256": "d17dce19763b2cdcd20ee3fc3d2df5ede42ea9b27ab8497c01ac681ad23e68f8"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_55x15.png",
+          "sha256": "4604e5aa2209f7c253a08108e0105f43ea25be0ce6ac6a23b4ace23a0eb30b5f",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_55x15",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037147_images_1536_initial_plant_sunflower_sunflower_55x15.png",
+          "origin_sha256": "4604e5aa2209f7c253a08108e0105f43ea25be0ce6ac6a23b4ace23a0eb30b5f"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_13x22.png",
+          "sha256": "5237926f9c069c2dfb995553efd6e6b9947f62583769f01b9e8c25306a267dea",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_13x22",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037134_images_1536_initial_plant_sunflower_sunflower_13x22.png",
+          "origin_sha256": "5237926f9c069c2dfb995553efd6e6b9947f62583769f01b9e8c25306a267dea"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_81x33.png",
+          "sha256": "5c572dbd6828ba2b5f2b15b1b40b494065fe421f1fb05f9982b522c8fc1ad15a",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_81x33",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037154_images_1536_initial_plant_sunflower_sunflower_81x33.png",
+          "origin_sha256": "5c572dbd6828ba2b5f2b15b1b40b494065fe421f1fb05f9982b522c8fc1ad15a"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_55x41.png",
+          "sha256": "5f1f3522f86ef4d44a159ab2d9c5a4d84e9f8299ef0c82238c1ceab3d32b011d",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_55x41",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037149_images_1536_initial_plant_sunflower_sunflower_55x41.png",
+          "origin_sha256": "5f1f3522f86ef4d44a159ab2d9c5a4d84e9f8299ef0c82238c1ceab3d32b011d"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_11x10.png",
+          "sha256": "786f846dbe113ec1fa746cd2cc13531a98a56d8e46ed7936ef344b74912895a5",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_11x10",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037131_images_1536_initial_plant_sunflower_sunflower_11x10.png",
+          "origin_sha256": "786f846dbe113ec1fa746cd2cc13531a98a56d8e46ed7936ef344b74912895a5"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_10x9.png",
+          "sha256": "9209fb3bb64c68de330d41eda713782163f7e11a0e9277ada6d049baf68074cd",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_10x9",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037130_images_1536_initial_plant_sunflower_sunflower_10x9.png",
+          "origin_sha256": "9209fb3bb64c68de330d41eda713782163f7e11a0e9277ada6d049baf68074cd"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_12x16.png",
+          "sha256": "3426acf5a2d8eae323186445ae200d249872d1fd5cd67d01b54542251ba71943",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_12x16",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037132_images_1536_initial_plant_sunflower_sunflower_12x16.png",
+          "origin_sha256": "3426acf5a2d8eae323186445ae200d249872d1fd5cd67d01b54542251ba71943"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_39x35.png",
+          "sha256": "e51b3c57f382a99ee3c4ce2a1002d52ea01ec9af85561984874e85f6744ec13a",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_39x35",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037145_images_1536_initial_plant_sunflower_sunflower_39x35.png",
+          "origin_sha256": "e51b3c57f382a99ee3c4ce2a1002d52ea01ec9af85561984874e85f6744ec13a"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_26x12.png",
+          "sha256": "53c1f5f8ec0861387def5a72b650907c295f1cd3d7af6517a3e9c5c5ac7132eb",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_26x12",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037141_images_1536_initial_plant_sunflower_sunflower_26x12.png",
+          "origin_sha256": "53c1f5f8ec0861387def5a72b650907c295f1cd3d7af6517a3e9c5c5ac7132eb"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_14x10.png",
+          "sha256": "81563ef008e7f0e31ebf47e318ecfbcf4d398a2ec30ced1d9bfb923ecf1bfb14",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_14x10",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037135_images_1536_initial_plant_sunflower_sunflower_14x10.png",
+          "origin_sha256": "81563ef008e7f0e31ebf47e318ecfbcf4d398a2ec30ced1d9bfb923ecf1bfb14"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_40x35.png",
+          "sha256": "9abe000ca46b60c576c7235b44cafa6ed538456c235dd20b634879c9da03d2d2",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_40x35",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037146_images_1536_initial_plant_sunflower_sunflower_40x35.png",
+          "origin_sha256": "9abe000ca46b60c576c7235b44cafa6ed538456c235dd20b634879c9da03d2d2"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_28x15.png",
+          "sha256": "896c7f2b6d7cdf3ccda20cd3ba7b19c50de436b5decf0aed74b303cdc533d6ec",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_28x15",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037142_images_1536_initial_plant_sunflower_sunflower_28x15.png",
+          "origin_sha256": "896c7f2b6d7cdf3ccda20cd3ba7b19c50de436b5decf0aed74b303cdc533d6ec"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_85x36.png",
+          "sha256": "1087fb3371db64e0b75b99f47b392812c0bfc2a8bf05e5f5655bd92c89819edc",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_85x36",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037155_images_1536_initial_plant_sunflower_sunflower_85x36.png",
+          "origin_sha256": "1087fb3371db64e0b75b99f47b392812c0bfc2a8bf05e5f5655bd92c89819edc"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_94x64.png",
+          "sha256": "7cd5bbe7dddfc9739f3b47b80441cf8e0b617009c8908c9bb6d77a2406b8edfb",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_94x64",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037156_images_1536_initial_plant_sunflower_sunflower_94x64.png",
+          "origin_sha256": "7cd5bbe7dddfc9739f3b47b80441cf8e0b617009c8908c9bb6d77a2406b8edfb"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_70x72.png",
+          "sha256": "07d6ad4776706c13f18844a7472cc8f4c95158113c4ffc354f37f7cfcd6da72a",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_70x72",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037150_images_1536_initial_plant_sunflower_sunflower_70x72.png",
+          "origin_sha256": "07d6ad4776706c13f18844a7472cc8f4c95158113c4ffc354f37f7cfcd6da72a"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_71x34.png",
+          "sha256": "5e9eafd7bbea7522a66ce25dfbe8fff2c6670b569b604be6e2edbb6f9c124de9",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_71x34",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037151_images_1536_initial_plant_sunflower_sunflower_71x34.png",
+          "origin_sha256": "5e9eafd7bbea7522a66ce25dfbe8fff2c6670b569b604be6e2edbb6f9c124de9"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_132x115.png",
+          "sha256": "0f03d045d5f0489331f062d9957dfd734c5b0a8bc690f03ad898192f6623906a",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_132x115",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037133_images_1536_initial_plant_sunflower_sunflower_132x115.png",
+          "origin_sha256": "0f03d045d5f0489331f062d9957dfd734c5b0a8bc690f03ad898192f6623906a"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_55x19.png",
+          "sha256": "6f82f1bee636cce5f5ff1f600842a1b6212afad91a2669b8f889d6567b50d1f7",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_55x19",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037148_images_1536_initial_plant_sunflower_sunflower_55x19.png",
+          "origin_sha256": "6f82f1bee636cce5f5ff1f600842a1b6212afad91a2669b8f889d6567b50d1f7"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_74x61_2.png",
+          "sha256": "1d3035a485f71f232be8e51fdf0c14c18c22f48836e0c7daca7e08dd7c182246",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_74x61_2",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037153_images_1536_initial_plant_sunflower_sunflower_74x61_2.png",
+          "origin_sha256": "1d3035a485f71f232be8e51fdf0c14c18c22f48836e0c7daca7e08dd7c182246"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_20x11.png",
+          "sha256": "fa829800ed7832298a90242f0ad332bf867461e12752da7d128af1298a22c902",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_20x11",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037138_images_1536_initial_plant_sunflower_sunflower_20x11.png",
+          "origin_sha256": "fa829800ed7832298a90242f0ad332bf867461e12752da7d128af1298a22c902"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_20x17.png",
+          "sha256": "431a9467aa6dc93ab4f8dcb86152b6f76f0514df73442a7fc89c586a8968740d",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_20x17",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037140_images_1536_initial_plant_sunflower_sunflower_20x17.png",
+          "origin_sha256": "431a9467aa6dc93ab4f8dcb86152b6f76f0514df73442a7fc89c586a8968740d"
+        },
+        {
+          "local_path": "reference/pam-resources/additional-animation-research-20261111/native/vghuy17ck1-PopAnimLib-1630c8b/mapped-images/sunflower_20x16.png",
+          "sha256": "e90e6709c5a29863e8072ac1995639b0aaf21c2372e12299c1a0766e7d0954d7",
+          "role": "mapped texture part",
+          "source_path": "images\\1536\\initial\\plant\\sunflower\\sunflower_20x16",
+          "origin_local_path": "SourceAssets/pvz2/images/sprite_037139_images_1536_initial_plant_sunflower_sunflower_20x16.png",
+          "origin_sha256": "e90e6709c5a29863e8072ac1995639b0aaf21c2372e12299c1a0766e7d0954d7"
+        }
+      ],
+      "decoded_version": 6,
+      "frame_rate": 30,
+      "main_frames": 230,
+      "sprites": 30,
+      "image_references": 28,
+      "texture_status": "complete",
+      "texture_missing": 0,
+      "action_labels": [
+        "idle",
+        "special",
+        "plantfood_on",
+        "plantfood",
+        "plantfood_off",
+        "water"
+      ],
+      "commands": [
+        "use_action",
+        "use_special"
+      ],
+      "baseline_sha256": "95fb6012cdebfe64b7655e6e2f514f19d3a2a2fe1e4a0b6ac538b13e429b3202"
+    }
+  ],
+  "source_leads": [
+    {
+      "repository": "969981/PVZ2_Resources",
+      "revision": "deb65c073ec2e992c01dfe9defedd07070328d41",
+      "source_url": "https://github.com/969981/PVZ2_Resources",
+      "result": "No raw PAM or full decoded PAM animation document was present in the inspected tree; parsed PAM evidence records are opaque metadata only."
+    },
+    {
+      "repository": "wwwww12qw12qw/pvz2-core",
+      "revision": "e17a80c2db3829ba495cdc8c5658d9be08fb443d",
+      "source_url": "https://github.com/wwwww12qw12qw/pvz2-core",
+      "result": "No PAM or XFL animation project paths found in the inspected tree."
+    },
+    {
+      "repository": "stuff26/Newspaper-Zombie-XFL-Converter",
+      "revision": "3739393410e7032e7c83ac23abccd825c93c7e6a",
+      "source_url": "https://github.com/stuff26/Newspaper-Zombie-XFL-Converter",
+      "result": "MIT-licensed converter source only; the README links the separate public Drive collection."
+    }
+  ]
+}

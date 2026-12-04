@@ -1,0 +1,18 @@
+{
+  "tool": "LambdaEd1th/pam-viewer",
+  "version": "v0.1.1",
+  "source": "SUNFLOWER.PAM",
+  "source_sha256": "52dbdbe468b5d0241144fd78d2017593c29ca42267116d8c0ffdf6c8d62798b8",
+  "images": 28,
+  "sprites": 30,
+  "main_frames": 230,
+  "frame_rate": 30,
+  "loaded_images": 28,
+  "missing_images": [],
+  "content_bounds": {
+    "x": 103.19758605957031,
+    "y": 69.63008117675781,
+    "width": 174.09339904785156,
+    "height": 172.7455291748047
+  }
+}
